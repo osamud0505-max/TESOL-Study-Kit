@@ -1,5 +1,5 @@
 // Offline support: cache the app shell, serve it network-first so new lessons and updates arrive.
-const CACHE = "tesol-kit-v1";
+const CACHE = "tesol-kit-v2";
 const SHELL = ["./", "index.html", "style.css", "app.js", "notes.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-64.png"];
 
 self.addEventListener("install", (e) => {
