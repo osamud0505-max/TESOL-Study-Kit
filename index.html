@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TESOL Study Kit</title>
+  <meta name="description" content="My TESOL notes, flashcards and quizzes.">
+  <meta name="theme-color" content="#fffeff">
+  <meta name="color-scheme" content="light">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="TESOL Kit">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top pad">
+  <div class="inner">
+    <div class="brand">TESOL <span>Study Kit</span></div>
+    <span class="chip-xp" id="xp-chip" title="Your points">★ 0 XP</span>
+    <button class="iconbtn" id="open-settings" type="button" aria-label="Settings">Aa</button>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#home" id="tab-home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>Home</a>
+      <a href="#notes" id="tab-notes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11l3 3v13H5z"/><path d="M9 10h7M9 14h7M9 18h4"/></svg>Notes</a>
+      <a href="#cards" id="tab-cards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 012 2v12"/></svg>Cards</a>
+      <a href="#quiz" id="tab-quiz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 114 2c-1 .6-1.5 1.2-1.5 2.5"/><path d="M12 17h.01"/></svg>Quiz</a>
+    </nav>
+  </div>
+</header>
+
+<main class="pad"><div class="inner" id="view"></div></main>
+<button class="fab" id="fab" type="button" hidden>+ Add note</button>
+
+<div class="overlay" id="editor" hidden>
+  <form class="sheet" id="edit-form" autocomplete="off">
+    <h2 id="edit-title">New note</h2>
+    <div class="row">
+      <div class="field"><label for="f-term">Term</label><input type="text" id="f-term" placeholder="e.g. Modal verbs"></div>
+      <div class="field"><label for="f-module">Module</label><select id="f-module"></select></div>
+    </div>
+    <div class="field f-def"><label for="f-def"><i></i>Definition</label><textarea id="f-def" placeholder="In your course's words"></textarea></div>
+    <div class="field f-ex"><label for="f-ex"><i></i>Examples</label><textarea id="f-ex"></textarea></div>
+    <div class="field f-tip"><label for="f-tip"><i></i>Teaching tip</label><textarea id="f-tip"></textarea></div>
+    <div class="field f-watch"><label for="f-watch"><i></i>Watch out</label><textarea id="f-watch"></textarea><span class="hint">Traps and exceptions. Shown on the back of the flashcard.</span></div>
+    <div class="row">
+      <div class="field"><label for="f-conf">How well do you know it?</label><select id="f-conf"><option value="new">New</option><option value="shaky">Shaky</option><option value="okay">Okay</option><option value="solid">Solid</option></select></div>
+      <div class="field"><label for="f-src">Source</label><input type="text" id="f-src" placeholder="Unit, session or page"></div>
+    </div>
+    <p class="status" id="edit-error" hidden></p>
+    <div class="sheet-actions">
+      <span class="left" id="del-wrap"></span>
+      <button type="button" class="btn ghost" id="edit-cancel">Cancel</button>
+      <button type="submit" class="btn primary" id="edit-save">Save note</button>
+    </div>
+  </form>
+</div>
+
+<div class="overlay" id="settings" hidden>
+  <div class="sheet" role="dialog" aria-labelledby="set-title">
+    <h2 id="set-title">Make it comfortable</h2>
+    <div class="field"><label>Text size</label>
+      <div class="seg" id="size-seg"><button type="button" data-v="m">Normal</button><button type="button" data-v="l">Bigger</button><button type="button" data-v="xl">Biggest</button></div></div>
+    <div class="field"><label>Movement and celebrations</label>
+      <div class="seg" id="calm-seg"><button type="button" data-v="0">Fun: animations on</button><button type="button" data-v="1">Calm: no animations</button></div></div>
+    <div class="sheet-actions"><button type="button" class="btn primary" id="settings-done">Done</button></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
