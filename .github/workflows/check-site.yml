@@ -1,0 +1,12 @@
+name: Check live site
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          B=https://osamud0505-max.github.io/TESOL-Study-Kit
+          for f in / manifest.webmanifest icons/icon-192.png icons/icon-512.png icons/icon-maskable-512.png icons/apple-touch-icon.png sw.js; do
+            echo "== $f"; curl -sS -o /tmp/out -D - "$B/$f" | grep -iE '^(HTTP|content-type|content-length|last-modified)'; file /tmp/out
+          done
+          curl -sS "$B/manifest.webmanifest"
