@@ -10,7 +10,8 @@
    "watch": "Some words change type with use: 'Love is all you need' (noun) vs 'I love pizza' (verb).",
    "confidence": "shaky",
    "source": "Session notes, 20 Nov 2026",
-   "order": 1
+   "order": 1,
+   "added": "2026-11-20"
   },
   {
    "id": "pos-pronouns",
@@ -22,7 +23,8 @@
    "watch": "Not every pronoun refers back: 'I' and 'you' never do. This list is subject pronouns only; the object forms are me, him, her, us, them.",
    "confidence": "new",
    "source": "Session notes, 20 Nov 2026",
-   "order": 2
+   "order": 2,
+   "added": "2026-11-20"
   },
   {
    "id": "pos-verbs",
@@ -34,7 +36,8 @@
    "watch": "",
    "confidence": "shaky",
    "source": "Session notes, 20 Nov 2026",
-   "order": 3
+   "order": 3,
+   "added": "2026-11-20"
   },
   {
    "id": "pos-adjectives",
@@ -46,7 +49,8 @@
    "watch": "",
    "confidence": "new",
    "source": "Session notes, 20 Nov 2026",
-   "order": 4
+   "order": 4,
+   "added": "2026-11-20"
   },
   {
    "id": "pos-prepositions",
@@ -58,7 +62,8 @@
    "watch": "'In front of' counts as one preposition made of three words.",
    "confidence": "shaky",
    "source": "Session notes, 20 Nov 2026",
-   "order": 5
+   "order": 5,
+   "added": "2026-11-20"
   },
   {
    "id": "pos-conjunctions",
@@ -70,7 +75,8 @@
    "watch": "Coordinating: and, but, or, for (also nor, yet, so). Subordinating: if (also because, when, although). 'For' is usually a preposition ('for you'); it's only a conjunction when it joins two clauses.",
    "confidence": "shaky",
    "source": "Session notes, 20 Nov 2026",
-   "order": 6
+   "order": 6,
+   "added": "2026-11-20"
   },
   {
    "id": "pos-adverbs",
@@ -82,7 +88,8 @@
    "watch": "'Very' can't describe a verb ('I very like' is wrong). It describes adjectives and adverbs ('very hot'), so adverbs describe verbs, adjectives or other adverbs.",
    "confidence": "shaky",
    "source": "Session notes, 20 Nov 2026",
-   "order": 7
+   "order": 7,
+   "added": "2026-11-20"
   },
   {
    "id": "pos-interjections",
@@ -94,7 +101,8 @@
    "watch": "",
    "confidence": "shaky",
    "source": "Session notes, 20 Nov 2026",
-   "order": 8
+   "order": 8,
+   "added": "2026-11-20"
   },
   {
    "id": "pos-determiners",
@@ -106,7 +114,8 @@
    "watch": "'This, that, those' are determiners only when a noun follows ('that bag'). On their own ('that is mine') they're pronouns. 'A' is a determiner too.",
    "confidence": "shaky",
    "source": "Session notes, 20 Nov 2026",
-   "order": 9
+   "order": 9,
+   "added": "2026-11-20"
   },
   {
    "id": "verbs-types-overview",
@@ -118,7 +127,8 @@
    "watch": "One verb can fit more than one category. For example, a verb can be an action verb, transitive and irregular all at once. That's why the lesson says 'category (or categories)'.",
    "confidence": "shaky",
    "source": "Types of verb: Introduction",
-   "order": 10
+   "order": 10,
+   "added": "2026-11-21"
   },
   {
    "id": "verbs-action",
@@ -130,7 +140,8 @@
    "watch": "Third person -s: the course says words with a vowel sound get trickier ('go' becomes 'goes'). The real rule is about the letters at the end: add -es after -o, -s, -sh, -ch, -x (goes, watches); consonant + y becomes -ies (study, studies); vowel + y just adds -s (play, plays). Negatives: in the present simple it's 'doesn't' for he, she and it ('He doesn't play'). 'Don't go' is a command (imperative).",
    "confidence": "shaky",
    "source": "Types of verb: Action and stative",
-   "order": 11
+   "order": 11,
+   "added": "2026-11-21"
   },
   {
    "id": "verbs-stative",
@@ -142,7 +153,8 @@
    "watch": "Stative verbs are rarely used in continuous tenses: 'I am hating', 'He is wanting', 'They are believing' are common student mistakes. Many verbs can be either type: 'He looks sick' / 'She smells nice' are stative, but 'He looks at the clock' / 'She smells the flowers' are action.",
    "confidence": "shaky",
    "source": "Types of verb: Action and stative",
-   "order": 12
+   "order": 12,
+   "added": "2026-11-21"
   },
   {
    "id": "verbs-transitive",
@@ -154,7 +166,8 @@
    "watch": "The object is the whole noun phrase, not one word: in 'She walked her dog' the object is 'her dog'. The remove-the-object test only works one way. If the sentence breaks, the verb is transitive. If it still works, the verb may just be one that goes both ways: 'He read the newspaper' uses 'read' transitively, but 'He read.' is still a full sentence. Many verbs do this (read, cook, eat, walk), as the lesson says.",
    "confidence": "new",
    "source": "Types of verb: Transitive, intransitive, auxiliary, modal",
-   "order": 13
+   "order": 13,
+   "added": "2026-11-26"
   },
   {
    "id": "verbs-intransitive",
@@ -166,7 +179,11 @@
    "watch": "Words after the verb aren't always an object. 'in the wind', 'for 8 hours', 'on time' and 'out loud' tell you where, how long, when or how. They're not objects, so these verbs are still intransitive. Quick check: an object answers 'what?' or 'who?' after the verb ('He slept what?' doesn't work).",
    "confidence": "new",
    "source": "Types of verb: Transitive, intransitive, auxiliary, modal",
-   "order": 14
+   "order": 14,
+   "added": "2026-11-26",
+   "quizSkip": [
+    "tip"
+   ]
   },
   {
    "id": "verbs-auxiliary",
@@ -178,7 +195,8 @@
    "watch": "Be, do and have can also be main verbs on their own: 'She is a teacher', 'I have a cat', 'I do my homework'. They're only auxiliary when they help another verb. In 'I have never seen', 'never' is not a verb (it's an adverb). The 'grammatical reasons' are things like tenses ('is reading', 'have seen'), questions and negatives with do ('Do you…?', 'I don't…') and the passive ('It was eaten').",
    "confidence": "new",
    "source": "Types of verb: Transitive, intransitive, auxiliary, modal",
-   "order": 15
+   "order": 15,
+   "added": "2026-11-26"
   },
   {
    "id": "verbs-modal",
@@ -190,7 +208,8 @@
    "watch": "The definition says ability, permission or possibility, but the lesson itself also teaches obligation, so modals do more than three jobs. In the 'obligation' group, only 'must' is really obligation: 'could' is a suggestion and 'should' is advice. 'Will' is closer to certainty than possibility. 'May' isn't in the lesson's list but is a modal too. Not in the lesson, but common student mistakes: modals take the base verb with no 'to' ('I can swim', not 'I can to swim') and never add -s ('She can', not 'She cans').",
    "confidence": "new",
    "source": "Types of verb: Transitive, intransitive, auxiliary, modal",
-   "order": 16
+   "order": 16,
+   "added": "2026-11-26"
   },
   {
    "id": "verbs-phrasal",
@@ -202,7 +221,8 @@
    "watch": "Grammar books disagree on what counts. Some call every verb + particle a phrasal verb, as the lesson does. Others call verb + preposition ones like 'look into' prepositional verbs, and three-part ones like 'put up with' phrasal-prepositional verbs. Go with the course's wording in the exam. Not in the lesson: some can be split ('take your coat off') and some can't ('look into it', not 'look it into').",
    "confidence": "new",
    "source": "Types of verb: Phrasal, regular and irregular",
-   "order": 17
+   "order": 17,
+   "added": "2026-11-26"
   },
   {
    "id": "verbs-regular",
@@ -214,7 +234,11 @@
    "watch": "'Add ed' is the idea, but the spelling sometimes changes:\nSpelling rule | Present | Past\nAfter -e, just add -d | like | liked\nConsonant + y: change to -ied | study | studied\nVowel + y: just add -ed | play | played\nShort words often double the last letter | stop | stopped\nThe past participle isn't a tense. It's a form used in tenses like 'I have talked' and in the passive.\nVerbs also have -s and -ing forms (talks, talking), so 'three versions' means the three in the table.",
    "confidence": "new",
    "source": "Types of verb: Phrasal, regular and irregular",
-   "order": 18
+   "order": 18,
+   "added": "2026-11-26",
+   "quizSkip": [
+    "tip"
+   ]
   },
   {
    "id": "verbs-irregular",
@@ -226,7 +250,11 @@
    "watch": "The lesson says the past forms are 'all different', but not always. What makes a verb irregular is that it doesn't add -ed.\nSome have two forms the same, and some have all three the same:\nPresent | Past | Past participle\nbuy | bought | bought\nhave | had | had\nput | put | put\ncut | cut | cut\nThere's no overall rule, but small groups share patterns that help with memorizing:\nPresent | Past | Past participle\nsing | sang | sung\nring | rang | rung",
    "confidence": "new",
    "source": "Types of verb: Phrasal, regular and irregular",
-   "order": 19
+   "order": 19,
+   "added": "2026-11-26",
+   "quizSkip": [
+    "tip"
+   ]
   }
  ],
  "startStats": {

@@ -28,7 +28,7 @@ const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { c
 const CHEV = `<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>`;
 
 // ---------- per-device preferences ----------
-let ui = { module: "All", search: "", cardModule: "All", cardFilter: "all", quizModule: "All", size: "m", calm: "0", open: {} };
+let ui = { module: "All", search: "", cardModule: "All", cardFilter: "all", quizModule: "All", quizScope: "all", size: "m", calm: "0", open: {} };
 try { Object.assign(ui, JSON.parse(localStorage.getItem("tesol-kit-ui") || "{}")); } catch (e) {}
 const saveUi = () => { try { localStorage.setItem("tesol-kit-ui", JSON.stringify(ui)); } catch (e) {} };
 function applyPrefs() { document.documentElement.dataset.size = ui.size; document.documentElement.dataset.calm = ui.calm; }
@@ -275,7 +275,7 @@ $("edit-form").addEventListener("submit", async e => {
   const term = $("f-term").value.trim();
   if (!term) { showErr("Add a term first."); return; }
   const data = { term, module: $("f-module").value, definition: $("f-def").value.trim(), example: $("f-ex").value.trim(), tip: $("f-tip").value.trim(),
-    watch: $("f-watch").value.trim(), confidence: $("f-conf").value, source: $("f-src").value.trim(), order: editing?.order ?? Date.now(), updated: Date.now() };
+    watch: $("f-watch").value.trim(), confidence: $("f-conf").value, source: $("f-src").value.trim(), order: editing?.order ?? Date.now(), added: editing?.added || dayStr(new Date()), updated: Date.now() };
   $("edit-save").disabled = true;
   try { if (editing) await notesCol.doc(editing.id).set(data); else { await notesCol.add(data); addXP(5); } closeEditor(); }
   catch (err) { showErr(err?.code === "quota_exceeded" ? "Your phone's storage for this app is full. Delete some old notes first." : "Couldn't save. Try again."); }
@@ -365,12 +365,29 @@ document.addEventListener("keydown", e => {
 // ---------- quiz: one question at a time, built only from your notes ----------
 let quiz = null;
 const ASKS = [["definition", "Which term matches this definition?", "f-def"], ["example", "These are examples of which term?", "f-ex"], ["tip", "This teaching tip is for which term?", "f-tip"]];
+// "New stuff": notes from your most recent lesson day. If that day has fewer than 4 terms,
+// the day before is added too, because a quiz needs 4 different answers.
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const niceDay = d => { const [y, m, dd] = d.split("-"); return `${+dd} ${MONTHS[+m - 1]}`; };
+function newestNotes() {
+  const days = [...new Set(notes.map(n => n.added).filter(Boolean))].sort().reverse();
+  const picked = [];
+  for (const d of days) {
+    picked.push(d);
+    if (new Set(notes.filter(n => picked.includes(n.added)).map(n => n.term)).size >= 4) break;
+  }
+  return { list: notes.filter(n => picked.includes(n.added)), days: picked.reverse() };
+}
+function quizPool() {
+  return ui.quizScope === "new" ? newestNotes().list : notes.filter(n => ui.quizModule === "All" || n.module === ui.quizModule);
+}
 function buildQuiz() {
-  const pool = notes.filter(n => ui.quizModule === "All" || n.module === ui.quizModule);
+  const pool = quizPool();
   const terms = [...new Set(pool.map(n => n.term))];
   if (terms.length < 4) { quiz = { short: true }; return; }
   const items = [];
-  pool.forEach(n => ASKS.forEach(([f, ask, cls]) => { if (n[f]) items.push({ n, f, ask, cls }); }));
+  // quizSkip (set in notes.json) leaves out fields that could fit more than one term, e.g. the same tip for regular and irregular verbs.
+  pool.forEach(n => ASKS.forEach(([f, ask, cls]) => { if (n[f] && !(n.quizSkip || []).includes(f)) items.push({ n, f, ask, cls }); }));
   const picked = [], used = new Set();
   for (const it of shuffle(items)) { if (picked.length >= 10) break; if (!used.has(it.n.id)) { picked.push(it); used.add(it.n.id); } }
   for (const it of shuffle(items)) { if (picked.length >= 10) break; if (!picked.includes(it)) picked.push(it); }
@@ -381,8 +398,16 @@ function buildQuiz() {
 }
 function renderQuiz() {
   if (loadState !== "loading" && (!quiz || quiz.short)) buildQuiz();
-  const head = `<div><h1>Quick quiz</h1><p class="sub">Made from your own notes. One question at a time.</p></div>${statusBanner()}${moduleChips(ui.quizModule, "qmod")}`;
-  const bind = () => view.querySelectorAll("[data-qmod]").forEach(b => b.addEventListener("click", () => { ui.quizModule = b.dataset.qmod; saveUi(); buildQuiz(); renderQuiz(); }));
+  const fresh = newestNotes();
+  const scope = `<div class="seg" style="max-width:460px"><button type="button" data-qs="all" aria-pressed="${ui.quizScope !== "new"}">Everything</button><button type="button" data-qs="new" aria-pressed="${ui.quizScope === "new"}">New stuff ✨</button></div>`;
+  const scopeInfo = ui.quizScope === "new"
+    ? (fresh.list.length ? `<div class="fblock f-ex"><span class="lab">Your newest lesson${fresh.days.length > 1 ? "s" : ""}: ${fresh.days.map(niceDay).join(" and ")}</span><p>${fresh.list.map(n => esc(n.term)).join(", ")}</p></div>` : "")
+    : moduleChips(ui.quizModule, "qmod");
+  const head = `<div><h1>Quick quiz</h1><p class="sub">Made from your own notes. One question at a time.</p></div>${statusBanner()}${scope}${scopeInfo}`;
+  const bind = () => {
+    view.querySelectorAll("[data-qmod]").forEach(b => b.addEventListener("click", () => { ui.quizModule = b.dataset.qmod; saveUi(); buildQuiz(); renderQuiz(); }));
+    view.querySelectorAll("[data-qs]").forEach(b => b.addEventListener("click", () => { ui.quizScope = b.dataset.qs; saveUi(); buildQuiz(); renderQuiz(); }));
+  };
   if (!quiz) { view.innerHTML = head + `<div class="empty">Loading…</div>`; bind(); return; }
   if (quiz.short) { view.innerHTML = head + `<div class="empty">A quiz needs at least 4 different notes${ui.quizModule === "All" ? "" : " in this module"}. Add more notes${ui.quizModule === "All" ? "" : " or pick All modules"}.</div>`; bind(); return; }
   const { qs, i, picks } = quiz, total = qs.length;
