@@ -1,0 +1,1540 @@
+{
+ "questions": [
+  {
+   "id": "n1",
+   "note": "pos-nouns",
+   "q": "How many nouns are in this sentence?\n**My sister shows great courage in difficult times.**",
+   "answer": "3",
+   "wrong": [
+    "2",
+    "4",
+    "1"
+   ],
+   "why": "Sister (a person), courage (an idea) and times. 'Great' and 'difficult' are adjectives, 'shows' is the verb."
+  },
+  {
+   "id": "n2",
+   "note": "pos-nouns",
+   "q": "Which word is a noun here?\n**The fear in his eyes surprised everyone.**",
+   "answer": "fear",
+   "wrong": [
+    "surprised",
+    "his",
+    "in"
+   ],
+   "why": "'Fear' names a feeling, so it's a noun (an idea you can't touch). 'Surprised' is the verb, 'his' comes before a noun, 'in' links words."
+  },
+  {
+   "id": "n3",
+   "note": "pos-nouns",
+   "q": "In which sentence is **hate** a noun?",
+   "answer": "Their hate for each other was obvious.",
+   "wrong": [
+    "I hate cold mornings.",
+    "They hate waiting in line.",
+    "We all hate homework."
+   ],
+   "why": "Only in the first does 'hate' name something (it's the subject, after 'their'). In the others it's what people do or feel, so it's a verb."
+  },
+  {
+   "id": "n4",
+   "note": "pos-nouns",
+   "q": "Which group is **all** nouns?",
+   "answer": "kindness, airport, teacher",
+   "wrong": [
+    "kindness, kind, kindly",
+    "airport, fly, above",
+    "teacher, teach, she"
+   ],
+   "why": "Kindness (idea), airport (place), teacher (person). The other groups mix in adjectives, verbs, adverbs, prepositions and pronouns."
+  },
+  {
+   "id": "n5",
+   "note": "pos-nouns",
+   "q": "Which word is **not** a noun here?\n**Joy filled the room when the children sang.**",
+   "answer": "sang",
+   "wrong": [
+    "Joy",
+    "room",
+    "children"
+   ],
+   "why": "'Sang' is the action, so it's a verb. Joy (idea), room (place) and children (people) are nouns."
+  },
+  {
+   "id": "n6",
+   "note": "pos-nouns",
+   "q": "Which word names an **idea** rather than a thing you can touch?\n**Honesty matters more than money to my grandad.**",
+   "answer": "Honesty",
+   "wrong": [
+    "money",
+    "grandad",
+    "matters"
+   ],
+   "why": "You can't see or hold honesty. Money and grandad are concrete nouns, and 'matters' is the verb here."
+  },
+  {
+   "id": "n7",
+   "note": "pos-nouns",
+   "q": "Tomorrow you're teaching complete beginners **cup, spoon and plate**. What's the most useful thing to bring?",
+   "answer": "The real objects, to hold up and pass around",
+   "wrong": [
+    "A word list with dictionary definitions",
+    "A chart of plural spelling rules",
+    "A reading text about a restaurant"
+   ],
+   "why": "Real objects (realia) show the meaning straight away, with no explanation needed."
+  },
+  {
+   "id": "n8",
+   "note": "pos-nouns",
+   "q": "Which noun would be **hardest** to teach by holding up an object or a picture?",
+   "answer": "patience",
+   "wrong": [
+    "window",
+    "banana",
+    "bicycle"
+   ],
+   "why": "Patience is an idea, so there's nothing to hold up. Concrete nouns are the easy ones to show."
+  },
+  {
+   "id": "p1",
+   "note": "pos-pronouns",
+   "q": "Fill the gap.\n**My parents and I went to Rome. ___ loved it.**",
+   "answer": "We",
+   "wrong": [
+    "They",
+    "I",
+    "You"
+   ],
+   "why": "The speaker is part of the group (my parents and I), so it's 'we', not 'they'."
+  },
+  {
+   "id": "p2",
+   "note": "pos-pronouns",
+   "q": "Fill the gap.\n**The students finished early, so the teacher let ___ go home.**",
+   "answer": "them",
+   "wrong": [
+    "they",
+    "their",
+    "we"
+   ],
+   "why": "After a verb like 'let' you need the object form. 'They' is the subject form."
+  },
+  {
+   "id": "p3",
+   "note": "pos-pronouns",
+   "q": "A learner says **\"Him and me are best friends.\"** Which version is correct?",
+   "answer": "He and I are best friends.",
+   "wrong": [
+    "Him and I are best friends.",
+    "He and me are best friends.",
+    "His and my are best friends."
+   ],
+   "why": "Both words are part of the subject, so both need the subject form: he and I."
+  },
+  {
+   "id": "p4",
+   "note": "pos-pronouns",
+   "q": "Which pronoun **never** points back to something already mentioned?",
+   "answer": "you",
+   "wrong": [
+    "she",
+    "it",
+    "they"
+   ],
+   "why": "'I' and 'you' just mean the speaker and the listener. She, it and they normally replace someone or something already named."
+  },
+  {
+   "id": "p5",
+   "note": "pos-pronouns",
+   "q": "Fill the gap.\n**I bought a new phone, but ___ stopped working after a week.**",
+   "answer": "it",
+   "wrong": [
+    "he",
+    "they",
+    "its"
+   ],
+   "why": "One thing (the phone) is replaced by 'it'. 'Its' shows ownership and can't be the subject."
+  },
+  {
+   "id": "p6",
+   "note": "pos-pronouns",
+   "q": "Which word in this sentence is a pronoun?\n**Grace told Omar the news, and he cried.**",
+   "answer": "he",
+   "wrong": [
+    "news",
+    "told",
+    "and"
+   ],
+   "why": "'He' replaces Omar, who was already mentioned."
+  },
+  {
+   "id": "p7",
+   "note": "pos-pronouns",
+   "q": "Which activity is the best **first** step for pronouns with a new class?",
+   "answer": "Students introduce a classmate: \"This is Rosa. She likes music.\"",
+   "wrong": [
+    "Students learn a full table of every pronoun form",
+    "Students replace every name in a long story",
+    "Students find pronouns in a newspaper article"
+   ],
+   "why": "Start with introducing people and things they own. Students hear the name first, then the pronoun that replaces it."
+  },
+  {
+   "id": "v1",
+   "note": "pos-verbs",
+   "q": "Which word is the verb?\n**My brother seems tired today.**",
+   "answer": "seems",
+   "wrong": [
+    "tired",
+    "today",
+    "brother"
+   ],
+   "why": "'Seems' describes a state, not an action, but it's still the verb. 'Tired' describes the brother."
+  },
+  {
+   "id": "v2",
+   "note": "pos-verbs",
+   "q": "Which word is the verb?\n**She is a doctor.**",
+   "answer": "is",
+   "wrong": [
+    "doctor",
+    "She",
+    "a"
+   ],
+   "why": "'Is' (from 'be') is a verb that describes a state. Verbs don't have to be actions."
+  },
+  {
+   "id": "v3",
+   "note": "pos-verbs",
+   "q": "How many verbs are in this sentence?\n**I think she runs and swims every day.**",
+   "answer": "3",
+   "wrong": [
+    "2",
+    "4",
+    "1"
+   ],
+   "why": "Think (a state of mind), runs and swims (actions)."
+  },
+  {
+   "id": "v4",
+   "note": "pos-verbs",
+   "q": "In which sentence is **watch** a verb?",
+   "answer": "We watch the news at nine.",
+   "wrong": [
+    "My watch is broken.",
+    "That's a lovely watch.",
+    "He lost his new watch."
+   ],
+   "why": "Only the first one is something people do. In the others 'watch' is a thing, so it's a noun."
+  },
+  {
+   "id": "v5",
+   "note": "pos-verbs",
+   "q": "Which of these is **not** a verb?",
+   "answer": "asleep",
+   "wrong": [
+    "sleep",
+    "feel",
+    "daydream"
+   ],
+   "why": "'Asleep' describes someone ('the baby is asleep'), so it's an adjective. The others are verbs."
+  },
+  {
+   "id": "v6",
+   "note": "pos-verbs",
+   "q": "You're introducing **jump, clap and sit** to beginners. What's the best way to start?",
+   "answer": "Act each one out while saying \"I jump\", \"I clap\", \"I sit\"",
+   "wrong": [
+    "Teach jumped, clapped and sat first",
+    "Write each word with its definition",
+    "Hand out a story in the past tense"
+   ],
+   "why": "Show the verbs visually and start with the present tense."
+  },
+  {
+   "id": "j1",
+   "note": "pos-adjectives",
+   "q": "Which word is an adjective?\n**The cheap shoes broke quickly.**",
+   "answer": "cheap",
+   "wrong": [
+    "quickly",
+    "broke",
+    "shoes"
+   ],
+   "why": "'Cheap' describes the noun 'shoes'. 'Quickly' describes how they broke, so it's an adverb."
+  },
+  {
+   "id": "j2",
+   "note": "pos-adjectives",
+   "q": "**The soup smells strange.**\nWhat does 'strange' describe?",
+   "answer": "the soup",
+   "wrong": [
+    "smells",
+    "how the smelling is done",
+    "nothing, it's an adverb"
+   ],
+   "why": "An adjective can come after verbs like smell, look and seem and still describe the noun. The soup is strange."
+  },
+  {
+   "id": "j3",
+   "note": "pos-adjectives",
+   "q": "In which sentence is **cold** an adjective?",
+   "answer": "The water felt cold.",
+   "wrong": [
+    "I caught a cold last week.",
+    "She's got a bad cold.",
+    "His cold lasted for days."
+   ],
+   "why": "In the other three, 'cold' is an illness (a thing), so it's a noun. Only the first describes something."
+  },
+  {
+   "id": "j4",
+   "note": "pos-adjectives",
+   "q": "How many adjectives are in this sentence?\n**The tall girl wore a long red coat.**",
+   "answer": "3",
+   "wrong": [
+    "2",
+    "4",
+    "1"
+   ],
+   "why": "Tall, long and red all describe nouns (girl, coat)."
+  },
+  {
+   "id": "j5",
+   "note": "pos-adjectives",
+   "q": "Which word is **not** an adjective?\n**The windy, cold day felt very long.**",
+   "answer": "very",
+   "wrong": [
+    "windy",
+    "cold",
+    "long"
+   ],
+   "why": "'Very' tells you how long, so it's an adverb of degree. The others describe the day."
+  },
+  {
+   "id": "j6",
+   "note": "pos-adjectives",
+   "q": "Your beginners already know **bag, car and door**. What's a good next step for adjectives?",
+   "answer": "Describe them with colours: a blue bag, a red car",
+   "wrong": [
+    "Teach comparatives like bigger and biggest",
+    "Teach the rules for adjective order",
+    "Teach long adjectives ending in -ous"
+   ],
+   "why": "Start with colours and simple descriptions of nouns they already know."
+  },
+  {
+   "id": "r1",
+   "note": "pos-prepositions",
+   "q": "How many prepositions are in this sentence?\n**The book on the shelf behind the door is in Spanish.**",
+   "answer": "3",
+   "wrong": [
+    "2",
+    "4",
+    "1"
+   ],
+   "why": "On, behind and in each link two things (book and shelf, shelf and door, book and Spanish)."
+  },
+  {
+   "id": "r2",
+   "note": "pos-prepositions",
+   "q": "Which of these works as a single preposition, even though it's three words long?",
+   "answer": "in front of",
+   "wrong": [
+    "as soon as",
+    "put up with",
+    "a lot of"
+   ],
+   "why": "'In front of' works like 'behind'. 'As soon as' joins clauses, 'put up with' is a phrasal verb, and 'a lot of' tells you how many."
+  },
+  {
+   "id": "r3",
+   "note": "pos-prepositions",
+   "q": "A learner says **\"The picture is in the wall.\"** What's wrong?",
+   "answer": "The preposition: it should be 'on'",
+   "wrong": [
+    "The noun 'picture'",
+    "The verb 'is'",
+    "The word 'the'"
+   ],
+   "why": "A picture hangs on the surface of a wall, so it's 'on the wall'."
+  },
+  {
+   "id": "r4",
+   "note": "pos-prepositions",
+   "q": "Which word is **not** a preposition?\n**We sat between our parents during the film at the cinema.**",
+   "answer": "sat",
+   "wrong": [
+    "between",
+    "during",
+    "at"
+   ],
+   "why": "'Sat' is the verb. Between (place), during (time) and at (place) are all prepositions."
+  },
+  {
+   "id": "r5",
+   "note": "pos-prepositions",
+   "q": "What's the best activity for a first lesson on **in, on and under**?",
+   "answer": "Move a toy around a box and ask \"Where's the toy?\"",
+   "wrong": [
+    "Students copy a rule for each word",
+    "Students count them in a long story",
+    "Students translate them into their language"
+   ],
+   "why": "Use objects and ask where they are in relation to each other."
+  },
+  {
+   "id": "r6",
+   "note": "pos-prepositions",
+   "q": "**The cat is sleeping under the bed.**\nWhat does 'under' show?",
+   "answer": "Where the cat is compared to the bed",
+   "wrong": [
+    "What the cat looks like",
+    "How the cat is sleeping",
+    "When the cat is sleeping"
+   ],
+   "why": "It links two things and shows their position."
+  },
+  {
+   "id": "c1",
+   "note": "pos-conjunctions",
+   "q": "Which word is a **subordinating** conjunction?\n**I'll call you when I land, but don't wait up.**",
+   "answer": "when",
+   "wrong": [
+    "but",
+    "land",
+    "up"
+   ],
+   "why": "'When I land' can't stand on its own, so 'when' is subordinating. 'But' is coordinating."
+  },
+  {
+   "id": "c2",
+   "note": "pos-conjunctions",
+   "q": "Fill the gap.\n**She was exhausted, ___ she kept working.**",
+   "answer": "but",
+   "wrong": [
+    "because",
+    "if",
+    "or"
+   ],
+   "why": "The second idea is a surprise after the first, so 'but' fits."
+  },
+  {
+   "id": "c3",
+   "note": "pos-conjunctions",
+   "q": "In which sentence is **for** a conjunction?",
+   "answer": "We stayed inside, for it was raining.",
+   "wrong": [
+    "This present is for you.",
+    "I waited for an hour.",
+    "Thanks for the lovely card."
+   ],
+   "why": "Only in the first does 'for' join two clauses (it means 'because'). In the others it comes before a noun or pronoun, so it's a preposition."
+  },
+  {
+   "id": "c4",
+   "note": "pos-conjunctions",
+   "q": "Which sentence uses a **coordinating** conjunction?",
+   "answer": "I like tea, yet I rarely drink it.",
+   "wrong": [
+    "I'll come if I can.",
+    "Although it rained, we played.",
+    "Call me when you arrive."
+   ],
+   "why": "'Yet' joins two equal clauses. If, although and when are subordinating."
+  },
+  {
+   "id": "c5",
+   "note": "pos-conjunctions",
+   "q": "Which group is **all** subordinating conjunctions?",
+   "answer": "if, because, although",
+   "wrong": [
+    "and, but, so",
+    "if, and, when",
+    "in, on, under"
+   ],
+   "why": "Each one starts a part that can't stand alone. And, but and so are coordinating, and in, on, under are prepositions."
+  },
+  {
+   "id": "c6",
+   "note": "pos-conjunctions",
+   "q": "Fill the gap.\n**You can have cake ___ ice cream, not both.**",
+   "answer": "or",
+   "wrong": [
+    "and",
+    "but",
+    "if"
+   ],
+   "why": "'Not both' tells you it's a choice, so 'or'."
+  },
+  {
+   "id": "c7",
+   "note": "pos-conjunctions",
+   "q": "In a speaking game, Student A says **\"Let's bring sandwiches.\"** Which reply practises offering an alternative?",
+   "answer": "\"Or we could bring pizza.\"",
+   "wrong": [
+    "\"And some juice.\"",
+    "\"Sandwiches are tasty.\"",
+    "\"Yes, sandwiches.\""
+   ],
+   "why": "Offering something different uses 'or' (or 'but'). 'And' adds to the list instead."
+  },
+  {
+   "id": "c8",
+   "note": "pos-conjunctions",
+   "q": "Which word joins the two parts?\n**Because the bus was late, we missed the start.**",
+   "answer": "Because",
+   "wrong": [
+    "late",
+    "the",
+    "we"
+   ],
+   "why": "'Because' links the reason to the result. It can come at the start of the sentence."
+  },
+  {
+   "id": "a1",
+   "note": "pos-adverbs",
+   "q": "**She answered surprisingly quickly.**\nWhat does 'surprisingly' describe?",
+   "answer": "quickly (another adverb)",
+   "wrong": [
+    "answered (the verb)",
+    "She (the pronoun)",
+    "nothing, it's an adjective"
+   ],
+   "why": "It tells you how quickly. Adverbs can describe other adverbs, not just verbs."
+  },
+  {
+   "id": "a2",
+   "note": "pos-adverbs",
+   "q": "Which word is an adverb of **place**?\n**Yesterday I looked everywhere very carefully.**",
+   "answer": "everywhere",
+   "wrong": [
+    "Yesterday",
+    "very",
+    "carefully"
+   ],
+   "why": "Everywhere (where). Yesterday is time, very is degree, carefully is manner."
+  },
+  {
+   "id": "a3",
+   "note": "pos-adverbs",
+   "q": "Which word is an adverb of **degree**?\n**She almost finished her work early.**",
+   "answer": "almost",
+   "wrong": [
+    "early",
+    "finished",
+    "work"
+   ],
+   "why": "'Almost' tells you how much (how complete). 'Early' is an adverb of time."
+  },
+  {
+   "id": "a4",
+   "note": "pos-adverbs",
+   "q": "Which sentence is **wrong**?",
+   "answer": "I very enjoy swimming.",
+   "wrong": [
+    "I really enjoy swimming.",
+    "I enjoy swimming very much.",
+    "Swimming is very relaxing."
+   ],
+   "why": "'Very' can't go straight before a verb. It describes adjectives and adverbs (very relaxing, very much)."
+  },
+  {
+   "id": "a5",
+   "note": "pos-adverbs",
+   "q": "Students have just mimed cooking. Which question gets an adverb of **manner**?",
+   "answer": "How did she cook?",
+   "wrong": [
+    "What did she cook?",
+    "Where did she cook?",
+    "When did she cook?"
+   ],
+   "why": "'How?' gets manner (slowly, carefully). Where gets place and when gets time. 'What?' gets a noun."
+  },
+  {
+   "id": "a6",
+   "note": "pos-adverbs",
+   "q": "**He drives dangerously.**\nWhich question does 'dangerously' answer?",
+   "answer": "How?",
+   "wrong": [
+    "When?",
+    "Where?",
+    "Which one?"
+   ],
+   "why": "It tells you how he drives: manner."
+  },
+  {
+   "id": "a7",
+   "note": "pos-adverbs",
+   "q": "What type of adverb is 'soon'?\n**We'll leave soon.**",
+   "answer": "Time",
+   "wrong": [
+    "Place",
+    "Manner",
+    "Degree"
+   ],
+   "why": "It tells you when."
+  },
+  {
+   "id": "a8",
+   "note": "pos-adverbs",
+   "q": "Which word is **not** an adverb?\n**Tomorrow she will speak quite slowly there.**",
+   "answer": "speak",
+   "wrong": [
+    "Tomorrow",
+    "quite",
+    "there"
+   ],
+   "why": "'Speak' is the verb. Tomorrow (time), quite (degree), slowly (manner) and there (place) are adverbs."
+  },
+  {
+   "id": "i1",
+   "note": "pos-interjections",
+   "q": "Which sentence has an interjection?",
+   "answer": "Ouch, that really hurt!",
+   "wrong": [
+    "That really hurt.",
+    "It hurt so much.",
+    "Did that hurt?"
+   ],
+   "why": "'Ouch' is a short emotional reaction (pain). The others have no such word."
+  },
+  {
+   "id": "i2",
+   "note": "pos-interjections",
+   "q": "Fill the gap.\n**You dropped your ice cream? ___!**",
+   "answer": "Oh no",
+   "wrong": [
+    "Hooray",
+    "Yum",
+    "Phew"
+   ],
+   "why": "Oh no shows disappointment. Hooray is joy, yum is tasty food, phew is relief."
+  },
+  {
+   "id": "i3",
+   "note": "pos-interjections",
+   "q": "**\"Huh? You're moving to Japan?\"**\nWhat does 'Huh' show here?",
+   "answer": "Surprise or confusion",
+   "wrong": [
+    "Pain",
+    "Relief",
+    "Disgust"
+   ],
+   "why": "'Huh' is a reaction to something unexpected."
+  },
+  {
+   "id": "i4",
+   "note": "pos-interjections",
+   "q": "Which activity fits teaching **uh oh** and **oh dear** best?",
+   "answer": "Show a picture of spilled milk, make the face and say the words",
+   "wrong": [
+    "Explain the grammar rule for them",
+    "Use them in a formal letter",
+    "Put them into the past tense"
+   ],
+   "why": "Link the words to emotions, faces and actions so the meaning is clear."
+  },
+  {
+   "id": "i5",
+   "note": "pos-interjections",
+   "q": "Which of these is **not** an interjection?",
+   "answer": "hardly",
+   "wrong": [
+    "oops",
+    "ouch",
+    "phew"
+   ],
+   "why": "'Hardly' is an adverb of degree. The others are short emotional reactions."
+  },
+  {
+   "id": "d1",
+   "note": "pos-determiners",
+   "q": "How many determiners are in this sentence?\n**Those two boys ate the cake.**",
+   "answer": "3",
+   "wrong": [
+    "2",
+    "1",
+    "4"
+   ],
+   "why": "Those, two and the all come before a noun and show which or how many. (Some older books call numbers adjectives.)"
+  },
+  {
+   "id": "d2",
+   "note": "pos-determiners",
+   "q": "In which sentence is **that** a determiner?",
+   "answer": "That song is stuck in my head.",
+   "wrong": [
+    "That is my seat.",
+    "I already know that.",
+    "Is that yours?"
+   ],
+   "why": "Only in the first is a noun right after it (song). On its own, 'that' is a pronoun."
+  },
+  {
+   "id": "d3",
+   "note": "pos-determiners",
+   "q": "In which sentence is **those** a pronoun, not a determiner?",
+   "answer": "Those are mine.",
+   "wrong": [
+    "Those shoes are mine.",
+    "I want those cookies.",
+    "Look at those birds!"
+   ],
+   "why": "No noun follows 'those', so it stands in for the noun: a pronoun."
+  },
+  {
+   "id": "d4",
+   "note": "pos-determiners",
+   "q": "Fill the gap.\n**I'd like ___ apple, please.**",
+   "answer": "an",
+   "wrong": [
+    "a",
+    "many",
+    "those"
+   ],
+   "why": "One apple, and 'apple' starts with a vowel sound, so 'an'."
+  },
+  {
+   "id": "d5",
+   "note": "pos-determiners",
+   "q": "Which question gets students to use determiners in their answer?",
+   "answer": "How many pencils are on your desk?",
+   "wrong": [
+    "What colour is your pencil?",
+    "Where is your pencil?",
+    "How do you sharpen a pencil?"
+   ],
+   "why": "'How many?' gets answers like 'three pencils' or 'two pencils'. The colour question gets an adjective."
+  },
+  {
+   "id": "d6",
+   "note": "pos-determiners",
+   "q": "Which word is **not** a determiner?\n**The ten big boxes held many books.**",
+   "answer": "big",
+   "wrong": [
+    "The",
+    "ten",
+    "many"
+   ],
+   "why": "'Big' describes the boxes, so it's an adjective. The, ten and many show which or how many."
+  },
+  {
+   "id": "d7",
+   "note": "pos-determiners",
+   "q": "**Can I have another cookie?**\nWhat does 'another' tell you?",
+   "answer": "Which cookie: one more, a different one",
+   "wrong": [
+    "What the cookie looks like",
+    "Where the cookie is",
+    "How the cookie tastes"
+   ],
+   "why": "Determiners show which noun you mean."
+  },
+  {
+   "id": "o1",
+   "note": "verbs-types-overview",
+   "q": "**She ate the whole pizza.**\nWhich categories does 'ate' fit?",
+   "answer": "Action, transitive, irregular",
+   "wrong": [
+    "Stative, transitive, regular",
+    "Action, intransitive, irregular",
+    "Action, transitive, regular"
+   ],
+   "why": "Eating is an action, 'the whole pizza' is the object, and eat/ate/eaten doesn't add -ed."
+  },
+  {
+   "id": "o2",
+   "note": "verbs-types-overview",
+   "q": "**The guests arrived late.**\nWhich categories does 'arrived' fit?",
+   "answer": "Action, intransitive, regular",
+   "wrong": [
+    "Action, transitive, regular",
+    "Stative, intransitive, regular",
+    "Action, intransitive, irregular"
+   ],
+   "why": "Arriving is an action, nothing is 'arrived', and arrive/arrived/arrived adds -d. 'Late' tells you when."
+  },
+  {
+   "id": "o3",
+   "note": "verbs-types-overview",
+   "q": "**I know the answer.**\nWhich categories does 'know' fit?",
+   "answer": "Stative, transitive, irregular",
+   "wrong": [
+    "Action, transitive, irregular",
+    "Stative, intransitive, irregular",
+    "Stative, transitive, regular"
+   ],
+   "why": "Knowing is a state of mind, 'the answer' is the object, and know/knew/known is irregular."
+  },
+  {
+   "id": "o4",
+   "note": "verbs-types-overview",
+   "q": "How many of the 9 categories can one verb belong to?",
+   "answer": "Several at the same time",
+   "wrong": [
+    "Exactly one",
+    "Exactly two",
+    "Only action or stative"
+   ],
+   "why": "One verb can be, for example, action, transitive and irregular all at once."
+  },
+  {
+   "id": "ac1",
+   "note": "verbs-action",
+   "q": "Which sentence uses an action verb?",
+   "answer": "He threw the ball over the fence.",
+   "wrong": [
+    "I believe you.",
+    "She owns two cats.",
+    "They seem happy."
+   ],
+   "why": "Throwing is a physical action. Believe, own and seem describe states."
+  },
+  {
+   "id": "ac2",
+   "note": "verbs-action",
+   "q": "Which -s form is spelled correctly?",
+   "answer": "fixes",
+   "wrong": [
+    "gos",
+    "studys",
+    "plaies"
+   ],
+   "why": "After -x add -es (fixes). It's goes, studies (consonant + y) and plays (vowel + y)."
+  },
+  {
+   "id": "ac3",
+   "note": "verbs-action",
+   "q": "**I play tennis.**\nWhat's the correct form with 'he'?",
+   "answer": "He plays tennis.",
+   "wrong": [
+    "He plaies tennis.",
+    "He play tennis.",
+    "He playes tennis."
+   ],
+   "why": "Vowel + y just adds -s."
+  },
+  {
+   "id": "ac4",
+   "note": "verbs-action",
+   "q": "Which negative is correct?",
+   "answer": "She doesn't eat meat.",
+   "wrong": [
+    "She don't eat meat.",
+    "She doesn't eats meat.",
+    "She not eat meat."
+   ],
+   "why": "He, she and it take 'doesn't', and the main verb goes back to its base form (eat)."
+  },
+  {
+   "id": "ac5",
+   "note": "verbs-action",
+   "q": "**Don't run!**\nWhat kind of sentence is this?",
+   "answer": "A command",
+   "wrong": [
+    "A question",
+    "A statement about the past",
+    "A third-person negative"
+   ],
+   "why": "It tells someone what not to do. 'Don't' + verb with no subject in front is a command. (\"I don't run\" would be a normal negative.)"
+  },
+  {
+   "id": "ac6",
+   "note": "verbs-action",
+   "q": "Your beginners are confident with **I play, I eat, I go**. In the lesson's order, what comes next?",
+   "answer": "Negatives: I don't play",
+   "wrong": [
+    "Past participles: eaten, gone",
+    "Modal verbs: can, must",
+    "Phrasal verbs: go out, eat up"
+   ],
+   "why": "The lesson's order: basic actions, then negatives, then third person -s, then other tenses."
+  },
+  {
+   "id": "ac7",
+   "note": "verbs-action",
+   "q": "Which word is the action verb?\n**Every morning Ana feels sleepy, so she runs.**",
+   "answer": "runs",
+   "wrong": [
+    "feels",
+    "sleepy",
+    "morning"
+   ],
+   "why": "Running is a physical action. 'Feels' here describes a state."
+  },
+  {
+   "id": "s1",
+   "note": "verbs-stative",
+   "q": "Which sentence is **wrong**?",
+   "answer": "I am knowing the answer.",
+   "wrong": [
+    "I know the answer.",
+    "I am reading the answer.",
+    "I knew the answer."
+   ],
+   "why": "'Know' is stative, so it's not normally used with -ing. 'Reading' is an action, so 'am reading' is fine."
+  },
+  {
+   "id": "s2",
+   "note": "verbs-stative",
+   "q": "In which sentence is **taste** stative?",
+   "answer": "This soup tastes salty.",
+   "wrong": [
+    "The chef is tasting the soup.",
+    "Taste the sauce first.",
+    "She tasted every cake."
+   ],
+   "why": "In the first it describes what the soup is like (a state). In the others someone is doing the tasting (an action)."
+  },
+  {
+   "id": "s3",
+   "note": "verbs-stative",
+   "q": "In which sentence is **look** an action?",
+   "answer": "He looked at the map.",
+   "wrong": [
+    "You look tired.",
+    "The house looks old.",
+    "It looks like rain."
+   ],
+   "why": "Looking at something is an action. In the others 'look' describes how things seem (a state)."
+  },
+  {
+   "id": "s4",
+   "note": "verbs-stative",
+   "q": "Which verb is stative?",
+   "answer": "belong",
+   "wrong": [
+    "throw",
+    "build",
+    "swim"
+   ],
+   "why": "'Belong' is about owning. The others are physical actions."
+  },
+  {
+   "id": "s5",
+   "note": "verbs-stative",
+   "q": "Which sentence is correct?",
+   "answer": "She wants a new phone.",
+   "wrong": [
+    "She is wanting a new phone.",
+    "She want a new phone.",
+    "She wanting a new phone."
+   ],
+   "why": "'Want' is stative, so no -ing, and 'she' takes -s."
+  },
+  {
+   "id": "s6",
+   "note": "verbs-stative",
+   "q": "Which speaking activity practises stative verbs best?",
+   "answer": "Partners ask each other which foods they love and hate",
+   "wrong": [
+    "Simon says",
+    "Acting out a morning routine",
+    "Describing a football match as it happens"
+   ],
+   "why": "Likes, dislikes and opinions bring out verbs like love, hate and want."
+  },
+  {
+   "id": "t1",
+   "note": "verbs-transitive",
+   "q": "Which sentence has a transitive verb?",
+   "answer": "The children built a sandcastle.",
+   "wrong": [
+    "The children laughed.",
+    "The children ran to the beach.",
+    "The children slept in the car."
+   ],
+   "why": "'A sandcastle' is what they built: a direct object. 'To the beach' and 'in the car' only tell you where."
+  },
+  {
+   "id": "t2",
+   "note": "verbs-transitive",
+   "q": "**My grandmother knitted a warm scarf.**\nWhat is the direct object?",
+   "answer": "a warm scarf",
+   "wrong": [
+    "scarf",
+    "warm",
+    "My grandmother"
+   ],
+   "why": "The object is the whole noun phrase, not just one word."
+  },
+  {
+   "id": "t3",
+   "note": "verbs-transitive",
+   "q": "Which sentence stops making sense if you remove the object?",
+   "answer": "She found her keys.",
+   "wrong": [
+    "He ate his lunch.",
+    "They cooked dinner.",
+    "I read the book."
+   ],
+   "why": "'She found.' isn't complete. 'He ate.', 'They cooked.' and 'I read.' still work, because those verbs go both ways."
+  },
+  {
+   "id": "t4",
+   "note": "verbs-transitive",
+   "q": "**He kicked the ball into the net.**\nWhat is the direct object?",
+   "answer": "the ball",
+   "wrong": [
+    "into the net",
+    "the net",
+    "kicked"
+   ],
+   "why": "Kicked what? The ball. 'Into the net' tells you where."
+  },
+  {
+   "id": "t5",
+   "note": "verbs-transitive",
+   "q": "Why is **\"She enjoyed.\"** not a complete sentence?",
+   "answer": "You have to enjoy something",
+   "wrong": [
+    "It needs an auxiliary verb",
+    "'Enjoy' is irregular",
+    "It needs an adverb"
+   ],
+   "why": "'Enjoy' needs a direct object: she enjoyed the film."
+  },
+  {
+   "id": "t6",
+   "note": "verbs-transitive",
+   "q": "**Cut the bread, please.**\nIs 'cut' transitive here?",
+   "answer": "Yes, 'the bread' is what gets cut",
+   "wrong": [
+    "No, commands can't have objects",
+    "No, because 'cut' is irregular",
+    "No, 'the bread' is an adverb"
+   ],
+   "why": "Commands can have objects too. Cut what? The bread."
+  },
+  {
+   "id": "t7",
+   "note": "verbs-transitive",
+   "q": "When is the best time to teach transitive verbs?",
+   "answer": "Once students are comfortable with everyday verbs",
+   "wrong": [
+    "Before any other verbs",
+    "In the very first lesson with nouns",
+    "Only at advanced level, with phrasal verbs"
+   ],
+   "why": "Students need the basic verbs first, then they can look at whether a verb takes an object."
+  },
+  {
+   "id": "it1",
+   "note": "verbs-intransitive",
+   "q": "Which sentence has an intransitive verb?",
+   "answer": "The baby giggled for ages.",
+   "wrong": [
+    "The baby grabbed my finger.",
+    "The baby dropped her toy.",
+    "The baby wants some milk."
+   ],
+   "why": "Nothing is 'giggled'. 'For ages' tells you how long, so it isn't an object."
+  },
+  {
+   "id": "it2",
+   "note": "verbs-intransitive",
+   "q": "**He arrived at the station.**\nIs 'the station' a direct object?",
+   "answer": "No, 'at the station' tells you where",
+   "wrong": [
+    "Yes, it's a noun after the verb",
+    "Yes, so 'arrived' is transitive",
+    "No, it's the subject"
+   ],
+   "why": "Arrived what? That doesn't work, so there's no object."
+  },
+  {
+   "id": "it3",
+   "note": "verbs-intransitive",
+   "q": "In which sentence is **walk** intransitive?",
+   "answer": "We walked along the beach.",
+   "wrong": [
+    "We walked the dog.",
+    "He walked her home.",
+    "They walked the kids to school."
+   ],
+   "why": "'Along the beach' says where. In the others someone or something is walked (an object)."
+  },
+  {
+   "id": "it4",
+   "note": "verbs-intransitive",
+   "q": "Which sentence is **wrong**?",
+   "answer": "She arrived the airport.",
+   "wrong": [
+    "She arrived at the airport.",
+    "She reached the airport.",
+    "She got to the airport."
+   ],
+   "why": "'Arrive' is intransitive, so it can't take an object directly. You need 'at'. 'Reach' is transitive, so it's fine."
+  },
+  {
+   "id": "it5",
+   "note": "verbs-intransitive",
+   "q": "Which verb **can't** take a direct object?",
+   "answer": "happen",
+   "wrong": [
+    "open",
+    "eat",
+    "read"
+   ],
+   "why": "You can't 'happen something'. Open, eat and read can take an object or not."
+  },
+  {
+   "id": "it6",
+   "note": "verbs-intransitive",
+   "q": "**The door opened.** / **She opened the door.**\nWhat's true about 'opened'?",
+   "answer": "Intransitive in the first, transitive in the second",
+   "wrong": [
+    "Transitive in the first, intransitive in the second",
+    "Transitive in both",
+    "Intransitive in both"
+   ],
+   "why": "In the second, 'the door' is what she opened. In the first, nothing comes after it."
+  },
+  {
+   "id": "au1",
+   "note": "verbs-auxiliary",
+   "q": "In which sentence is **have** an auxiliary?",
+   "answer": "We have eaten already.",
+   "wrong": [
+    "We have a big garden.",
+    "I have two sisters.",
+    "They have lunch at noon."
+   ],
+   "why": "It helps 'eaten'. In the others 'have' is the main verb (owning, or having lunch)."
+  },
+  {
+   "id": "au2",
+   "note": "verbs-auxiliary",
+   "q": "In which sentence is **is** the main verb?",
+   "answer": "My uncle is a pilot.",
+   "wrong": [
+    "My uncle is flying to Rome.",
+    "It is raining again.",
+    "The cake is baked fresh every day."
+   ],
+   "why": "Nothing else is a verb in that sentence. In the others 'is' helps flying, raining and baked."
+  },
+  {
+   "id": "au3",
+   "note": "verbs-auxiliary",
+   "q": "**The windows were cleaned yesterday.**\nWhich is the main verb?",
+   "answer": "cleaned",
+   "wrong": [
+    "were",
+    "windows",
+    "yesterday"
+   ],
+   "why": "'Cleaned' gives the meaning. 'Were' helps make the passive."
+  },
+  {
+   "id": "au4",
+   "note": "verbs-auxiliary",
+   "q": "**She doesn't speak French.**\nWhat job does 'does' do?",
+   "answer": "It helps make the negative",
+   "wrong": [
+    "It's the main verb",
+    "It's a modal for ability",
+    "It shows the past tense"
+   ],
+   "why": "'Speak' is the main verb. 'Do' is added for grammar, here the negative."
+  },
+  {
+   "id": "au5",
+   "note": "verbs-auxiliary",
+   "q": "How many auxiliary verbs are here?\n**I have been waiting for ages.**",
+   "answer": "2",
+   "wrong": [
+    "1",
+    "3",
+    "0"
+   ],
+   "why": "'Have' and 'been' both help the main verb 'waiting'."
+  },
+  {
+   "id": "au6",
+   "note": "verbs-auxiliary",
+   "q": "Students underline the verbs in **They are building a house.** What should they work out next?",
+   "answer": "Which verb carries the meaning and which one helps it",
+   "wrong": [
+    "Which verb is irregular",
+    "Which noun is the object",
+    "Which verb is a modal"
+   ],
+   "why": "'Building' gives the meaning, and 'are' is the helper."
+  },
+  {
+   "id": "m1",
+   "note": "verbs-modal",
+   "q": "**You can borrow my bike while I'm away.**\nWhat does 'can' express?",
+   "answer": "Permission",
+   "wrong": [
+    "Ability",
+    "Possibility",
+    "Obligation"
+   ],
+   "why": "The speaker is allowing you to use the bike."
+  },
+  {
+   "id": "m2",
+   "note": "verbs-modal",
+   "q": "**Take an umbrella. It might rain later.**\nWhat does 'might' express?",
+   "answer": "Possibility",
+   "wrong": [
+    "Permission",
+    "Ability",
+    "Obligation"
+   ],
+   "why": "Rain is possible but not certain."
+  },
+  {
+   "id": "m3",
+   "note": "verbs-modal",
+   "q": "**When I was six, I could ride a bike.**\nWhat does 'could' express?",
+   "answer": "Ability in the past",
+   "wrong": [
+    "Permission",
+    "Possibility",
+    "Advice"
+   ],
+   "why": "'Could' is the past of 'can' for ability."
+  },
+  {
+   "id": "m4",
+   "note": "verbs-modal",
+   "q": "Which sentence is the **strongest** obligation?",
+   "answer": "You must wear a helmet.",
+   "wrong": [
+    "You should wear a helmet.",
+    "You could wear a helmet.",
+    "You might wear a helmet."
+   ],
+   "why": "'Must' is obligation. 'Should' is advice, 'could' is a suggestion, and 'might' is possibility."
+  },
+  {
+   "id": "m5",
+   "note": "verbs-modal",
+   "q": "Which sentence is correct?",
+   "answer": "She can speak three languages.",
+   "wrong": [
+    "She cans speak three languages.",
+    "She can to speak three languages.",
+    "She can speaks three languages."
+   ],
+   "why": "Modals never add -s and take the base verb without 'to'."
+  },
+  {
+   "id": "m6",
+   "note": "verbs-modal",
+   "q": "**You should see a dentist about that.**\nWhat is the speaker doing?",
+   "answer": "Giving advice",
+   "wrong": [
+    "Giving a strict rule",
+    "Asking permission",
+    "Talking about ability"
+   ],
+   "why": "'Should' gives advice. A strict rule would use 'must'."
+  },
+  {
+   "id": "m7",
+   "note": "verbs-modal",
+   "q": "**The train will arrive at six.**\nHow sure is the speaker?",
+   "answer": "Very sure, almost certain",
+   "wrong": [
+    "Not sure at all",
+    "It's a polite request",
+    "They're giving permission"
+   ],
+   "why": "'Will' is close to certainty about the future."
+  },
+  {
+   "id": "m8",
+   "note": "verbs-modal",
+   "q": "Which word is **not** a modal?",
+   "answer": "want",
+   "wrong": [
+    "might",
+    "should",
+    "would"
+   ],
+   "why": "'Want' is an ordinary stative verb. It adds -s (she wants) and needs 'to' (want to go)."
+  },
+  {
+   "id": "m9",
+   "note": "verbs-modal",
+   "q": "How does the lesson suggest you group modals for teaching?",
+   "answer": "By what they express, e.g. all the ways of giving permission",
+   "wrong": [
+    "In alphabetical order",
+    "By how long each word is",
+    "Regular modals first, then irregular"
+   ],
+   "why": "Grouping by theme (ability, permission, possibility, obligation) gives students useful everyday phrases."
+  },
+  {
+   "id": "ph1",
+   "note": "verbs-phrasal",
+   "q": "**The police are looking into the robbery.**\nWhat does 'looking into' mean?",
+   "answer": "Investigating",
+   "wrong": [
+    "Looking through a window",
+    "Ignoring",
+    "Watching on TV"
+   ],
+   "why": "You can't guess it from 'look' + 'into'. That's why phrasal verbs are hard."
+  },
+  {
+   "id": "ph2",
+   "note": "verbs-phrasal",
+   "q": "**I can't put up with this noise any longer.**\nWhat does 'put up with' mean?",
+   "answer": "Tolerate",
+   "wrong": [
+    "Make louder",
+    "Write down",
+    "Clean up"
+   ],
+   "why": "'Put up with' means accept something unpleasant."
+  },
+  {
+   "id": "ph3",
+   "note": "verbs-phrasal",
+   "q": "**He cheated on the test and got away with it.**\nWhat does that mean?",
+   "answer": "He wasn't caught or punished",
+   "wrong": [
+    "He ran away from school",
+    "He won a prize for it",
+    "He failed the test"
+   ],
+   "why": "'Get away with' means do something wrong without being punished."
+  },
+  {
+   "id": "ph4",
+   "note": "verbs-phrasal",
+   "q": "**The speech dragged on for two hours.**\nWhat does 'dragged on' mean?",
+   "answer": "Went on for too long, boringly",
+   "wrong": [
+    "Was pulled across the stage",
+    "Ended suddenly",
+    "Was very exciting"
+   ],
+   "why": "Knowing 'drag' doesn't help. That's the point of the lesson's example."
+  },
+  {
+   "id": "ph5",
+   "note": "verbs-phrasal",
+   "q": "**Our flight took off an hour late.**\nWhat does 'took off' mean here?",
+   "answer": "Left the ground",
+   "wrong": [
+    "Was removed",
+    "Was cancelled",
+    "Got cheaper"
+   ],
+   "why": "The same phrasal verb means 'remove' with clothes. The context decides."
+  },
+  {
+   "id": "ph6",
+   "note": "verbs-phrasal",
+   "q": "Which sentence has a phrasal verb?",
+   "answer": "Please turn down the music.",
+   "wrong": [
+    "Please turn left.",
+    "Please go home.",
+    "Please sit there."
+   ],
+   "why": "'Turn down' means make quieter, which you can't get from 'turn' + 'down'."
+  },
+  {
+   "id": "ph7",
+   "note": "verbs-phrasal",
+   "q": "What's the best way to teach **take off**?",
+   "answer": "Show it in several sentences: a plane, a coat, a day off work",
+   "wrong": [
+    "Teach 20 phrasal verbs in one lesson",
+    "Give one definition to memorise",
+    "Translate 'take' and 'off' separately"
+   ],
+   "why": "One phrasal verb can have several meanings, so show it in lots of contexts, a few at a time."
+  },
+  {
+   "id": "rg1",
+   "note": "verbs-regular",
+   "q": "What's the past of **stop**?",
+   "answer": "stopped",
+   "wrong": [
+    "stoped",
+    "stoppd",
+    "stopping"
+   ],
+   "why": "Short words often double the last letter: stop, stopped."
+  },
+  {
+   "id": "rg2",
+   "note": "verbs-regular",
+   "q": "What's the past of **carry**?",
+   "answer": "carried",
+   "wrong": [
+    "carryed",
+    "carryied",
+    "carred"
+   ],
+   "why": "Consonant + y changes to -ied."
+  },
+  {
+   "id": "rg3",
+   "note": "verbs-regular",
+   "q": "What's the past of **enjoy**?",
+   "answer": "enjoyed",
+   "wrong": [
+    "enjoied",
+    "enjoyd",
+    "enjoyyed"
+   ],
+   "why": "Vowel + y just adds -ed."
+  },
+  {
+   "id": "rg4",
+   "note": "verbs-regular",
+   "q": "Fill the gap with **live**.\n**I have ___ in this city for years.**",
+   "answer": "lived",
+   "wrong": [
+    "livved",
+    "liveed",
+    "lifed"
+   ],
+   "why": "After -e just add -d. After 'have' you use the past participle, which is the same as the past for regular verbs."
+  },
+  {
+   "id": "rg5",
+   "note": "verbs-regular",
+   "q": "Which verb is regular?",
+   "answer": "arrive",
+   "wrong": [
+    "bring",
+    "fly",
+    "choose"
+   ],
+   "why": "arrive, arrived, arrived. Bring (brought), fly (flew) and choose (chose) are irregular."
+  },
+  {
+   "id": "rg6",
+   "note": "verbs-regular",
+   "q": "Which set of forms is correct?",
+   "answer": "dance / danced / danced",
+   "wrong": [
+    "dance / danced / dancen",
+    "cry / cryed / cryed",
+    "plan / planed / planed"
+   ],
+   "why": "It's cried (consonant + y) and planned (doubled letter)."
+  },
+  {
+   "id": "rg7",
+   "note": "verbs-regular",
+   "q": "What's true about the past participle?",
+   "answer": "It's the form after 'have', as in 'I have walked'",
+   "wrong": [
+    "It's a tense of its own",
+    "It always ends in -ing",
+    "Only irregular verbs have one"
+   ],
+   "why": "It isn't a tense. It's a form used in tenses like 'have walked' and in the passive."
+  },
+  {
+   "id": "ir1",
+   "note": "verbs-irregular",
+   "q": "What's the past participle of **write**?",
+   "answer": "written",
+   "wrong": [
+    "wrote",
+    "writed",
+    "writen"
+   ],
+   "why": "write, wrote, written."
+  },
+  {
+   "id": "ir2",
+   "note": "verbs-irregular",
+   "q": "Which verb has all three forms the same?",
+   "answer": "hit",
+   "wrong": [
+    "sit",
+    "bite",
+    "eat"
+   ],
+   "why": "hit, hit, hit. Compare sit, sat, sat and bite, bit, bitten."
+  },
+  {
+   "id": "ir3",
+   "note": "verbs-irregular",
+   "q": "**drink** follows the same pattern as **sing / sang / sung**. What are its past and past participle?",
+   "answer": "drank, drunk",
+   "wrong": [
+    "drunk, drank",
+    "drinked, drinked",
+    "drank, drank"
+   ],
+   "why": "drink, drank, drunk, just like sing, sang, sung."
+  },
+  {
+   "id": "ir4",
+   "note": "verbs-irregular",
+   "q": "Which sentence is correct?",
+   "answer": "I have never seen that film.",
+   "wrong": [
+    "I have never saw that film.",
+    "I have never seed that film.",
+    "I never seen that film."
+   ],
+   "why": "After 'have' you need the past participle: seen."
+  },
+  {
+   "id": "ir5",
+   "note": "verbs-irregular",
+   "q": "Which verb is irregular?",
+   "answer": "teach",
+   "wrong": [
+    "reach",
+    "watch",
+    "touch"
+   ],
+   "why": "teach, taught, taught. Reach, watch and touch just add -ed."
+  },
+  {
+   "id": "ir6",
+   "note": "verbs-irregular",
+   "q": "Which statement about irregular verbs is true?",
+   "answer": "Their past forms don't just add -ed",
+   "wrong": [
+    "Their three forms are always all different",
+    "They can't take an object",
+    "They're always phrasal verbs"
+   ],
+   "why": "Some irregular verbs have two or even three forms the same (put, put, put)."
+  },
+  {
+   "id": "ir7",
+   "note": "verbs-irregular",
+   "q": "Which set of forms for **buy** is correct?",
+   "answer": "buy / bought / bought",
+   "wrong": [
+    "buy / bought / boughten",
+    "buy / buyed / buyed",
+    "buy / brought / brought"
+   ],
+   "why": "'Brought' comes from 'bring', a different verb."
+  },
+  {
+   "id": "ir8",
+   "note": "verbs-irregular",
+   "q": "Fill the gap with **ring**.\n**The school bell ___ at nine this morning.**",
+   "answer": "rang",
+   "wrong": [
+    "rung",
+    "ringed",
+    "ring"
+   ],
+   "why": "Past: rang. 'Rung' is the past participle (it has rung)."
+  }
+ ]
+}

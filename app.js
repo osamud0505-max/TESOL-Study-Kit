@@ -362,11 +362,19 @@ document.addEventListener("keydown", e => {
   else if (flipped && e.key === "2") grade(cur, true);
 });
 
-// ---------- quiz: one question at a time, built only from your notes ----------
-let quiz = null;
-const ASKS = [["definition", "Which term matches this definition?", "f-def"], ["example", "These are examples of which term?", "f-ex"], ["tip", "This teaching tip is for which term?", "f-tip"]];
-// "New stuff": notes from your most recent lesson day. If that day has fewer than 4 terms,
-// the day before is added too, because a quiz needs 4 different answers.
+// ---------- quiz: one question at a time, from questions.json ----------
+// Questions are written separately from the notes, with new sentences, so you have to apply
+// what you learned rather than recognise your own wording. Each question belongs to one note.
+let quiz = null, bank = null, bankState = "idle";
+const SEEN_KEY = "tesol-kit-seen";
+function loadBank() {
+  if (bankState !== "idle") return;
+  bankState = "loading";
+  fetch("questions.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(j => { bank = j.questions || []; bankState = "ok"; if (route() === "quiz") { buildQuiz(); renderQuiz(); } })
+    .catch(() => { bankState = "error"; if (route() === "quiz") renderQuiz(); });
+}
+// "New stuff": notes from your most recent lesson day (plus earlier days if that day has fewer than 4 terms).
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const niceDay = d => { const [y, m, dd] = d.split("-"); return `${+dd} ${MONTHS[+m - 1]}`; };
 function newestNotes() {
@@ -381,19 +389,38 @@ function newestNotes() {
 function quizPool() {
   return ui.quizScope === "new" ? newestNotes().list : notes.filter(n => ui.quizModule === "All" || n.module === ui.quizModule);
 }
+const qfmt = t => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\n/g, "<br>");
+function markSeen(id) {
+  try { const seen = JSON.parse(localStorage.getItem(SEEN_KEY) || "[]"); if (!seen.includes(id)) { seen.push(id); localStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } } catch (e) {}
+}
 function buildQuiz() {
-  const pool = quizPool();
-  const terms = [...new Set(pool.map(n => n.term))];
-  if (terms.length < 4) { quiz = { short: true }; return; }
-  const items = [];
-  // quizSkip (set in notes.json) leaves out fields that could fit more than one term, e.g. the same tip for regular and irregular verbs.
-  pool.forEach(n => ASKS.forEach(([f, ask, cls]) => { if (n[f] && !(n.quizSkip || []).includes(f)) items.push({ n, f, ask, cls }); }));
-  const picked = [], used = new Set();
-  for (const it of shuffle(items)) { if (picked.length >= 10) break; if (!used.has(it.n.id)) { picked.push(it); used.add(it.n.id); } }
-  for (const it of shuffle(items)) { if (picked.length >= 10) break; if (!picked.includes(it)) picked.push(it); }
-  quiz = { short: false, i: 0, picks: [], qs: shuffle(picked).map(({ n, f, ask, cls }) => {
-    const o = shuffle([n.term, ...shuffle(terms.filter(t => t !== n.term)).slice(0, 3)]);
-    return { id: n.id, ask, cls, text: n[f], o, a: o.indexOf(n.term), term: n.term };
+  if (bankState !== "ok") { quiz = null; loadBank(); return; }
+  const byId = Object.fromEntries(notes.map(n => [n.id, n]));
+  const poolIds = new Set(quizPool().map(n => n.id));
+  const avail = bank.filter(q => poolIds.has(q.note) && byId[q.note]);
+  if (avail.length < 4) { quiz = { short: true }; return; }
+  // Questions you've already had come back only once you've seen every question in this set.
+  let seen = [];
+  try { seen = JSON.parse(localStorage.getItem(SEEN_KEY) || "[]"); } catch (e) {}
+  let fresh = avail.filter(q => !seen.includes(q.id));
+  const take = [];
+  // Spread the questions across topics: one per note first, then fill up.
+  const fill = list => {
+    const usedNotes = new Set(take.map(q => q.note));
+    for (const q of shuffle(list)) { if (take.length >= 10) break; if (!usedNotes.has(q.note) && !take.includes(q)) { take.push(q); usedNotes.add(q.note); } }
+    for (const q of shuffle(list)) { if (take.length >= 10) break; if (!take.includes(q)) take.push(q); }
+  };
+  fill(fresh);
+  if (take.length < 10) {
+    // Everything here has been seen: start a new round for this set.
+    const ids = new Set(avail.map(q => q.id));
+    seen = seen.filter(id => !ids.has(id));
+    fill(avail);
+  }
+  try { localStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } catch (e) {}
+  quiz = { short: false, i: 0, picks: [], qs: shuffle(take).map(q => {
+    const o = shuffle([q.answer, ...q.wrong]);
+    return { qid: q.id, id: q.note, term: byId[q.note].term, module: byId[q.note].module, q: q.q, o, a: o.indexOf(q.answer), answer: q.answer, why: q.why };
   }) };
 }
 function renderQuiz() {
@@ -403,13 +430,14 @@ function renderQuiz() {
   const scopeInfo = ui.quizScope === "new"
     ? (fresh.list.length ? `<div class="fblock f-ex"><span class="lab">Your newest lesson${fresh.days.length > 1 ? "s" : ""}: ${fresh.days.map(niceDay).join(" and ")}</span><p>${fresh.list.map(n => esc(n.term)).join(", ")}</p></div>` : "")
     : moduleChips(ui.quizModule, "qmod");
-  const head = `<div><h1>Quick quiz</h1><p class="sub">Made from your own notes. One question at a time.</p></div>${statusBanner()}${scope}${scopeInfo}`;
+  const head = `<div><h1>Quick quiz</h1><p class="sub">New sentences to test what you learned. Your notes won't give you the answer.</p></div>${statusBanner()}${scope}${scopeInfo}`;
   const bind = () => {
     view.querySelectorAll("[data-qmod]").forEach(b => b.addEventListener("click", () => { ui.quizModule = b.dataset.qmod; saveUi(); buildQuiz(); renderQuiz(); }));
     view.querySelectorAll("[data-qs]").forEach(b => b.addEventListener("click", () => { ui.quizScope = b.dataset.qs; saveUi(); buildQuiz(); renderQuiz(); }));
   };
+  if (bankState === "error") { view.innerHTML = head + `<div class="empty">Couldn't load the questions. Check your internet and open the Quiz again.</div>`; bind(); bankState = "idle"; return; }
   if (!quiz) { view.innerHTML = head + `<div class="empty">Loading…</div>`; bind(); return; }
-  if (quiz.short) { view.innerHTML = head + `<div class="empty">A quiz needs at least 4 different notes${ui.quizModule === "All" ? "" : " in this module"}. Add more notes${ui.quizModule === "All" ? "" : " or pick All modules"}.</div>`; bind(); return; }
+  if (quiz.short) { view.innerHTML = head + `<div class="empty">There aren't enough questions for this module yet. Pick All modules.</div>`; bind(); return; }
   const { qs, i, picks } = quiz, total = qs.length;
   const right = picks.filter((p, k) => p === qs[k].a).length;
   const dots = `<div class="dots">${qs.map((q, k) => `<i class="${k < picks.length ? (picks[k] === q.a ? "g" : "b") : k === i ? "c" : ""}"></i>`).join("")}</div>`;
@@ -417,7 +445,7 @@ function renderQuiz() {
     const missed = qs.filter((q, k) => picks[k] !== q.a);
     view.innerHTML = head + `<div class="done"><span class="big">${right === total ? "Perfect score!" : right >= total * .8 ? "Great job!" : "Quiz done!"}</span>${ring(right, total)}
       <p style="margin:0">You got <b>${right}</b> of ${total} right.</p>
-      ${missed.length ? `<div style="text-align:left;width:100%;display:grid;gap:.4rem"><h2>Go over these</h2>${missed.map(q => `<div class="fblock ${q.cls}"><span class="lab">${esc(q.term)}</span>${fmt(q.text)}</div>`).join("")}</div>` : ""}
+      ${missed.length ? `<div style="text-align:left;width:100%;display:grid;gap:.4rem"><h2>Go over these</h2>${missed.map(q => `<div class="fblock f-tip"><span class="lab">${esc(q.term)}</span><p>${qfmt(q.q)}</p><p><b>Answer:</b> ${esc(q.answer)}</p><p>${esc(q.why)}</p></div>`).join("")}</div>` : ""}
       <div class="row-btns"><button class="btn primary big" id="q-new">New quiz</button>${missed.length ? `<button class="btn big" id="q-cards">Flashcards for these</button>` : ""}</div></div>`;
     bind();
     if (!quiz.celebrated) { quiz.celebrated = true; addXP(15); if (right === total) confetti(innerWidth / 2, innerHeight / 3); }
@@ -428,17 +456,17 @@ function renderQuiz() {
   const q = qs[i], answered = picks.length > i, pick = picks[i];
   view.innerHTML = head + dots + `
     <div class="qcard ${answered && pick !== q.a ? "shake" : ""}">
-      <span class="ask fblock ${q.cls}" style="padding:.3rem .8rem;border-left:0;justify-self:start"><span class="lab" style="margin:0">Question ${i + 1} of ${total}</span></span>
-      <p class="qtext"><b>${q.ask}</b></p>
-      <div class="fblock ${q.cls}">${fmt(q.text)}</div>
+      <span class="ask fblock f-def" style="padding:.3rem .8rem;border-left:0;justify-self:start"><span class="lab" style="margin:0">Question ${i + 1} of ${total}</span></span>
+      <p class="qtext">${qfmt(q.q)}</p>
       <div class="qopts">${q.o.map((t, j) => `<button type="button" class="qopt ${answered ? (j === q.a ? "right" : j === pick ? "wrong" : "") : ""}" data-j="${j}" ${answered ? "disabled" : ""}><span class="let">${"ABCD"[j]}</span>${esc(t)}</button>`).join("")}</div>
       ${answered ? (pick === q.a
-        ? `<div class="feedback ok"><span class="grow">Yes! That's right.</span><button class="btn good" id="q-next">${i + 1 < total ? "Next question" : "See my score"}</button></div>`
-        : `<div class="feedback no"><span class="grow">Not this time. It's <b>${esc(q.term)}</b>.</span><button class="btn primary" id="q-next">${i + 1 < total ? "Next question" : "See my score"}</button></div>`) : ""}
+        ? `<div class="feedback ok"><span class="grow">Yes! That's right. ${esc(q.why)}</span><button class="btn good" id="q-next">${i + 1 < total ? "Next question" : "See my score"}</button></div>`
+        : `<div class="feedback no"><span class="grow">Not this time. The answer is <b>${esc(q.answer)}</b>. ${esc(q.why)}<br><small>Topic: ${esc(q.term)}</small></span><button class="btn primary" id="q-next">${i + 1 < total ? "Next question" : "See my score"}</button></div>`) : ""}
     </div>`;
   bind();
   view.querySelectorAll(".qopt").forEach(b => b.addEventListener("click", e => {
     const j = +b.dataset.j; quiz.picks[i] = j;
+    markSeen(q.qid);
     if (j === q.a) { addXP(10, e.clientX, e.clientY); confetti(e.clientX, e.clientY); } else { addXP(1); setConfidence(q.id, "shaky"); }
     renderQuiz(); $("q-next")?.focus();
   }));
