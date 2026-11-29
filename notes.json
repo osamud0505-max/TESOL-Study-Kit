@@ -360,6 +360,38 @@
    "source": "Affixes: Introduction",
    "order": 22,
    "added": "2026-11-29"
+  },
+  {
+   "id": "affix-prefix-rules",
+   "term": "Prefix rules",
+   "emoji": "🧲",
+   "easy": "Which 'not' prefix you use depends on the first letter of the word.",
+   "hook": "Copy the first letter: L → iL (illegal), R → iR (irregular). For M, B and P, your lips close to say them, so use the closed-lips prefix iM (immature, imbalance, impatient).",
+   "definition": "Students often struggle to match prefixes with the right base words (a native speaker knows 'unlegal' and 'imlegal' are wrong, but learners don't). For negative prefixes (ones that give the opposite meaning) there are rough rules that work in most cases.",
+   "example": "Word starts with | Prefix | Examples\nl | il | illegal, illegible\nr | ir | irrelevant, irresponsible\nm, b or p | im | impatient, immature, imbalance",
+   "tip": "Learning these rules lets students work out what words mean and build new words by themselves. Piecing together a new word for the first time gives a huge sense of achievement.",
+   "watch": "The course calls these 'rough' rules, and they are. They tell you which spelling of the 'in' prefix to use (il, ir or im instead of in). They don't tell you whether a word takes 'un' instead: unlucky, unreal, unbelievable and unpopular all break the pattern. Other words just take 'in': incorrect, inactive.\nThe double letter is the prefix's last letter plus the word's first letter: il + legal = illegal, ir + relevant = irrelevant, im + mature = immature.",
+   "module": "Teaching Grammar",
+   "confidence": "new",
+   "source": "Affixes: Rules of use",
+   "order": 23,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "affix-suffix-rules",
+   "term": "Suffix rules",
+   "emoji": "🪄",
+   "easy": "Suffixes can change the spelling, don't fit every word, and can mean different things on different word types.",
+   "hook": "Three S's. Spelling can change (beauty → beautiful). Some words only (learn which suffix fits which word). Same ending, different job (big → bigger = more big, train → trainer = a person).",
+   "definition": "There aren't many suffix rules that work widely, but students should know three points. 1: Unlike prefixes, suffixes can change the spelling of the base word, which makes the base word harder to spot. 2: Not every suffix fits every base word, and there's less pattern than with prefixes, so students learn them word by word. 3: The same suffix can mean different things depending on the type of word it's attached to.",
+   "example": "Rule | Example\nSpelling can change | beauty + ful = beautiful\nNot every suffix fits every word | learn them word by word\nMeaning depends on the word type | big + er = bigger (more big)\nMeaning depends on the word type | train + er = trainer (someone who trains)",
+   "tip": "Learning these rules lets students work out what words mean and build new words by themselves. Piecing together a new word for the first time gives a huge sense of achievement.",
+   "watch": "More common spelling changes: y becomes i (happy → happiness, beauty → beautiful), but y stays before -ing (study → studying). Short words often double the last letter: big → bigger. As a suffix, 'ful' has only one l: beautiful, not beautifull.\nThe course writes ''er' + big'. The suffix actually goes on the end: big + er.",
+   "module": "Teaching Grammar",
+   "confidence": "new",
+   "source": "Affixes: Rules of use",
+   "order": 24,
+   "added": "2026-11-29"
   }
  ],
  "startStats": {

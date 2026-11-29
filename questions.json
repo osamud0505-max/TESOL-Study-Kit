@@ -1751,6 +1751,162 @@
     "lesson"
    ],
    "why": "fear + less = without fear. 'Unless', 'bless' and 'lesson' just contain the letters. They don't mean 'without' anything."
+  },
+  {
+   "id": "pr1",
+   "note": "affix-prefix-rules",
+   "q": "What's the opposite of **legal**?",
+   "answer": "illegal",
+   "wrong": [
+    "unlegal",
+    "imlegal",
+    "irlegal"
+   ],
+   "why": "The word starts with l, so the prefix is il."
+  },
+  {
+   "id": "pr2",
+   "note": "affix-prefix-rules",
+   "q": "What's the opposite of **possible**?",
+   "answer": "impossible",
+   "wrong": [
+    "inpossible",
+    "unpossible",
+    "ilpossible"
+   ],
+   "why": "The word starts with p, so the prefix is im."
+  },
+  {
+   "id": "pr3",
+   "note": "affix-prefix-rules",
+   "q": "What's the opposite of **regular**?",
+   "answer": "irregular",
+   "wrong": [
+    "unregular",
+    "inregular",
+    "imregular"
+   ],
+   "why": "The word starts with r, so the prefix is ir."
+  },
+  {
+   "id": "pr4",
+   "note": "affix-prefix-rules",
+   "q": "What's the opposite of **mature**?",
+   "answer": "immature",
+   "wrong": [
+    "unmature",
+    "inmature",
+    "ilmature"
+   ],
+   "why": "The word starts with m, so the prefix is im. That's why it has two m's."
+  },
+  {
+   "id": "pr5",
+   "note": "affix-prefix-rules",
+   "q": "Why does **illegal** have two l's?",
+   "answer": "il + legal: the prefix ends in l and the word starts with l",
+   "wrong": [
+    "It's an old spelling mistake",
+    "Because 'legal' is irregular",
+    "A suffix doubled the letter"
+   ],
+   "why": "Same with irrelevant (ir + relevant) and immature (im + mature)."
+  },
+  {
+   "id": "pr6",
+   "note": "affix-prefix-rules",
+   "q": "The rough rule says words starting with **b** take 'im'. Which word breaks the rule?",
+   "answer": "unbelievable",
+   "wrong": [
+    "imbalance",
+    "impolite",
+    "immoral"
+   ],
+   "why": "'Believable' starts with b but takes 'un'. That's why the course calls these rules rough."
+  },
+  {
+   "id": "pr7",
+   "note": "affix-prefix-rules",
+   "q": "The il / ir / im rules are for which kind of prefix?",
+   "answer": "Prefixes that give the opposite meaning",
+   "wrong": [
+    "Prefixes meaning 'again'",
+    "Prefixes meaning 'before'",
+    "Suffixes that change spelling"
+   ],
+   "why": "They're negative prefixes: legal → illegal, the opposite."
+  },
+  {
+   "id": "su1",
+   "note": "affix-suffix-rules",
+   "q": "**beauty + ful** = ?",
+   "answer": "beautiful",
+   "wrong": [
+    "beautyful",
+    "beautifull",
+    "beautyfull"
+   ],
+   "why": "The y changes to i, and the suffix 'ful' has one l."
+  },
+  {
+   "id": "su2",
+   "note": "affix-suffix-rules",
+   "q": "**This box is bigger.**\nWhat does '-er' mean here?",
+   "answer": "more",
+   "wrong": [
+    "a person who does it",
+    "without",
+    "become"
+   ],
+   "why": "big + er = more big. On a verb like 'train', -er means a person instead."
+  },
+  {
+   "id": "su3",
+   "note": "affix-suffix-rules",
+   "q": "Why can **happiness** be hard for students to split into parts?",
+   "answer": "The y in 'happy' became i, so the base word is hidden",
+   "wrong": [
+    "'ness' is a prefix",
+    "It has no base word",
+    "It's an irregular verb"
+   ],
+   "why": "Suffixes can change the spelling of the base word, unlike prefixes."
+  },
+  {
+   "id": "su4",
+   "note": "affix-suffix-rules",
+   "q": "Which statement matches the lesson's suffix rules?",
+   "answer": "Students mostly learn which suffixes fit which words, one word at a time",
+   "wrong": [
+    "Every suffix fits every word",
+    "Suffixes never change the spelling",
+    "A suffix always means the same thing"
+   ],
+   "why": "There's less of a pattern than with prefixes."
+  },
+  {
+   "id": "su5",
+   "note": "affix-suffix-rules",
+   "q": "**teach + er** and **fast + er**\nWhat's true?",
+   "answer": "Same suffix, different meanings: a person, and 'more fast'",
+   "wrong": [
+    "Both mean a person",
+    "Both mean 'more'",
+    "Neither makes a real word"
+   ],
+   "why": "Teach is a verb (teacher = person). Fast is an adjective (faster = more fast)."
+  },
+  {
+   "id": "su6",
+   "note": "affix-suffix-rules",
+   "q": "Why does the lesson call it a huge moment when a student builds a new word by themselves?",
+   "answer": "It gives them a real sense of achievement",
+   "wrong": [
+    "It means they've finished the course",
+    "They no longer need to learn vocabulary",
+    "It proves they know every English word"
+   ],
+   "why": "Being able to work out and build words is very motivating."
   }
  ]
 }
