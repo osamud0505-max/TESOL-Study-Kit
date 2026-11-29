@@ -6,7 +6,7 @@ const MODULES = [
 const MCOL = Object.fromEntries(MODULES);
 const mcol = m => MCOL[m] || "#c9cbd6";
 const CONF = { new: "New", shaky: "Shaky", okay: "Okay", solid: "Solid" };
-const FIELDS = [["definition", "Definition", "f-def"], ["example", "Examples", "f-ex"], ["tip", "Teaching tip", "f-tip"], ["watch", "Watch out", "f-watch"]];
+const FIELDS = [["easy", "In plain words", "f-easy"], ["hook", "Memory trick", "f-hook"], ["definition", "Course definition", "f-def"], ["example", "Examples", "f-ex"], ["tip", "Teaching tip", "f-tip"], ["watch", "Watch out", "f-watch"]];
 const view = document.getElementById("view");
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -296,7 +296,9 @@ $("calm-seg").addEventListener("click", e => { const v = e.target.closest("butto
 document.addEventListener("keydown", e => { if (e.key === "Escape") { if (!ed.hidden) closeEditor(); st.hidden = true; } });
 
 // ---------- flashcards ----------
-let deck = null, pos = 0, flipped = false, results = [];
+let deck = null, pos = 0, flipped = false, results = [], more = false;
+// The card itself shows the easy-to-remember version. The course wording sits underneath, one tap away.
+const CARD_FIELDS = ["easy", "hook", "example"];
 function buildDeck() {
   let ns = notes.filter(n => ui.cardModule === "All" || n.module === ui.cardModule);
   if (ui.cardFilter === "weak") ns = ns.filter(n => ["new", "shaky", undefined].includes(n.confidence));
@@ -321,14 +323,16 @@ function renderCards() {
       <div class="stage">
         <div class="dots" aria-label="Card ${pos + 1} of ${d.length}">${d.map((_, i) => `<i class="${i < pos ? (results[i] ? "g" : "b") : i === pos ? "c" : ""}"></i>`).join("")}</div>
         <div class="cardwrap"><button type="button" class="flash ${flipped ? "flipped" : ""}" id="flash" aria-label="${flipped ? "Show the front" : "Flip to see the answer"}" style="--m:${mcol(cur.module)}">
-          <div class="face" aria-hidden="${flipped}"><span class="k">${esc(cur.module)}</span><span class="front-term">${esc(cur.term)}</span><span class="tap">Tap to flip</span></div>
-          <div class="face back" aria-hidden="${!flipped}"><span class="k">${esc(cur.term)}</span>${FIELDS.filter(([k]) => cur[k]).map(([k, l, cls]) => `<div class="fblock ${cls}"><span class="lab">${l}</span>${fmt(cur[k])}</div>`).join("") || `<p>No details yet. Edit this note to add some.</p>`}</div>
+          <div class="face" aria-hidden="${flipped}"><span class="k">${esc(cur.module)}</span>${cur.emoji ? `<span class="front-emoji" aria-hidden="true">${esc(cur.emoji)}</span>` : ""}<span class="front-term">${esc(cur.term)}</span><span class="tap">Can you say what it means? Tap to check</span></div>
+          <div class="face back" aria-hidden="${!flipped}"><span class="k">${esc(cur.term)}</span>${(() => { const front = FIELDS.filter(([k]) => cur[k] && (CARD_FIELDS.includes(k) || !(cur.easy || cur.hook))); return front.map(([k, l, cls]) => `<div class="fblock ${cls}"><span class="lab">${l}</span>${fmt(cur[k])}</div>`).join("") || `<p>No details yet. Edit this note to add some.</p>`; })()}</div>
         </button></div>
+        ${flipped && (cur.easy || cur.hook) ? (() => { const rest = FIELDS.filter(([k]) => cur[k] && !CARD_FIELDS.includes(k)); return rest.length ? `<div class="more-wrap"><button type="button" class="btn" id="c-more" aria-expanded="${more}">${more ? "Hide the course wording" : "See the course wording"}</button>${more ? rest.map(([k, l, cls]) => `<div class="fblock ${cls}"><span class="lab">${l}</span>${fmt(cur[k])}</div>`).join("") : ""}</div>` : ""; })() : ""}
         ${flipped ? `<div class="flash-actions"><button class="btn bad big" id="c-shaky">Still shaky</button><button class="btn good big" id="c-got">I knew it!</button></div>` : `<div class="flash-actions"><button class="btn primary big" style="grid-column:1/-1" id="c-flip">Show answer</button></div>`}
       </div>`}`;
   view.querySelectorAll("[data-cmod]").forEach(b => b.addEventListener("click", () => { ui.cardModule = b.dataset.cmod; saveUi(); buildDeck(); renderCards(); }));
   view.querySelectorAll("[data-cf]").forEach(b => b.addEventListener("click", () => { ui.cardFilter = b.dataset.cf; saveUi(); buildDeck(); renderCards(); }));
   $("c-skip")?.addEventListener("click", () => { pos++; flipped = false; renderCards(); });
+  $("c-more")?.addEventListener("click", () => { more = !more; renderCards(); });
   const flip = () => { flipped = !flipped; const f = $("flash"); if (f && !calm()) { f.classList.toggle("flipped", flipped); setTimeout(renderCards, 420); } else renderCards(); };
   $("flash")?.addEventListener("click", flip);
   $("c-flip")?.addEventListener("click", flip);
@@ -345,7 +349,7 @@ function grade(n, ok, e) {
   results[pos] = ok;
   addXP(ok ? 5 : 2, e?.clientX, e?.clientY);
   if (ok) confetti(e?.clientX ?? innerWidth / 2, e?.clientY ?? innerHeight / 2);
-  pos++; flipped = false; renderCards();
+  pos++; flipped = false; more = false; renderCards();
 }
 function ring(got, total) {
   const p = total ? got / total : 0, r = 58, C = 2 * Math.PI * r;

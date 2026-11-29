@@ -11,7 +11,10 @@
    "confidence": "shaky",
    "source": "Session notes, 20 Nov 2026",
    "order": 1,
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "emoji": "🍎",
+   "easy": "A name for a person, place, thing or idea.",
+   "hook": "Think PPTI: Person, Place, Thing, Idea. Quick test: can you put 'the' or 'a' in front? The girl, the street, the pen, the love. If yes, it's probably a noun."
   },
   {
    "id": "pos-pronouns",
@@ -24,7 +27,10 @@
    "confidence": "new",
    "source": "Session notes, 20 Nov 2026",
    "order": 2,
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "emoji": "👉",
+   "easy": "A short word that stands in for a noun, so you don't have to repeat it.",
+   "hook": "PRO-noun = FOR a noun ('pro' means 'for'). 'Sara is late. SHE missed the bus.' 'She' is doing Sara's job."
   },
   {
    "id": "pos-verbs",
@@ -37,7 +43,10 @@
    "confidence": "shaky",
    "source": "Session notes, 20 Nov 2026",
    "order": 3,
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "emoji": "🏃",
+   "easy": "The doing or being word.",
+   "hook": "Put 'I' or 'they' in front: 'they eat', 'they sleep', 'they think'. If it makes sense, it's a verb. 'They pen' doesn't, so 'pen' isn't one."
   },
   {
    "id": "pos-adjectives",
@@ -50,7 +59,10 @@
    "confidence": "new",
    "source": "Session notes, 20 Nov 2026",
    "order": 4,
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "emoji": "🎨",
+   "easy": "A describing word for a noun. It tells you what something is like.",
+   "hook": "ADJective ADDs detail to a noun. Ask 'What kind?' What kind of car? A RED car. What kind of day? A COLD day."
   },
   {
    "id": "pos-prepositions",
@@ -63,7 +75,10 @@
    "confidence": "shaky",
    "source": "Session notes, 20 Nov 2026",
    "order": 5,
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "emoji": "📦",
+   "easy": "A small word that shows where something is compared to something else (and sometimes when).",
+   "hook": "The box trick: anything a cat can be with a box. The cat is IN, ON, UNDER, BEHIND, IN FRONT OF the box."
   },
   {
    "id": "pos-conjunctions",
@@ -76,7 +91,10 @@
    "confidence": "shaky",
    "source": "Session notes, 20 Nov 2026",
    "order": 6,
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "emoji": "🔗",
+   "easy": "A joining word. It links words, ideas or sentences.",
+   "hook": "A junction is where roads join, and a conjunction is where ideas join. The equal joiners spell FANBOYS: for, and, nor, but, or, yet, so. If, because, when and although join on a part that can't stand alone."
   },
   {
    "id": "pos-adverbs",
@@ -89,7 +107,10 @@
    "confidence": "shaky",
    "source": "Session notes, 20 Nov 2026",
    "order": 7,
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "emoji": "⏱️",
+   "easy": "A word that tells you more about a verb (or an adjective or another adverb).",
+   "hook": "ADverb ADDs to a VERB. It answers How? When? Where? How much? She sang badly (how), later (when), here (where), very well (how much). Many end in -ly, but not all."
   },
   {
    "id": "pos-interjections",
@@ -102,7 +123,10 @@
    "confidence": "shaky",
    "source": "Session notes, 20 Nov 2026",
    "order": 8,
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "emoji": "😮",
+   "easy": "A short burst of feeling.",
+   "hook": "It's the word you'd shout or gasp. Usually it comes first, with ! or a comma after it: Oops! Wow! Uh oh, I'm late."
   },
   {
    "id": "pos-determiners",
@@ -115,7 +139,10 @@
    "confidence": "shaky",
    "source": "Session notes, 20 Nov 2026",
    "order": 9,
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "emoji": "☝️",
+   "easy": "A word right before a noun that tells you which one or how many.",
+   "hook": "Point and count. Which one? THE, THIS, THAT. How many? TEN, MANY. It always comes first, even before adjectives: THE big dog, THOSE red shoes."
   },
   {
    "id": "verbs-types-overview",
@@ -128,7 +155,10 @@
    "confidence": "shaky",
    "source": "Types of verb: Introduction",
    "order": 10,
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "emoji": "🗂️",
+   "easy": "Verbs can be sorted 9 ways, and one verb can have several labels at once.",
+   "hook": "3 pairs plus 3 extras. Pairs: action/stative, transitive/intransitive, regular/irregular. Extras: auxiliary, modal, phrasal."
   },
   {
    "id": "verbs-action",
@@ -141,7 +171,10 @@
    "confidence": "shaky",
    "source": "Types of verb: Action and stative",
    "order": 11,
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "emoji": "🤸",
+   "easy": "A verb for something you do.",
+   "hook": "Can you mime it in Simon says? Run, eat, jump: yes, so it's an action. You can't mime 'know'."
   },
   {
    "id": "verbs-stative",
@@ -154,7 +187,10 @@
    "confidence": "shaky",
    "source": "Types of verb: Action and stative",
    "order": 12,
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "emoji": "🧠",
+   "easy": "A verb for something you think, feel, sense or own. It's a state, not an action.",
+   "hook": "STATive = STATE: it just stays. Test: add -ing. 'I'm knowing' and 'I'm wanting' sound wrong, so they're stative."
   },
   {
    "id": "verbs-transitive",
@@ -167,7 +203,10 @@
    "confidence": "new",
    "source": "Types of verb: Transitive, intransitive, auxiliary, modal",
    "order": 13,
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "emoji": "🎯",
+   "easy": "A verb that needs a 'what' or 'who' after it.",
+   "hook": "TRANSitive TRANSfers the action onto something. Ask 'verb + what?' She bought... what? A car. If the sentence feels unfinished without it, it's transitive."
   },
   {
    "id": "verbs-intransitive",
@@ -183,7 +222,10 @@
    "added": "2026-11-26",
    "quizSkip": [
     "tip"
-   ]
+   ],
+   "emoji": "🛌",
+   "easy": "A verb that's complete on its own. Nothing receives the action.",
+   "hook": "IN = not, like INvisible or INcorrect. INtransitive = not transitive. He slept... what? That question doesn't make sense, so 'slept' is intransitive."
   },
   {
    "id": "verbs-auxiliary",
@@ -196,7 +238,10 @@
    "confidence": "new",
    "source": "Types of verb: Transitive, intransitive, auxiliary, modal",
    "order": 15,
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "emoji": "🤝",
+   "easy": "A helper verb that works with the main verb.",
+   "hook": "The big three helpers are BE, DO, HAVE. In 'She IS reading', 'reading' tells you what's happening and 'is' just helps. Cover the helper up and the meaning is still there."
   },
   {
    "id": "verbs-modal",
@@ -209,7 +254,10 @@
    "confidence": "new",
    "source": "Types of verb: Transitive, intransitive, auxiliary, modal",
    "order": 16,
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "emoji": "🎚️",
+   "easy": "A special helper that adds a mood: can I, may I, might it, must I?",
+   "hook": "Mood dial: CAN (ability), MAY (permission), MIGHT (possibility), MUST (obligation). Two rules: no 'to' after it and no -s. She can swim."
   },
   {
    "id": "verbs-phrasal",
@@ -222,7 +270,10 @@
    "confidence": "new",
    "source": "Types of verb: Phrasal, regular and irregular",
    "order": 17,
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "emoji": "🧩",
+   "easy": "A verb plus a small word (off, up, into, on) that together mean something new.",
+   "hook": "1 + 1 = something else. 'Take' + 'off' = a plane leaving the ground. Learn each one like a new word, not by its parts."
   },
   {
    "id": "verbs-regular",
@@ -238,7 +289,10 @@
    "added": "2026-11-26",
    "quizSkip": [
     "tip"
-   ]
+   ],
+   "emoji": "✅",
+   "easy": "A verb that just adds -ed for the past.",
+   "hook": "Regular = follows the rule. walk, walked, walked. The past and the past participle are twins."
   },
   {
    "id": "verbs-irregular",
@@ -254,7 +308,10 @@
    "added": "2026-11-26",
    "quizSkip": [
     "tip"
-   ]
+   ],
+   "emoji": "🌀",
+   "easy": "A verb that breaks the -ed rule, so you have to learn its forms.",
+   "hook": "Irregular = rule-breaker. Learn them in sound families: sing, sang, sung. ring, rang, rung. drink, drank, drunk."
   }
  ],
  "startStats": {

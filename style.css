@@ -7,6 +7,7 @@
   /* field colours: same everywhere */
   --f-def: #3d66a3; --f-def-soft: #e6effc; --f-ex: #2c7353; --f-ex-soft: #e5f6ed;
   --f-tip: #6f4fa3; --f-tip-soft: #f1eafc; --f-watch: #9b5a22; --f-watch-soft: #fdf0e2;
+  --f-easy: #a33d6f; --f-easy-soft: #fce8f1; --f-hook: #7a6410; --f-hook-soft: #fdf6d8;
   --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --body: "Atkinson Hyperlegible", Verdana, "Segoe UI", system-ui, sans-serif;
   --fs: 18px;
@@ -106,6 +107,12 @@ h2 { font-family: var(--display); font-weight: 700; font-size: 1.15rem; margin: 
 .f-ex { --fc: var(--f-ex); --fs-soft: var(--f-ex-soft); }
 .f-tip { --fc: var(--f-tip); --fs-soft: var(--f-tip-soft); }
 .f-watch { --fc: var(--f-watch); --fs-soft: var(--f-watch-soft); }
+.f-easy { --fc: var(--f-easy); --fs-soft: var(--f-easy-soft); }
+.f-easy p { font-size: 1.15em; font-weight: 700; }
+.f-hook { --fc: var(--f-hook); --fs-soft: var(--f-hook-soft); }
+.face .front-emoji { font-size: 3.2rem; line-height: 1; }
+.more-wrap { display: grid; gap: .6rem; width: min(560px, 100%); }
+.more-wrap > .btn { justify-self: center; }
 .note-foot { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; color: var(--muted); font-size: .85rem; }
 .note-foot .btn { padding: .45rem .8rem; font-size: .85rem; }
 .conf { display: inline-flex; align-items: center; gap: .35rem; font-size: .8rem; font-weight: 700; padding: .2rem .6rem; border-radius: 99px; white-space: nowrap; }
@@ -181,3 +188,5 @@ h2 { font-family: var(--display); font-weight: 700; font-size: 1.15rem; margin: 
 
 :root[data-calm="1"] *, :root[data-calm="1"] *::before { animation: none !important; transition: none !important; }
 @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }
+/* The back of the card grows to fit the plain meaning and memory trick, instead of scrolling inside. */
+.flash.flipped .face.back { position: relative; inset: auto; min-height: 380px; overflow: visible; }
