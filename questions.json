@@ -2519,6 +2519,174 @@
     "He said, “I'm” tired."
    ],
    "why": "The quote ends the sentence, so it closes with a full stop and then the closing marks."
+  },
+  {
+   "id": "hy1",
+   "note": "punct-hyphens",
+   "q": "Which is punctuated correctly?",
+   "answer": "She's a well-known writer.",
+   "wrong": [
+    "She's a well-known-writer.",
+    "She's a well known-writer.",
+    "She's a-well-known writer."
+   ],
+   "why": "'Well-known' is one describing word before the noun, so only those two words are joined."
+  },
+  {
+   "id": "hy2",
+   "note": "punct-hyphens",
+   "q": "**a man-eating shark** / **a man eating shark**\nWhat does the hyphen change?",
+   "answer": "A shark that eats people vs a man having shark for dinner",
+   "wrong": [
+    "Nothing, they mean the same",
+    "Only how fast you read it",
+    "It makes the shark plural"
+   ],
+   "why": "The hyphen joins 'man' and 'eating' into one word describing the shark."
+  },
+  {
+   "id": "hy3",
+   "note": "punct-hyphens",
+   "q": "Which one is spaced correctly?",
+   "answer": "sugar-free",
+   "wrong": [
+    "sugar - free",
+    "sugar -free",
+    "sugar- free"
+   ],
+   "why": "Hyphens have no spaces around them."
+  },
+  {
+   "id": "hy4",
+   "note": "punct-hyphens",
+   "q": "Which uses a hyphen, not a dash?",
+   "answer": "a part-time job",
+   "wrong": [
+    "pages 7–9",
+    "It was over — or so she thought.",
+    "open 9–5"
+   ],
+   "why": "Joining words = hyphen. Ranges and breaks in thought use dashes."
+  },
+  {
+   "id": "da1",
+   "note": "punct-dashes",
+   "q": "**The shop is open 9–5.**\nWhich mark is this?",
+   "answer": "en dash",
+   "wrong": [
+    "em dash",
+    "hyphen",
+    "slash"
+   ],
+   "why": "A range of numbers or times uses the en dash. Read it as '9 to 5'."
+  },
+  {
+   "id": "da2",
+   "note": "punct-dashes",
+   "q": "**I opened the door — and froze.**\nWhat does the dash show?",
+   "answer": "A sudden break in the thought",
+   "wrong": [
+    "A range of numbers",
+    "Two words joined into one",
+    "The word 'or'"
+   ],
+   "why": "That's the em dash's job."
+  },
+  {
+   "id": "da3",
+   "note": "punct-dashes",
+   "q": "Which order goes from the shortest mark to the longest?",
+   "answer": "hyphen, en dash, em dash",
+   "wrong": [
+    "en dash, hyphen, em dash",
+    "em dash, en dash, hyphen",
+    "hyphen, em dash, en dash"
+   ],
+   "why": "n is narrower than m, and the hyphen is the smallest of all."
+  },
+  {
+   "id": "da4",
+   "note": "punct-dashes",
+   "q": "When does the lesson say to teach hyphens and dashes?",
+   "answer": "When they come up naturally, or in advanced writing classes",
+   "wrong": [
+    "In the very first lesson",
+    "Before full stops and commas",
+    "Mainly to young learners"
+   ],
+   "why": "They aren't used much and are getting less popular."
+  },
+  {
+   "id": "sl1",
+   "note": "punct-slashes",
+   "q": "**Bring a pen/pencil.**\nWhat does the slash mean?",
+   "answer": "or",
+   "wrong": [
+    "and",
+    "not",
+    "then"
+   ],
+   "why": "Bring a pen OR a pencil."
+  },
+  {
+   "id": "sl2",
+   "note": "punct-slashes",
+   "q": "Why does the lesson say it's useful to explain slashes?",
+   "answer": "You'll probably use them on the whiteboard",
+   "wrong": [
+    "They're common in formal essays",
+    "They replace full stops",
+    "They show possession"
+   ],
+   "why": "They're informal, but teachers use them on the board a lot."
+  },
+  {
+   "id": "br1",
+   "note": "punct-brackets",
+   "q": "**The party (which was held every year) was cancelled.**\nWhat happens if you remove the part in brackets?",
+   "answer": "The sentence still works; only extra info is lost",
+   "wrong": [
+    "The sentence no longer makes sense",
+    "The meaning becomes the opposite",
+    "It turns into a question"
+   ],
+   "why": "Round brackets hold extra information you could leave out."
+  },
+  {
+   "id": "br2",
+   "note": "punct-brackets",
+   "q": "What can usually replace round brackets ( )?",
+   "answer": "Commas",
+   "wrong": [
+    "Full stops",
+    "Apostrophes",
+    "Question marks"
+   ],
+   "why": "The party, which was held every year, was cancelled."
+  },
+  {
+   "id": "br3",
+   "note": "punct-brackets",
+   "q": "**\"She loved him [her brother] deeply.\"**\nWhy are square brackets used?",
+   "answer": "The writer added words to make the quote clear",
+   "wrong": [
+    "The speaker said those words too",
+    "They show a range",
+    "They show strong emotion"
+   ],
+   "why": "Square brackets show words that weren't in the original but help the reader."
+  },
+  {
+   "id": "br4",
+   "note": "punct-brackets",
+   "q": "According to the lesson, what's enough for most students?",
+   "answer": "Using round brackets to add extra information",
+   "wrong": [
+    "Using square brackets in technical writing",
+    "Knowing every type of bracket",
+    "Never using brackets at all"
+   ],
+   "why": "Square-bracket practice is for more advanced classes."
   }
  ]
 }
