@@ -2099,6 +2099,246 @@
     "It replaces learning grammar"
    ],
    "why": "The next module on sentence structure builds on it."
+  },
+  {
+   "id": "pe1",
+   "note": "punct-periods",
+   "q": "Where do the full stops go?\n**My sister lives in Paris she works in a bank**",
+   "answer": "After 'Paris' and after 'bank'",
+   "wrong": [
+    "Only after 'bank'",
+    "After 'sister' and after 'bank'",
+    "After 'lives' and after 'bank'"
+   ],
+   "why": "There are two sentences: 'My sister lives in Paris.' and 'She works in a bank.'"
+  },
+  {
+   "id": "pe2",
+   "note": "punct-periods",
+   "q": "**Mr. Smith is here.**\nWhy is there a dot after 'Mr'?",
+   "answer": "It's a shortened word (an abbreviation)",
+   "wrong": [
+    "It ends a sentence",
+    "It shows a pause for thought",
+    "It introduces a list"
+   ],
+   "why": "Mr is short for Mister. (In British English it's often written without the dot.)"
+  },
+  {
+   "id": "pe3",
+   "note": "punct-periods",
+   "q": "What's the course's simple way to teach full stops?",
+   "answer": "Explain the rule, have students write basic sentences, then correct mistakes",
+   "wrong": [
+    "Play recorded speech and listen for pauses",
+    "Teach colons and semicolons first",
+    "Wait until students are advanced"
+   ],
+   "why": "Full stops are simple to teach. Recorded speech is the suggestion for ellipses."
+  },
+  {
+   "id": "el1",
+   "note": "punct-ellipsis",
+   "q": "Original: **I waited for hours and hours and then I gave up.**\nWhich version uses an ellipsis correctly?",
+   "answer": "I waited for hours… then I gave up.",
+   "wrong": [
+    "I waited… up.",
+    "I… gave up waiting for hours.",
+    "I waited for hours and hours…"
+   ],
+   "why": "The meaning must stay the same. The others lose or change the meaning."
+  },
+  {
+   "id": "el2",
+   "note": "punct-ellipsis",
+   "q": "How does the lesson suggest teaching ellipses?",
+   "answer": "Play recorded speech and point out natural pauses for thought",
+   "wrong": [
+    "Explain the rule, then correct mistakes",
+    "Use them to separate list items",
+    "Only teach them to young learners"
+   ],
+   "why": "Hearing real pauses shows students where an ellipsis could go in writing."
+  },
+  {
+   "id": "el3",
+   "note": "punct-ellipsis",
+   "q": "What does an ellipsis look like?",
+   "answer": "Three dots …",
+   "wrong": [
+    "Two dots :",
+    "A dot above a comma ;",
+    "Four dots ...."
+   ],
+   "why": "Always three dots."
+  },
+  {
+   "id": "co1",
+   "note": "punct-commas",
+   "q": "Where does the comma go?\n**When the rain stopped we went outside.**",
+   "answer": "After 'stopped'",
+   "wrong": [
+    "After 'When'",
+    "After 'rain'",
+    "After 'went'"
+   ],
+   "why": "The 'when' part comes first, then the comma, then the main part: When the rain stopped, we went outside."
+  },
+  {
+   "id": "co2",
+   "note": "punct-commas",
+   "q": "Which list is punctuated correctly?",
+   "answer": "I bought apples, bread, milk and cheese.",
+   "wrong": [
+    "I bought apples bread, milk, and cheese.",
+    "I bought, apples, bread, milk and cheese.",
+    "I bought apples, bread milk and cheese."
+   ],
+   "why": "A comma between each item, with no comma after 'bought'. (A comma before 'and' would also be fine.)"
+  },
+  {
+   "id": "co3",
+   "note": "punct-commas",
+   "q": "Why does the lesson suggest reading sentences aloud when teaching commas?",
+   "answer": "Commas change how the sentence sounds, where you pause",
+   "wrong": [
+    "Commas show which words are stressed",
+    "Commas are only used in speech",
+    "It helps students spell the words"
+   ],
+   "why": "Commas affect tone and flow."
+  },
+  {
+   "id": "co4",
+   "note": "punct-commas",
+   "q": "**Let's eat, Grandma!** / **Let's eat Grandma!**\nWhat does the comma change?",
+   "answer": "Whether you're talking to Grandma or eating her",
+   "wrong": [
+    "Nothing at all",
+    "Only how fast you read it",
+    "It turns it into a question"
+   ],
+   "why": "With the comma, you're speaking to Grandma. A comma can change the whole meaning."
+  },
+  {
+   "id": "cl1",
+   "note": "punct-colons",
+   "q": "Which mark fits the gap?\n**You need three things ___ a pen, a ruler and some paper.**",
+   "answer": ": (colon)",
+   "wrong": [
+    "; (semicolon)",
+    ". (full stop)",
+    ", (comma)"
+   ],
+   "why": "A list is coming, so use a colon."
+  },
+  {
+   "id": "cl2",
+   "note": "punct-colons",
+   "q": "Which of these is **not** a job of the colon in the lesson?",
+   "answer": "Ending a sentence",
+   "wrong": [
+    "Introducing a list",
+    "Introducing a quote",
+    "Adding extra information"
+   ],
+   "why": "That's the full stop's job."
+  },
+  {
+   "id": "cl3",
+   "note": "punct-colons",
+   "q": "**She taught me one rule: never give up.**\nWhat does the colon do?",
+   "answer": "Introduces information that explains 'one rule'",
+   "wrong": [
+    "Joins two lists",
+    "Shows words were left out",
+    "Ends the first sentence"
+   ],
+   "why": "The colon points ahead: here's the rule."
+  },
+  {
+   "id": "sc1",
+   "note": "punct-semicolons",
+   "q": "Which sentence uses a semicolon correctly?",
+   "answer": "It was late; we went home.",
+   "wrong": [
+    "It was late; and tired.",
+    "Because it was late; we went home.",
+    "We need; bread, milk and eggs."
+   ],
+   "why": "Both sides are full sentences. In the others, one side can't stand alone, or it's a list (that needs a colon)."
+  },
+  {
+   "id": "sc2",
+   "note": "punct-semicolons",
+   "q": "Which mark fits the gap?\n**I love summer ___ my brother prefers winter.**",
+   "answer": "; (semicolon)",
+   "wrong": [
+    ": (colon)",
+    "… (ellipsis)",
+    "no mark"
+   ],
+   "why": "Two full sentences that are closely related, like 'Marsha likes cats; I like dogs.'"
+  },
+  {
+   "id": "sc3",
+   "note": "punct-semicolons",
+   "q": "What can you test a semicolon by swapping it with?",
+   "answer": "A full stop, then check both halves work alone",
+   "wrong": [
+    "A comma",
+    "The word 'because'",
+    "An ellipsis"
+   ],
+   "why": "If both halves are full sentences, the semicolon is right."
+  },
+  {
+   "id": "sc4",
+   "note": "punct-semicolons",
+   "q": "When does the lesson say to teach colons and semicolons?",
+   "answer": "At a fairly advanced level, with lots of context",
+   "wrong": [
+    "In the very first lesson",
+    "Before full stops",
+    "Mainly to young learners"
+   ],
+   "why": "Even native speakers struggle with them."
+  },
+  {
+   "id": "ps1",
+   "note": "punct-pause-scale",
+   "q": "On the course's scale, which mark has the **smallest** pause?",
+   "answer": "comma",
+   "wrong": [
+    "semicolon",
+    "colon",
+    "full stop"
+   ],
+   "why": "Can Some Cats Purr: Comma comes first, smallest."
+  },
+  {
+   "id": "ps2",
+   "note": "punct-pause-scale",
+   "q": "Which order goes from the smallest pause to the biggest?",
+   "answer": "comma, semicolon, colon, full stop",
+   "wrong": [
+    "semicolon, comma, colon, full stop",
+    "comma, colon, semicolon, full stop",
+    "colon, semicolon, comma, full stop"
+   ],
+   "why": "Can Some Cats Purr."
+  },
+  {
+   "id": "ps3",
+   "note": "punct-pause-scale",
+   "q": "Which mark has a bigger pause than a semicolon but a smaller one than a full stop?",
+   "answer": "colon",
+   "wrong": [
+    "comma",
+    "ellipsis",
+    "question mark"
+   ],
+   "why": "comma < semicolon < colon < full stop."
   }
  ]
 }
