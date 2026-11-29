@@ -1907,6 +1907,138 @@
     "It proves they know every English word"
    ],
    "why": "Being able to work out and build words is very motivating."
+  },
+  {
+   "id": "ta1",
+   "note": "affix-teaching",
+   "q": "Which two affixes does the lesson suggest introducing first?",
+   "answer": "un and ly",
+   "wrong": [
+    "il and ir",
+    "multi and dom",
+    "pre and en"
+   ],
+   "why": "They're very common, so students meet them again and again."
+  },
+  {
+   "id": "ta2",
+   "note": "affix-teaching",
+   "q": "Why teach prefixes first and suffixes later?",
+   "answer": "Learning both at once can overwhelm students",
+   "wrong": [
+    "Suffixes are rarely used",
+    "Prefixes change the spelling more",
+    "Suffixes are only for advanced students"
+   ],
+   "why": "It's about not overloading students. (Suffixes are actually the ones that change spelling.)"
+  },
+  {
+   "id": "ta3",
+   "note": "affix-teaching",
+   "q": "Why start with a common affix like **un**?",
+   "answer": "Students meet it often, with lots of different words",
+   "wrong": [
+    "It has no exceptions",
+    "It always changes the word type",
+    "It's the longest prefix"
+   ],
+   "why": "Seeing it regularly builds their understanding of how it works."
+  },
+  {
+   "id": "ta4",
+   "note": "affix-teaching",
+   "q": "**She answered quickly.**\nWhat does -ly do in 'quickly'?",
+   "answer": "Turns the adjective 'quick' into an adverb",
+   "wrong": [
+    "Turns a verb into a noun",
+    "Means 'without'",
+    "Gives the opposite meaning"
+   ],
+   "why": "quick (what something is like) → quickly (how it's done)."
+  },
+  {
+   "id": "te1",
+   "note": "affix-techniques",
+   "q": "In the split chart, which column does **dom** in 'freedom' go in?",
+   "answer": "Suffix",
+   "wrong": [
+    "Prefix",
+    "Root",
+    "It can't be split"
+   ],
+   "why": "free (root) + dom (suffix)."
+  },
+  {
+   "id": "te2",
+   "note": "affix-techniques",
+   "q": "In the split chart, what goes in the **Prefix** column for 'predetermined'?",
+   "answer": "pre",
+   "wrong": [
+    "pred",
+    "determined",
+    "ed"
+   ],
+   "why": "pre + determined. The prefix is pre, meaning before."
+  },
+  {
+   "id": "te3",
+   "note": "affix-techniques",
+   "q": "In the card game, a student turns over **happy**. Which answer wins the card?",
+   "answer": "unhappy",
+   "wrong": [
+    "imhappy",
+    "happyness",
+    "ilhappy"
+   ],
+   "why": "un + happy. ('Happiness' would also work, but needs the y → i change.)"
+  },
+  {
+   "id": "te4",
+   "note": "affix-techniques",
+   "q": "Your class is growing a **re-** word tree. Which word does **not** belong?",
+   "answer": "real",
+   "wrong": [
+    "redo",
+    "rewrite",
+    "rebuild"
+   ],
+   "why": "'Real' just starts with the letters r-e. It doesn't mean 'again' anything."
+  },
+  {
+   "id": "te5",
+   "note": "affix-techniques",
+   "q": "Which word belongs on a **pre-** word tree?",
+   "answer": "prepay",
+   "wrong": [
+    "pretty",
+    "press",
+    "prey"
+   ],
+   "why": "pre (before) + pay = pay before. The others just start with the letters."
+  },
+  {
+   "id": "te6",
+   "note": "affix-techniques",
+   "q": "How can a word tree become a competition?",
+   "answer": "Groups race to build the tree with the most correct words",
+   "wrong": [
+    "Students guess a hidden word",
+    "The teacher reads definitions aloud",
+    "Students take a spelling test"
+   ],
+   "why": "Splitting the class into groups makes it a race."
+  },
+  {
+   "id": "te7",
+   "note": "affix-techniques",
+   "q": "According to the lesson, when should you point out affixes?",
+   "answer": "Whenever they come up naturally in a lesson",
+   "wrong": [
+    "Only during tests",
+    "Only at the end of the course",
+    "Never, students should find them alone"
+   ],
+   "why": "Breaking words into parts as they come up gets students analysing words themselves."
   }
  ]
 }

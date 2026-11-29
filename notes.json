@@ -392,6 +392,38 @@
    "source": "Affixes: Rules of use",
    "order": 24,
    "added": "2026-11-29"
+  },
+  {
+   "id": "affix-teaching",
+   "term": "Teaching affixes",
+   "emoji": "🪜",
+   "easy": "Start small: common affixes first, and prefixes before suffixes.",
+   "hook": "UN first, LY next. Then prefix first, suffix second, in the same order they sit in a word: the front comes first.",
+   "definition": "Start by introducing common affixes, such as the prefix 'un' or the suffix 'ly', so students meet them regularly and see how they work with lots of different words. Learning prefixes and suffixes at the same time can be overwhelming, so start with prefixes and move on to suffixes later.",
+   "example": "Start with | Why\nun (unhappy, undo) | very common, so students meet it a lot\nly (quickly, slowly) | very common, so students meet it a lot\nprefixes, then suffixes | doing both at once is overwhelming",
+   "tip": "Learning affixes is an important, ongoing part of lessons. Students will probably find it hard at first, but with enough time, examples and patience they build up an understanding.",
+   "watch": "'-ly' isn't in the earlier suffix table. It usually turns an adjective into an adverb (quick → quickly, slow → slowly). On some nouns it makes an adjective instead (friend → friendly), so not every -ly word is an adverb.",
+   "module": "Teaching Grammar",
+   "confidence": "new",
+   "source": "Affixes: Teaching affixes",
+   "order": 25,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "affix-techniques",
+   "term": "Techniques for teaching affixes",
+   "emoji": "🌳",
+   "easy": "Four ways to practise affixes: spot them, split them, add them, grow a word tree.",
+   "hook": "Spot, Split, Add, Grow. SPOT affixes when they come up. SPLIT word cards into prefix | root | suffix. ADD an affix to a card's word to win it. GROW a word tree from one affix.",
+   "definition": "Once students understand what affixes are, use techniques like these to help the class practise using them.",
+   "example": "Technique | How it works\nSpot | Point out affixes when they come up naturally in lessons. Breaking words into parts gets students analysing words themselves.\nSplit | Groups get word cards and a 3-column chart (prefix, root, suffix). They cut the words apart and put each part in the right column.\nAdd | Cards face down, each with a word students know well. Students take turns picking a card and saying the word with an affix added. Correct = keep the card or win a point.\nGrow | Pick one prefix or suffix and build a 'word tree' of all the words that use it. Make it a competition: groups race to make the tree with the most correct words.",
+   "tip": "Only use these once students understand what affixes are.",
+   "watch": "Answer key for the course's split chart (the course calls the base word the 'root'):\nWord | Prefix | Root | Suffix\nmisunderstand | mis | understand | –\nmulticultural | multi | cultural | –\nfreedom | – | free | dom\nharden | – | hard | en\nrealign | re | align | –\npredetermined | pre | determined | –\n'Cultural' and 'determined' can be split further (culture + al, determine + d), but students only need the affixes from the lesson.\nThe course's word tree for 'pre': prehistoric, preschool, preview, prepay, preheat.",
+   "module": "Teaching Grammar",
+   "confidence": "new",
+   "source": "Affixes: Teaching affixes",
+   "order": 26,
+   "added": "2026-11-29"
   }
  ],
  "startStats": {
