@@ -2339,6 +2339,186 @@
     "question mark"
    ],
    "why": "comma < semicolon < colon < full stop."
+  },
+  {
+   "id": "ap1",
+   "note": "punct-apostrophes",
+   "q": "Which sentence is correct?",
+   "answer": "The cat licked its paw.",
+   "wrong": [
+    "The cat licked it's paw.",
+    "The cat licked its' paw.",
+    "The cat licked it is paw."
+   ],
+   "why": "'Its' means belonging to it, with no apostrophe. 'It's' only means 'it is' or 'it has'."
+  },
+  {
+   "id": "ap2",
+   "note": "punct-apostrophes",
+   "q": "**I don't know.**\nWhat job is the apostrophe doing?",
+   "answer": "Replacing missing letters (do not)",
+   "wrong": [
+    "Showing possession",
+    "Starting a quote",
+    "Making a plural"
+   ],
+   "why": "It stands where the 'o' of 'not' was removed."
+  },
+  {
+   "id": "ap3",
+   "note": "punct-apostrophes",
+   "q": "Fill the gap (there is **one** dog).\n**The ___ tail was wagging.**",
+   "answer": "dog's",
+   "wrong": [
+    "dogs",
+    "dogs'",
+    "dog"
+   ],
+   "why": "One owner: add 's. 'Dogs'' would mean several dogs."
+  },
+  {
+   "id": "ap4",
+   "note": "punct-apostrophes",
+   "q": "Which sentence has a **wrong** apostrophe?",
+   "answer": "We sell fresh apple's.",
+   "wrong": [
+    "It's my turn.",
+    "Sam's bag is red.",
+    "They're late."
+   ],
+   "why": "Plurals don't take an apostrophe: apples."
+  },
+  {
+   "id": "ap5",
+   "note": "punct-apostrophes",
+   "q": "How does the lesson suggest teaching apostrophes at first?",
+   "answer": "Teach missing letters and possession separately",
+   "wrong": [
+    "Teach both uses together from the start",
+    "Start with gap-fills before explaining anything",
+    "Leave them until students are advanced"
+   ],
+   "why": "Teaching the two uses separately avoids confusion. Gap-fills come once students understand."
+  },
+  {
+   "id": "ap6",
+   "note": "punct-apostrophes",
+   "q": "**The book is ___.** (it belongs to her)",
+   "answer": "hers",
+   "wrong": [
+    "her's",
+    "hers'",
+    "she's"
+   ],
+   "why": "Possessive pronouns (hers, yours, ours, theirs) never take an apostrophe. 'She's' means 'she is'."
+  },
+  {
+   "id": "qm1",
+   "note": "punct-question",
+   "q": "Which sentence needs a question mark?",
+   "answer": "Where did you park the car",
+   "wrong": [
+    "I wonder where you parked the car",
+    "She asked where I parked the car",
+    "Park the car over there"
+   ],
+   "why": "Only the first is a direct question that needs an answer. The second and third report a question, and the fourth is a command."
+  },
+  {
+   "id": "qm2",
+   "note": "punct-question",
+   "q": "Why is the question mark one of the first marks students learn?",
+   "answer": "It's simple: it just goes at the end of a question",
+   "wrong": [
+    "It's used in every sentence",
+    "It replaces missing letters",
+    "It's only used in writing exams"
+   ],
+   "why": "The course calls it a fairly simple mark."
+  },
+  {
+   "id": "ex1",
+   "note": "punct-exclamation",
+   "q": "Which mark fits best?\n**Watch out, there's a car coming___**",
+   "answer": "!",
+   "wrong": [
+    "?",
+    ";",
+    ":"
+   ],
+   "why": "It's a warning said with strong feeling."
+  },
+  {
+   "id": "ex2",
+   "note": "punct-exclamation",
+   "q": "What does an exclamation mark usually show?",
+   "answer": "Strong feeling, like anger or surprise",
+   "wrong": [
+    "That an answer is needed",
+    "That a list follows",
+    "That words were left out"
+   ],
+   "why": "Heightened emotion or emphasis."
+  },
+  {
+   "id": "ex3",
+   "note": "punct-exclamation",
+   "q": "Which activity does the lesson suggest for teaching ? and !?",
+   "answer": "Write role-plays and act them out",
+   "wrong": [
+    "Split words into prefix, root and suffix",
+    "Grow a word tree",
+    "Do a gap-fill for apostrophes"
+   ],
+   "why": "? and ! pair naturally with speaking and listening."
+  },
+  {
+   "id": "qu1",
+   "note": "punct-quotation",
+   "q": "Which sentence is punctuated correctly?",
+   "answer": "“Where are you going?” she asked.",
+   "wrong": [
+    "“Where are you going”? she asked.",
+    "“Where are you going?” She asked.",
+    "Where are you going? “she asked.”"
+   ],
+   "why": "The question mark goes inside the quote marks, and 'she' stays lowercase because the sentence continues."
+  },
+  {
+   "id": "qu2",
+   "note": "punct-quotation",
+   "q": "When do students need quotation marks?",
+   "answer": "When they write someone's exact words",
+   "wrong": [
+    "Whenever they mention a person",
+    "When they report speech in their own words",
+    "At the end of every question"
+   ],
+   "why": "Exact words in, quote marks on."
+  },
+  {
+   "id": "qu3",
+   "note": "punct-quotation",
+   "q": "Which sentence is **missing** quotation marks?",
+   "answer": "Tom said, I'm hungry.",
+   "wrong": [
+    "Tom said that he was hungry.",
+    "Tom was hungry.",
+    "Tom told me he was hungry."
+   ],
+   "why": "'I'm hungry' are Tom's exact words, so they need quotation marks. The others report it in other words."
+  },
+  {
+   "id": "qu4",
+   "note": "punct-quotation",
+   "q": "Which ending is correct?",
+   "answer": "He said, “I'm tired.”",
+   "wrong": [
+    "He said, “I'm tired",
+    "He said, I'm tired.”",
+    "He said, “I'm” tired."
+   ],
+   "why": "The quote ends the sentence, so it closes with a full stop and then the closing marks."
   }
  ]
 }
