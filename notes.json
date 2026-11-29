@@ -424,6 +424,22 @@
    "source": "Affixes: Teaching affixes",
    "order": 26,
    "added": "2026-11-29"
+  },
+  {
+   "id": "punct-intro",
+   "term": "Punctuation: how important?",
+   "emoji": "✏️",
+   "easy": "How much punctuation you teach depends on who your students are and what they need English for.",
+   "hook": "Ask: will they WRITE for real? Kids = talk, listen, read (less punctuation). Adults writing emails and letters = more. Exam students = essential.",
+   "definition": "The importance of punctuation often depends on the type of class and the students' goals. It also helps students form certain sentence structures (covered in the next module).",
+   "example": "Class | How important is punctuation? | Why\nYoung learners | less of a focus | lessons focus more on listening, speaking and reading\nAdults using English at work | more important | writing letters and emailing clients\nHigh school / university students with written exams | essential | understanding exam questions and writing good answers",
+   "tip": "Think about your students' goals before deciding how much time to spend on punctuation.",
+   "watch": "'Less of a focus' for young learners doesn't mean none. It means it isn't the main priority. Punctuation is the final part of this grammar module and leads into sentence structure in the next module.",
+   "module": "Teaching Grammar",
+   "confidence": "new",
+   "source": "Punctuation: Introduction",
+   "order": 27,
+   "added": "2026-11-29"
   }
  ],
  "startStats": {

@@ -2039,6 +2039,66 @@
     "Never, students should find them alone"
    ],
    "why": "Breaking words into parts as they come up gets students analysing words themselves."
+  },
+  {
+   "id": "pu1",
+   "note": "punct-intro",
+   "q": "Which class needs punctuation the **most**?",
+   "answer": "University students preparing for written exams",
+   "wrong": [
+    "Six-year-olds learning songs",
+    "Adults practising small talk for travel",
+    "Teens doing a speaking club"
+   ],
+   "why": "For written exams, punctuation is essential to understand the questions and write good answers."
+  },
+  {
+   "id": "pu2",
+   "note": "punct-intro",
+   "q": "You teach a class of 7-year-olds. Where will most of your focus probably be?",
+   "answer": "Listening, speaking and reading",
+   "wrong": [
+    "Punctuation in formal letters",
+    "Writing exam essays",
+    "Comma rules for emails"
+   ],
+   "why": "With young learners, punctuation is usually less of a focus."
+  },
+  {
+   "id": "pu3",
+   "note": "punct-intro",
+   "q": "A businesswoman wants English to **email clients**. How important is punctuation for her?",
+   "answer": "More important, because she writes for work",
+   "wrong": [
+    "Not important, since emails are informal",
+    "Only important for speaking",
+    "Only important for children"
+   ],
+   "why": "Professional writing like letters and emails makes punctuation matter more."
+  },
+  {
+   "id": "pu4",
+   "note": "punct-intro",
+   "q": "What mostly decides how much punctuation you teach?",
+   "answer": "The type of class and the students' goals",
+   "wrong": [
+    "The size of the classroom",
+    "The teacher's favourite topic",
+    "How long the course book is"
+   ],
+   "why": "The same teacher might spend lots of time on it with one class and little with another."
+  },
+  {
+   "id": "pu5",
+   "note": "punct-intro",
+   "q": "Besides writing clearly, how else does punctuation help students, according to the lesson?",
+   "answer": "It helps them form certain sentence structures",
+   "wrong": [
+    "It improves their pronunciation",
+    "It teaches them new vocabulary",
+    "It replaces learning grammar"
+   ],
+   "why": "The next module on sentence structure builds on it."
   }
  ]
 }
