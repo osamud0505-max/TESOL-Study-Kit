@@ -1535,6 +1535,222 @@
     "ring"
    ],
    "why": "Past: rang. 'Rung' is the past participle (it has rung)."
+  },
+  {
+   "id": "af1",
+   "note": "affix-overview",
+   "q": "How many affixes are in **unbreakable**?",
+   "answer": "2",
+   "wrong": [
+    "1",
+    "3",
+    "0"
+   ],
+   "why": "un + break + able. 'Break' is the base word, and there's one affix on each side."
+  },
+  {
+   "id": "af2",
+   "note": "affix-overview",
+   "q": "Which word has **no** affix?",
+   "answer": "under",
+   "wrong": [
+    "undo",
+    "revisit",
+    "hopeless"
+   ],
+   "why": "'Under' is one word on its own. Take off 'un' and 'der' isn't a word, so it isn't a prefix."
+  },
+  {
+   "id": "af3",
+   "note": "affix-overview",
+   "q": "A student sees the new word **unwashable**. How does knowing affixes help?",
+   "answer": "They can work out 'can't be washed' without a dictionary",
+   "wrong": [
+    "They know how to pronounce it",
+    "They can tell it's a verb",
+    "They know it's an irregular word"
+   ],
+   "why": "un (not) + wash + able (can be done). Cracking words like this is motivating."
+  },
+  {
+   "id": "af4",
+   "note": "affix-overview",
+   "q": "What is the base word in **preview**?",
+   "answer": "view",
+   "wrong": [
+    "pre",
+    "previ",
+    "review"
+   ],
+   "why": "pre (before) + view. The base is what's left when you take the affix off."
+  },
+  {
+   "id": "pf1",
+   "note": "affix-prefixes",
+   "q": "**I misread the sign.**\nWhat does 'mis' add?",
+   "answer": "I read it wrongly",
+   "wrong": [
+    "I read it again",
+    "I read it beforehand",
+    "I didn't read it"
+   ],
+   "why": "mis = wrongly, incorrectly."
+  },
+  {
+   "id": "pf2",
+   "note": "affix-prefixes",
+   "q": "Fill the gap.\n**Your essay is messy. Please ___write it.**",
+   "answer": "re",
+   "wrong": [
+    "pre",
+    "mis",
+    "multi"
+   ],
+   "why": "Write it again: re = again."
+  },
+  {
+   "id": "pf3",
+   "note": "affix-prefixes",
+   "q": "A **multilingual** person speaks…",
+   "answer": "many languages",
+   "wrong": [
+    "no languages",
+    "a language badly",
+    "a language again"
+   ],
+   "why": "multi = many."
+  },
+  {
+   "id": "pf4",
+   "note": "affix-prefixes",
+   "q": "**Preheat the oven.**\nWhen do you heat it?",
+   "answer": "Before you start cooking",
+   "wrong": [
+    "Again, after cooking",
+    "Wrongly, by mistake",
+    "Many times"
+   ],
+   "why": "pre = before."
+  },
+  {
+   "id": "pf5",
+   "note": "affix-prefixes",
+   "q": "Which word really has the prefix **un**?",
+   "answer": "unkind",
+   "wrong": [
+    "uncle",
+    "union",
+    "uniform"
+   ],
+   "why": "un + kind = not kind. Take 'un' off the others and no word is left ('cle', 'ion'). 'Uniform' starts with 'uni', which isn't 'un'."
+  },
+  {
+   "id": "pf6",
+   "note": "affix-prefixes",
+   "q": "**understand → misunderstand**\nDid the prefix change the word type?",
+   "answer": "No, both are verbs",
+   "wrong": [
+    "Yes, it became a noun",
+    "Yes, it became an adjective",
+    "Yes, it became an adverb"
+   ],
+   "why": "Prefixes usually change the meaning, not the word type."
+  },
+  {
+   "id": "sf1",
+   "note": "affix-suffixes",
+   "q": "In which word does **-er** turn a verb into a person?",
+   "answer": "dancer",
+   "wrong": [
+    "taller",
+    "faster",
+    "colder"
+   ],
+   "why": "dance → dancer (someone who dances). The others are adjectives with the comparing -er (more tall, more fast, more cold)."
+  },
+  {
+   "id": "sf2",
+   "note": "affix-suffixes",
+   "q": "**This glass is breakable.**\nWhat does that mean?",
+   "answer": "It can be broken",
+   "wrong": [
+    "It's already broken",
+    "It can't be broken",
+    "It breaks other things"
+   ],
+   "why": "-able = can be ___."
+  },
+  {
+   "id": "sf3",
+   "note": "affix-suffixes",
+   "q": "Which suffix turns **dark** into a verb meaning 'become dark'?",
+   "answer": "-en",
+   "wrong": [
+    "-dom",
+    "-less",
+    "-able"
+   ],
+   "why": "dark → darken, like hard → harden."
+  },
+  {
+   "id": "sf4",
+   "note": "affix-suffixes",
+   "q": "**A careless driver** is a driver…",
+   "answer": "without care",
+   "wrong": [
+    "full of care",
+    "who cares too much",
+    "who drives carefully"
+   ],
+   "why": "-less = without, lacking."
+  },
+  {
+   "id": "sf5",
+   "note": "affix-suffixes",
+   "q": "Which word has the same suffix as **freedom**?",
+   "answer": "wisdom",
+   "wrong": [
+    "random",
+    "seldom",
+    "custom"
+   ],
+   "why": "wise + dom = the state of being wise. 'Ran', 'sel' and 'cus' aren't base words, so those aren't suffixes."
+  },
+  {
+   "id": "sf6",
+   "note": "affix-suffixes",
+   "q": "**hard → harden**\nWhat changed?",
+   "answer": "An adjective became a verb",
+   "wrong": [
+    "A verb became a noun",
+    "Nothing, both are adjectives",
+    "A noun became an adjective"
+   ],
+   "why": "Suffixes often change the word type. -en makes a verb meaning 'become ___'."
+  },
+  {
+   "id": "sf7",
+   "note": "affix-suffixes",
+   "q": "How is the **-er** in **happier** different from the one in **walker**?",
+   "answer": "'Happier' compares (more happy); 'walker' is someone who walks",
+   "wrong": [
+    "'Happier' is a noun",
+    "'Walker' is an adjective",
+    "There's no difference"
+   ],
+   "why": "Two different suffixes that look the same."
+  },
+  {
+   "id": "sf8",
+   "note": "affix-suffixes",
+   "q": "Which word has a suffix meaning **without**?",
+   "answer": "fearless",
+   "wrong": [
+    "unless",
+    "bless",
+    "lesson"
+   ],
+   "why": "fear + less = without fear. 'Unless', 'bless' and 'lesson' just contain the letters. They don't mean 'without' anything."
   }
  ]
 }

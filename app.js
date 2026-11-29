@@ -378,7 +378,7 @@ function loadBank() {
     .then(j => { bank = j.questions || []; bankState = "ok"; if (route() === "quiz") { buildQuiz(); renderQuiz(); } })
     .catch(() => { bankState = "error"; if (route() === "quiz") renderQuiz(); });
 }
-// "New stuff": notes from your most recent lesson day (plus earlier days if that day has fewer than 4 terms).
+// "New stuff": notes from your most recent lesson day (plus the day before if it has fewer than 6 questions).
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const niceDay = d => { const [y, m, dd] = d.split("-"); return `${+dd} ${MONTHS[+m - 1]}`; };
 function newestNotes() {
@@ -386,7 +386,8 @@ function newestNotes() {
   const picked = [];
   for (const d of days) {
     picked.push(d);
-    if (new Set(notes.filter(n => picked.includes(n.added)).map(n => n.term)).size >= 4) break;
+    // The quiz has its own question bank now, so one lesson day is enough unless it has almost no questions.
+    if (!bank || bank.filter(q => notes.some(n => n.id === q.note && picked.includes(n.added))).length >= 6) break;
   }
   return { list: notes.filter(n => picked.includes(n.added)), days: picked.reverse() };
 }
