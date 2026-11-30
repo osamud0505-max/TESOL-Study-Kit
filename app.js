@@ -17,7 +17,9 @@ const fmt = text => {
   const flush = () => {
     if (!rows.length) return;
     const cells = rows.map(r => r.split("|").map(c => c.trim()));
-    out += `<div class="vtable-wrap"><table class="vtable"><thead><tr>${cells[0].map(c => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${cells.slice(1).map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+    // Wide tables (4+ columns or long sentences) turn into stacked mini-cards on phones, so nothing gets cut off.
+    const wide = cells[0].length >= 4 || cells.some(r => r.some(c => c.length > 28));
+    out += `<div class="vtable-wrap"><table class="vtable${wide ? " stack" : ""}"><thead><tr>${cells[0].map(c => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${cells.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-label="${esc(cells[0][i] || "")}">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
     rows = [];
   };
   for (const l of lines) { if (l.includes("|")) rows.push(l); else { flush(); out += `<p>${esc(l)}</p>`; } }

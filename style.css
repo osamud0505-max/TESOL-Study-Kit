@@ -190,3 +190,20 @@ h2 { font-family: var(--display); font-weight: 700; font-size: 1.15rem; margin: 
 @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }
 /* The back of the card grows to fit the plain meaning and memory trick, instead of scrolling inside. */
 .flash.flipped .face.back { position: relative; inset: auto; min-height: 380px; overflow: visible; }
+
+/* Never let a wide table push a note or card wider than the screen. */
+.note-body, .face.back, .more-wrap, .qcard { grid-template-columns: minmax(0, 1fr); }
+.fblock, .vtable-wrap { min-width: 0; max-width: 100%; }
+.fblock { overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .vtable.stack thead { display: none; }
+  .vtable.stack, .vtable.stack tbody, .vtable.stack tr, .vtable.stack td { display: block; width: 100%; }
+  .vtable.stack { background: none; }
+  .vtable.stack tr { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: .5rem .7rem; }
+  .vtable.stack tr + tr { margin-top: .5rem; }
+  .vtable.stack td { border: 0; padding: .15rem 0; }
+  .vtable.stack td::before { content: attr(data-label); display: block; font-size: .8rem; font-weight: 700; color: var(--fc, var(--muted)); }
+  .vtable.stack td:first-child { font-size: 1.05rem; }
+}
+.note-head .note-term { min-width: 0; overflow-wrap: anywhere; }
+.note-head .chev, .note-head .conf { flex-shrink: 0; }
