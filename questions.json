@@ -3311,6 +3311,150 @@
     "was been crying"
    ],
    "why": "An activity going on before a past moment, with a visible result."
+  },
+  {
+   "id": "fs1",
+   "note": "tense-future-simple",
+   "q": "**The phone's ringing.** What's the most natural reply, decided on the spot?",
+   "answer": "I'll get it!",
+   "wrong": [
+    "I'm going to get it, I planned it last week.",
+    "I got it.",
+    "I have got it."
+   ],
+   "why": "An instant decision uses 'will'."
+  },
+  {
+   "id": "fs2",
+   "note": "tense-future-simple",
+   "q": "**I've already bought the tickets. We ___ see the band on Friday.**",
+   "answer": "are going to",
+   "wrong": [
+    "will to",
+    "are go to",
+    "going"
+   ],
+   "why": "'Already bought the tickets' shows a plan made before, so 'going to'."
+  },
+  {
+   "id": "fs3",
+   "note": "tense-future-simple",
+   "q": "Which sentence is correct?",
+   "answer": "She will help you tomorrow.",
+   "wrong": [
+    "She will helps you tomorrow.",
+    "She will to help you tomorrow.",
+    "She wills help you tomorrow."
+   ],
+   "why": "will + base verb, with no -s and no 'to'."
+  },
+  {
+   "id": "fs4",
+   "note": "tense-future-simple",
+   "q": "**I promise I ___ tell anyone.**",
+   "answer": "won't",
+   "wrong": [
+    "am not going",
+    "don't",
+    "didn't"
+   ],
+   "why": "Promises use 'will' (won't = will not)."
+  },
+  {
+   "id": "fs5",
+   "note": "tense-future-simple",
+   "q": "What's the main difference the lesson tells you to highlight?",
+   "answer": "'will' = instant decision; 'going to' = a plan",
+   "wrong": [
+    "'will' = past; 'going to' = present",
+    "'will' is only for questions",
+    "There's no difference"
+   ],
+   "why": "Planned vs unplanned future."
+  },
+  {
+   "id": "fs6",
+   "note": "tense-future-simple",
+   "q": "**Look at those dark clouds!** What's the speaker most likely predicting from what they can see?",
+   "answer": "It's going to rain.",
+   "wrong": [
+    "It rained.",
+    "It has rained.",
+    "It was raining."
+   ],
+   "why": "A prediction from evidence you can see now: 'going to' is the natural choice."
+  },
+  {
+   "id": "fc1",
+   "note": "tense-future-continuous",
+   "q": "Which sentence is in the future continuous?",
+   "answer": "This time next week, I'll be flying to Peru.",
+   "wrong": [
+    "I'll fly to Peru next week.",
+    "I'm going to fly to Peru.",
+    "I flew to Peru last week."
+   ],
+   "why": "will be + -ing: in the middle of flying at that future time."
+  },
+  {
+   "id": "fc2",
+   "note": "tense-future-continuous",
+   "q": "Which sentence is correct?",
+   "answer": "They will be waiting at the station.",
+   "wrong": [
+    "They will waiting at the station.",
+    "They will be wait at the station.",
+    "They be will waiting at the station."
+   ],
+   "why": "will + be + -ing."
+  },
+  {
+   "id": "fc3",
+   "note": "tense-future-continuous",
+   "q": "Why does the lesson say the future continuous still needs to be learned?",
+   "answer": "It's more appropriate for business and academic English",
+   "wrong": [
+    "It's the most common tense in casual chat",
+    "It replaces the past tense",
+    "It's only used by children"
+   ],
+   "why": "Casual speakers often use the present continuous instead."
+  },
+  {
+   "id": "fc4",
+   "note": "tense-future-continuous",
+   "q": "Which is the most polite way to ask a guest about their plans?",
+   "answer": "Will you be staying for dinner?",
+   "wrong": [
+    "Stay for dinner?",
+    "You stay for dinner.",
+    "Are you stay for dinner?"
+   ],
+   "why": "The future continuous sounds softer and more polite."
+  },
+  {
+   "id": "fc5",
+   "note": "tense-future-continuous",
+   "q": "Which activity fits the future continuous best?",
+   "answer": "Show tomorrow's schedule and ask what everyone will be doing at each time",
+   "wrong": [
+    "Students talk about their childhood",
+    "Students describe a photo of last summer",
+    "Students list daily habits"
+   ],
+   "why": "That's the lesson's suggestion."
+  },
+  {
+   "id": "fc6",
+   "note": "tense-future-continuous",
+   "q": "In casual speech, what do people often use **instead** of the future continuous for plans?",
+   "answer": "Present continuous: I'm meeting Sam on Monday.",
+   "wrong": [
+    "Past simple: I met Sam on Monday.",
+    "Past perfect: I had met Sam.",
+    "Present perfect: I have met Sam."
+   ],
+   "why": "The lesson says casual English often uses the present continuous for future plans."
   }
  ]
 }

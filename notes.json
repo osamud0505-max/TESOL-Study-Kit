@@ -808,6 +808,38 @@
    "source": "Past tenses: Perfect and perfect continuous",
    "order": 50,
    "added": "2026-12-09"
+  },
+  {
+   "id": "tense-future-simple",
+   "term": "Future simple (will / going to)",
+   "module": "Teaching Grammar",
+   "emoji": "🔮",
+   "easy": "Two ways to talk about the future. 'Will' for promises and decisions you make right now. 'Going to' for plans you've already made.",
+   "hook": "WILL = decided right NOW ('The phone's ringing, I'll get it!'). GOING TO = decided BEFORE, it's a plan ('I'm going to visit Rome. I've booked the flights'). Both can make predictions.",
+   "definition": "Used for specific times in the future, with two forms for two kinds of situation. 1: will + verb, for a promise or a voluntary action at a specific future time. 2: am / is / are + going to + verb, for plans. Both can be used for predictions.",
+   "example": "Form | Used for | Example\nwill + verb | promise / instant decision | I will go to school tomorrow.\nwill + verb | promise / instant decision | They will cook dinner.\nam / is / are + going to + verb | plans | I am going to win some money.\nam / is / are + going to + verb | plans | They are going to run a marathon.\nboth | predictions | I will win the marathon. / She is going to win the marathon.",
+   "tip": "Teaching future plans opens up conversations about students' plans and dreams. The key is the difference between unplanned and planned: 'will' = an instant decision, 'going to' = a plan. Highlight that difference.",
+   "watch": "The course says 'will' + the present tense of the verb. It's really the base form: 'He will cook', never 'He will cooks'. No 'to' either: 'I will go', not 'I will to go'.\nThe course's 'He is going to the party' is actually present continuous of 'go' (a fixed arrangement). The 'going to' future with 'go' would be 'He is going to go to the party'. Both are correct English, but they're different structures.\nMost grammar books don't call 'going to' the future simple. They just call it the 'going to' future. Use the course's label in the exam.\nFor predictions with evidence you can see now, 'going to' is more natural: 'Look at those clouds. It's going to rain.'",
+   "confidence": "new",
+   "source": "Future tenses: Simple and continuous",
+   "order": 51,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "tense-future-continuous",
+   "term": "Future continuous",
+   "module": "Teaching Grammar",
+   "emoji": "📅",
+   "easy": "Something that will be in progress at a time in the future, like a fixed plan or appointment.",
+   "hook": "WILL BE + -ing = picture yourself in the middle of it at that future time: 'This time tomorrow I'll be lying on the beach.' Ask 'What will you be doing at 3 pm on Saturday?'",
+   "definition": "Used for fixed events or appointments that will go on over a time in the future. Formed with 'will be' + the -ing form of the main verb. It's a very polite tense: in casual conversation, people often use the present continuous for future plans instead, but the future continuous is more appropriate for business or academic English, so it still needs to be learned.",
+   "example": "Form | Example\nwill be + -ing | I will be going to the event on Saturday.\nwill be + -ing | They will be watching the news tomorrow evening.\nStyle | Example\ncasual (present continuous) | I'm meeting the client on Monday.\npolite / business (future continuous) | I will be meeting the client on Monday.",
+   "tip": "Show students a future schedule and ask what you, and they, will be doing at specific times of the day.",
+   "watch": "Short form: I'll be, she'll be.\nIt's polite partly because it sounds like you're not pushing: 'Will you be joining us for dinner?' is softer than 'Will you join us?'\nStative verbs don't take -ing here either: 'I will know', not 'I will be knowing'.",
+   "confidence": "new",
+   "source": "Future tenses: Simple and continuous",
+   "order": 52,
+   "added": "2026-12-09"
   }
  ],
  "startStats": {
