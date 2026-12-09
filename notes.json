@@ -744,6 +744,38 @@
    "source": "Present tenses: Perfect and perfect continuous",
    "order": 46,
    "added": "2026-12-09"
+  },
+  {
+   "id": "tense-past-simple",
+   "term": "Past simple",
+   "module": "Teaching Grammar",
+   "emoji": "📸",
+   "easy": "For finished events in the past: once, again and again, or true for a while.",
+   "hook": "Past simple = a photo 📸 of a finished moment. Regular verbs add -ed (walked). Irregular verbs have their own form (went, ate, ran), which you learn from the 2nd column of the verb table.",
+   "definition": "The most basic past tense. Used for events that happened once in the past, repeated events in the past, or something that was true for a time in the past. Regular verbs add -ed. Irregular verbs form it in different ways that must be memorized.",
+   "example": "Job | Example\nhappened once | He ate salad. / She jumped high.\nhappened again and again | He ran every day.\ntrue for a time | We lived in Paris for two years.\nVerb | Past simple\nwalk (regular) | walked\ngo (irregular) | went\nrun (irregular) | ran\neat (irregular) | ate",
+   "tip": "Talking about the past lets students share their experiences and history. Make a list of regular verbs students already know and practise with those first, then move on to irregular verbs.",
+   "watch": "Questions and negatives use did + the base verb: 'Did you go?', 'He didn't eat'. The past form goes away after did ('Did you went?' ✗, 'He didn't ate' ✗).\nThe 'true for a time' example (We lived in Paris) is mine. The course doesn't give one.\nIt goes with finished times: yesterday, last week, in 2019, two days ago.",
+   "confidence": "new",
+   "source": "Past tenses: Simple and continuous",
+   "order": 47,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "tense-past-continuous",
+   "term": "Past continuous",
+   "module": "Teaching Grammar",
+   "emoji": "🎞️",
+   "easy": "For something that was in progress at a time in the past.",
+   "hook": "Past continuous = a video 🎞️ that was playing in the past. Form: was / were + -ing. Ask 'What were you doing at 8 o'clock?'",
+   "definition": "Used for events that were ongoing in the past. Formed with the past form of 'to be' (was / were) + the -ing form of the verb.",
+   "example": "Subject | was / were | Verb + ing\nI / he / she / it | was | flying\nyou / we / they | were | singing\nOften with the past simple | Meaning\nI was cooking when the phone rang. | cooking = in progress; rang = interrupted it",
+   "tip": "Fairly simple for students who already know the present continuous and the past simple. Make a daily schedule and ask students what they were doing at different times. That brings out the correct form naturally. Then move on to harder uses.",
+   "watch": "Was for I / he / she / it, were for you / we / they. 'They was' is a common mistake.\nThe 'when the phone rang' use (an action interrupted by another) is one of the 'more complicated uses' the course mentions. It's the most common use in real life.\nStative verbs don't take -ing here either: 'I knew', not 'I was knowing'.",
+   "confidence": "new",
+   "source": "Past tenses: Simple and continuous",
+   "order": 48,
+   "added": "2026-12-09"
   }
  ],
  "startStats": {

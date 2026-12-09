@@ -3035,6 +3035,150 @@
     "played"
    ],
    "why": "Started in the past and still going: has + been + -ing."
+  },
+  {
+   "id": "pa1",
+   "note": "tense-past-simple",
+   "q": "Fill the gap with **buy**.\n**Yesterday I ___ a new jacket.**",
+   "answer": "bought",
+   "wrong": [
+    "buyed",
+    "have bought",
+    "buying"
+   ],
+   "why": "'Yesterday' is a finished time, so past simple. 'Buy' is irregular: bought."
+  },
+  {
+   "id": "pa2",
+   "note": "tense-past-simple",
+   "q": "Which question is correct?",
+   "answer": "Did you see the film?",
+   "wrong": [
+    "Did you saw the film?",
+    "Do you saw the film?",
+    "Did you seen the film?"
+   ],
+   "why": "After 'did', use the base verb."
+  },
+  {
+   "id": "pa3",
+   "note": "tense-past-simple",
+   "q": "**When I was a child, I walked to school every day.**\nWhat does the past simple show here?",
+   "answer": "Something repeated in the past",
+   "wrong": [
+    "Something happening now",
+    "Something not finished yet",
+    "A future plan"
+   ],
+   "why": "'Every day' in the past = a repeated past event."
+  },
+  {
+   "id": "pa4",
+   "note": "tense-past-simple",
+   "q": "Which past simple form is correct?",
+   "answer": "She went home.",
+   "wrong": [
+    "She goed home.",
+    "She go home.",
+    "She gone home."
+   ],
+   "why": "Go is irregular: go, went, gone. 'Gone' needs have/has."
+  },
+  {
+   "id": "pa5",
+   "note": "tense-past-simple",
+   "q": "How does the lesson suggest you start teaching the past simple?",
+   "answer": "With regular verbs students already know, before irregular ones",
+   "wrong": [
+    "With irregular verbs first",
+    "With the past perfect",
+    "With future plans"
+   ],
+   "why": "Regular verbs just add -ed, so they're easier to start with."
+  },
+  {
+   "id": "pa6",
+   "note": "tense-past-simple",
+   "q": "Which sentence is **wrong**?",
+   "answer": "He didn't ate breakfast.",
+   "wrong": [
+    "He didn't eat breakfast.",
+    "He ate breakfast.",
+    "Did he eat breakfast?"
+   ],
+   "why": "After didn't, use the base verb: eat."
+  },
+  {
+   "id": "pb1",
+   "note": "tense-past-continuous",
+   "q": "Which sentence is correct?",
+   "answer": "They were playing cards at midnight.",
+   "wrong": [
+    "They was playing cards at midnight.",
+    "They were play cards at midnight.",
+    "They playing cards at midnight."
+   ],
+   "why": "they + were + -ing."
+  },
+  {
+   "id": "pb2",
+   "note": "tense-past-continuous",
+   "q": "**I was having a shower when the doorbell rang.**\nWhich action was in progress?",
+   "answer": "having a shower",
+   "wrong": [
+    "the doorbell ringing",
+    "both finished at the same moment",
+    "neither"
+   ],
+   "why": "Past continuous = the ongoing action. The past simple (rang) interrupted it."
+  },
+  {
+   "id": "pb3",
+   "note": "tense-past-continuous",
+   "q": "Your teacher asks **\"What were you doing at 7 pm yesterday?\"** Which answer fits best?",
+   "answer": "I was eating dinner.",
+   "wrong": [
+    "I eat dinner.",
+    "I have eaten dinner.",
+    "I will eat dinner."
+   ],
+   "why": "The question is about something in progress at a past time."
+  },
+  {
+   "id": "pb4",
+   "note": "tense-past-continuous",
+   "q": "Fill the gap.\n**While she ___, it started to rain.**",
+   "answer": "was jogging",
+   "wrong": [
+    "jogs",
+    "is jogging",
+    "has jogged"
+   ],
+   "why": "She was in the middle of jogging when the rain started."
+  },
+  {
+   "id": "pb5",
+   "note": "tense-past-continuous",
+   "q": "Which two tenses should students already know before the past continuous, according to the lesson?",
+   "answer": "Present continuous and past simple",
+   "wrong": [
+    "Future simple and past perfect",
+    "Present perfect and future continuous",
+    "Only the past perfect"
+   ],
+   "why": "It combines the -ing form (from present continuous) with past 'be'."
+  },
+  {
+   "id": "pb6",
+   "note": "tense-past-continuous",
+   "q": "Which activity fits the past continuous best?",
+   "answer": "Show a daily schedule and ask what students were doing at each time",
+   "wrong": [
+    "Students list their habits",
+    "Students describe what they've done this year",
+    "Students predict next week"
+   ],
+   "why": "That brings out 'I was … -ing' naturally."
   }
  ]
 }
