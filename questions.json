@@ -2687,6 +2687,102 @@
     "Never using brackets at all"
    ],
    "why": "Square-bracket practice is for more advanced classes."
+  },
+  {
+   "id": "tn1",
+   "note": "tenses-overview",
+   "q": "How many tenses are there in the course's full list?",
+   "answer": "12",
+   "wrong": [
+    "3",
+    "4",
+    "9"
+   ],
+   "why": "3 basic times (past, present, future) × 4 types."
+  },
+  {
+   "id": "tn2",
+   "note": "tenses-overview",
+   "q": "**She was reading when I called.**\nWhich type is 'was reading'?",
+   "answer": "Continuous",
+   "wrong": [
+    "Simple",
+    "Perfect",
+    "Perfect Continuous"
+   ],
+   "why": "be + -ing, with no have/had, is continuous. Here it's past continuous."
+  },
+  {
+   "id": "tn3",
+   "note": "tenses-overview",
+   "q": "**They have finished their homework.**\nWhich tense is this?",
+   "answer": "Present Perfect",
+   "wrong": [
+    "Past Simple",
+    "Past Perfect",
+    "Present Continuous"
+   ],
+   "why": "have/has + past participle = perfect. 'Have' (not 'had') makes it present."
+  },
+  {
+   "id": "tn4",
+   "note": "tenses-overview",
+   "q": "**By June, I will have been working here for a year.**\nWhich tense is this?",
+   "answer": "Future Perfect Continuous",
+   "wrong": [
+    "Future Perfect",
+    "Future Continuous",
+    "Present Perfect Continuous"
+   ],
+   "why": "will + have + been + -ing. All three giveaways: will (future), have (perfect), been + -ing (continuous)."
+  },
+  {
+   "id": "tn5",
+   "note": "tenses-overview",
+   "q": "Which of these is **not** one of the 4 types in the course?",
+   "answer": "Imperative",
+   "wrong": [
+    "Simple",
+    "Perfect",
+    "Continuous"
+   ],
+   "why": "The 4 types are simple, continuous, perfect and perfect continuous."
+  },
+  {
+   "id": "tn6",
+   "note": "tenses-overview",
+   "q": "**I had eaten before the film started.**\nWhich tense is 'had eaten'?",
+   "answer": "Past Perfect",
+   "wrong": [
+    "Present Perfect",
+    "Past Simple",
+    "Past Continuous"
+   ],
+   "why": "had + past participle = past perfect."
+  },
+  {
+   "id": "tn7",
+   "note": "tenses-overview",
+   "q": "Which sentence is in the **Present Continuous**?",
+   "answer": "He is cooking dinner.",
+   "wrong": [
+    "He cooks dinner.",
+    "He has cooked dinner.",
+    "He was cooking dinner."
+   ],
+   "why": "am/is/are + -ing = present continuous. 'Was cooking' is past continuous."
+  },
+  {
+   "id": "tn8",
+   "note": "tenses-overview",
+   "q": "Many grammar books use another name for 'continuous'. Which one?",
+   "answer": "progressive",
+   "wrong": [
+    "perfect",
+    "simple",
+    "passive"
+   ],
+   "why": "Present continuous = present progressive."
   }
  ]
 }

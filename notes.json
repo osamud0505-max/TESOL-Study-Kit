@@ -664,6 +664,22 @@
    "source": "Punctuation: Hyphens, dashes, brackets and slashes",
    "order": 41,
    "added": "2026-11-29"
+  },
+  {
+   "id": "tenses-overview",
+   "term": "The 12 tenses",
+   "module": "Teaching Grammar",
+   "emoji": "🕰️",
+   "easy": "Past, present and future each come in 4 types, so there are 12 tenses in total.",
+   "hook": "3 times × 4 types = 12. The 4 types are always in the same order: Simple, Continuous, Perfect, Perfect Continuous. Think 'Some Cats Prefer Pillows Curled' (Simple, Continuous, Perfect, Perfect Continuous). Each type has a giveaway: Continuous has -ing, Perfect has have/has/had, Perfect Continuous has 'been' + -ing.",
+   "definition": "Beyond the basic tenses (past, present and future), each one can be split into 4 categories: simple, continuous, perfect and perfect continuous. That gives the full list: Past Simple, Past Continuous, Past Perfect, Past Perfect Continuous; Present Simple, Present Continuous, Present Perfect, Present Perfect Continuous; Future Simple, Future Continuous, Future Perfect, Future Perfect Continuous.",
+   "example": "Type | Past | Present | Future\nSimple | I walked | I walk | I will walk\nContinuous | I was walking | I am walking | I will be walking\nPerfect | I had walked | I have walked | I will have walked\nPerfect Continuous | I had been walking | I have been walking | I will have been walking",
+   "tip": "The next pages cover each tense in more detail, with examples and advice for teaching them.",
+   "watch": "Continuous is also called 'progressive' in many books (present progressive = present continuous). Same thing.\nMany grammar books say English really has only two tenses (past and present), because the future uses 'will', and they call simple/continuous/perfect 'aspects'. Teaching books, like this course, usually just say 12 tenses. Use the course's version in the exam.\nThe example sentences in the table are mine, to show the pattern. The course gives its own examples on the next pages.",
+   "confidence": "new",
+   "source": "Tenses: Introduction continued",
+   "order": 42,
+   "added": "2026-12-09"
   }
  ],
  "startStats": {
