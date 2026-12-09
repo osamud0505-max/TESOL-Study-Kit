@@ -680,6 +680,38 @@
    "source": "Tenses: Introduction continued",
    "order": 42,
    "added": "2026-12-09"
+  },
+  {
+   "id": "tense-present-simple",
+   "term": "Present simple",
+   "module": "Teaching Grammar",
+   "emoji": "🔁",
+   "easy": "For facts, habits (things you do again and again) and feelings.",
+   "hook": "Simple = the 'every day' tense. If you could add 'every day', 'always' or 'usually', it's probably present simple. Form: subject + verb, and he/she/it adds -s (she sings).",
+   "definition": "Often the very first tense students meet. Used to describe facts, habits or repeated actions, and emotions. The basic form pairs a subject with the present form of the verb.",
+   "example": "Subject | Verb | Example\nI | run | I run every day.\nYou | eat | You eat rice for lunch.\nShe / he | sings | She sings in the choir.\nThey | walk | They walk to school.\nJob | Example\nFact | Water boils at 100°C.\nHabit | I run every day.\nFeeling | I love this song.",
+   "tip": "Present tenses are usually the first ones taught, because students can use them in conversation straight away. Teach present simple through everyday habits: students describe what they do each day, then what their classmates do. That brings in different subjects (I, you, she, they).",
+   "watch": "The -s for he/she/it is the most common student mistake ('She sing'). The spelling rules are on the Action verbs card (goes, watches, studies, plays).\nQuestions and negatives need do/does: 'Do you run?', 'She doesn't sing.' After does/doesn't the -s goes away ('Does she sing?', not 'Does she sings?').",
+   "confidence": "new",
+   "source": "Present tenses: Simple and continuous",
+   "order": 43,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "tense-present-continuous",
+   "term": "Present continuous",
+   "module": "Teaching Grammar",
+   "emoji": "🎬",
+   "easy": "For things happening right now, as you speak.",
+   "hook": "Continuous = 'right now', like a video playing. Form: am / is / are + -ing. Signal words: now, at the moment, Look!",
+   "definition": "Usually taught soon after the present simple. Used to describe activities happening at the time the speaker is talking. Formed with the present form of 'to be' and the -ing form of the main verb.",
+   "example": "Subject | be | Verb + ing\nI | am | walking\nYou | are | singing\nShe / he | is | jumping\nThey | are | writing",
+   "tip": "Because it comes so early, students have very little vocabulary for it. Pre-teach several simple verbs first, including 'to be' so they know how to build the tense. Then do actions and have students describe what you're doing, or show pictures and video clips and have them describe what's happening.",
+   "watch": "Don't forget 'be': 'She jumping' is a very common mistake. It's 'She is jumping'.\nStative verbs usually don't take -ing: 'I know', not 'I am knowing' (see the Stative verbs card).\nNot in this lesson but common: present continuous is also used for temporary situations ('I'm living with my aunt this month') and future plans ('I'm meeting Sam tomorrow').\nSpelling: drop a silent e (write → writing), and short words often double the last letter (run → running, swim → swimming).",
+   "confidence": "new",
+   "source": "Present tenses: Simple and continuous",
+   "order": 44,
+   "added": "2026-12-09"
   }
  ],
  "startStats": {

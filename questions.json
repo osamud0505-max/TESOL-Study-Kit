@@ -2783,6 +2783,114 @@
     "passive"
    ],
    "why": "Present continuous = present progressive."
+  },
+  {
+   "id": "ps4",
+   "note": "tense-present-simple",
+   "q": "Which question is correct?",
+   "answer": "Does she like pizza?",
+   "wrong": [
+    "Does she likes pizza?",
+    "Do she like pizza?",
+    "She likes pizza does?"
+   ],
+   "why": "After 'does', the verb loses its -s."
+  },
+  {
+   "id": "ps5",
+   "note": "tense-present-simple",
+   "q": "What's a good way to introduce the present simple?",
+   "answer": "Students talk about their daily routines, then their classmates'",
+   "wrong": [
+    "Students act out what is happening right now",
+    "Students write about last weekend",
+    "Students predict next year"
+   ],
+   "why": "Everyday habits, and talking about classmates brings in he/she/they."
+  },
+  {
+   "id": "pc1",
+   "note": "tense-present-continuous",
+   "q": "Which sentence is correct?",
+   "answer": "Listen! The baby is crying.",
+   "wrong": [
+    "Listen! The baby crying.",
+    "Listen! The baby cries.",
+    "Listen! The baby are crying."
+   ],
+   "why": "Happening now = is + -ing. 'Listen!' tells you it's right now."
+  },
+  {
+   "id": "pc2",
+   "note": "tense-present-continuous",
+   "q": "Which sentence uses the present continuous?",
+   "answer": "They are writing a letter.",
+   "wrong": [
+    "They write letters.",
+    "They wrote a letter.",
+    "They have written a letter."
+   ],
+   "why": "are + -ing."
+  },
+  {
+   "id": "pc3",
+   "note": "tense-present-continuous",
+   "q": "A student says **\"She jumping.\"** What's missing?",
+   "answer": "The verb 'be': she is jumping",
+   "wrong": [
+    "An -s: she jumpings",
+    "The word 'do': she does jumping",
+    "Nothing, it's correct"
+   ],
+   "why": "Present continuous always needs am/is/are."
+  },
+  {
+   "id": "pc4",
+   "note": "tense-present-continuous",
+   "q": "Why pre-teach some simple verbs before the present continuous?",
+   "answer": "Students have very little vocabulary that early",
+   "wrong": [
+    "The tense has no rules",
+    "It's taught to advanced students only",
+    "It doesn't need the verb 'to be'"
+   ],
+   "why": "It comes early, so students need verbs ready to use with it."
+  },
+  {
+   "id": "pc5",
+   "note": "tense-present-continuous",
+   "q": "Which activity fits the present continuous best?",
+   "answer": "The teacher mimes actions and students say what she's doing",
+   "wrong": [
+    "Students list their weekly habits",
+    "Students describe their last holiday",
+    "Students say facts about animals"
+   ],
+   "why": "It's about what's happening now. Habits and facts are present simple."
+  },
+  {
+   "id": "pc6",
+   "note": "tense-present-continuous",
+   "q": "**I usually walk to work, but today I ___ the bus.**",
+   "answer": "am taking",
+   "wrong": [
+    "take",
+    "takes",
+    "taking"
+   ],
+   "why": "'Usually' is a habit (present simple), but 'today' is different and happening now, so use present continuous."
+  },
+  {
+   "id": "pc7",
+   "note": "tense-present-continuous",
+   "q": "Which sentence is **wrong**?",
+   "answer": "I am knowing the answer.",
+   "wrong": [
+    "I am reading the answer.",
+    "I know the answer.",
+    "She is writing the answer."
+   ],
+   "why": "'Know' is a stative verb, so it doesn't take -ing."
   }
  ]
 }
