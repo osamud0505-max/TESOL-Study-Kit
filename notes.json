@@ -712,6 +712,38 @@
    "source": "Present tenses: Simple and continuous",
    "order": 44,
    "added": "2026-12-09"
+  },
+  {
+   "id": "tense-present-perfect",
+   "term": "Present perfect",
+   "module": "Teaching Grammar",
+   "emoji": "✅",
+   "easy": "Something happened in the past, and it still matters now.",
+   "hook": "Perfect = DONE, but it matters NOW. Form: have / has + past participle (the 3rd column of the verb table: eat, ate, EATEN). Picture a tick ✅ with an arrow pointing at today.",
+   "definition": "Used for actions or situations that happened in the past but still have an impact or relevance now. Formed with have/has + the past participle of the main verb.",
+   "example": "Subject | have / has | Past participle | Example\nI | have | tasted | I have tasted tofu before.\nHe / she | has | sung | She has sung on a stage before.\nShe | has | lost | She has lost her keys.\nExample | Why it matters now\nI have tasted tofu before. | I know what it tastes like.\nShe has sung on a stage before. | She has that experience.\nShe has lost her keys. | She doesn't have them now.",
+   "tip": "It can be hard for students, so start with regular verbs: their past participle just ends in -ed (I have played, she has walked), which cuts down the early confusion.",
+   "watch": "Not in this lesson but a very common mistake: don't use it with a finished time. 'I have seen him yesterday' ✗ → 'I saw him yesterday' ✓. Words like yesterday, last week, in 2019 need the past simple.\nThe course says present perfect is for things that have finished. That's true for actions (I have read the book). But with stative verbs and for/since it can mean something still true now: 'I have lived here for 10 years' (I still live here).\nShort forms: I've, she's (she's lost = she has lost).",
+   "confidence": "new",
+   "source": "Present tenses: Perfect and perfect continuous",
+   "order": 45,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "tense-present-perfect-continuous",
+   "term": "Present perfect continuous",
+   "module": "Teaching Grammar",
+   "emoji": "⏳",
+   "easy": "Something started in the past and is still going on now.",
+   "hook": "Perfect continuous = STARTED then, STILL GOING. Form: have / has + been + -ing. It often comes with 'for' or 'since': I have been playing the piano for years.",
+   "definition": "Used for something that started in the past and continues to the present. Formed with have/has + been + the present participle (the -ing form) of the main verb.",
+   "example": "Subject | have / has | been | Verb + ing\nI | have | been | playing the piano for years\nHe / she | has | been | eating junk food for every meal\nThey | have | been | driving for a year\nCompare | Meaning\nI have read a book this week. | finished it ✅\nI've been reading a book this week. | not finished yet ⏳",
+   "tip": "Students often mix this up with the present perfect. Stress that the present perfect is for things that have finished (though the effects may continue), and the present perfect continuous for actions that haven't finished yet. Give lots of example pairs.",
+   "watch": "Stative verbs don't usually take -ing here either: 'I have known her for years', not 'I have been knowing her'.\n'Present participle' just means the -ing form (playing, eating).\nThe continuous form can also stress a recent activity you can see the results of: 'I'm tired because I've been running.' The running has just stopped.",
+   "confidence": "new",
+   "source": "Present tenses: Perfect and perfect continuous",
+   "order": 46,
+   "added": "2026-12-09"
   }
  ],
  "startStats": {

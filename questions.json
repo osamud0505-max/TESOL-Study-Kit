@@ -2891,6 +2891,150 @@
     "She is writing the answer."
    ],
    "why": "'Know' is a stative verb, so it doesn't take -ing."
+  },
+  {
+   "id": "pp1",
+   "note": "tense-present-perfect",
+   "q": "Which sentence is correct?",
+   "answer": "She has finished her homework.",
+   "wrong": [
+    "She has finish her homework.",
+    "She have finished her homework.",
+    "She has finishing her homework."
+   ],
+   "why": "has (he/she/it) + past participle."
+  },
+  {
+   "id": "pp2",
+   "note": "tense-present-perfect",
+   "q": "**I've broken my arm.**\nWhat does this suggest about now?",
+   "answer": "The arm is still broken",
+   "wrong": [
+    "The arm got better long ago",
+    "The speaker will break it later",
+    "The speaker is breaking it right now"
+   ],
+   "why": "It happened in the past, but the result matters now."
+  },
+  {
+   "id": "pp3",
+   "note": "tense-present-perfect",
+   "q": "Fill the gap with **go**.\n**Have you ever ___ to Japan?**",
+   "answer": "been",
+   "wrong": [
+    "went",
+    "go",
+    "going"
+   ],
+   "why": "After 'have' you need the past participle. For 'go' meaning 'visited', people say 'been'. ('Gone' would mean you're still there.)"
+  },
+  {
+   "id": "pp4",
+   "note": "tense-present-perfect",
+   "q": "Which sentence is **wrong**?",
+   "answer": "I have seen him yesterday.",
+   "wrong": [
+    "I saw him yesterday.",
+    "I have seen him before.",
+    "I've never seen him."
+   ],
+   "why": "'Yesterday' is a finished time, so use the past simple: I saw him yesterday."
+  },
+  {
+   "id": "pp5",
+   "note": "tense-present-perfect",
+   "q": "Why does the lesson suggest starting the present perfect with regular verbs?",
+   "answer": "Their past participle just ends in -ed",
+   "wrong": [
+    "They have no past participle",
+    "They don't need have/has",
+    "They're always in the continuous form"
+   ],
+   "why": "I have played, she has walked: fewer forms to learn at once."
+  },
+  {
+   "id": "pp6",
+   "note": "tense-present-perfect",
+   "q": "**She has lost her keys.** vs **She lost her keys.**\nWhich one tells you she **still** doesn't have them?",
+   "answer": "She has lost her keys.",
+   "wrong": [
+    "She lost her keys.",
+    "Both equally",
+    "Neither"
+   ],
+   "why": "The present perfect links the past action to now. 'She lost them' could be old news, maybe she found them."
+  },
+  {
+   "id": "pc8",
+   "note": "tense-present-perfect-continuous",
+   "q": "Which sentence is correct?",
+   "answer": "They have been waiting for an hour.",
+   "wrong": [
+    "They have waiting for an hour.",
+    "They have been wait for an hour.",
+    "They been waiting for an hour."
+   ],
+   "why": "have + been + -ing."
+  },
+  {
+   "id": "pc9",
+   "note": "tense-present-perfect-continuous",
+   "q": "**I've been painting the kitchen.**\nWhat does this suggest?",
+   "answer": "The job isn't finished yet",
+   "wrong": [
+    "The job is finished",
+    "It will start tomorrow",
+    "It happened years ago and ended"
+   ],
+   "why": "Continuous = still going."
+  },
+  {
+   "id": "pc10",
+   "note": "tense-present-perfect-continuous",
+   "q": "Your friend is still on page 50 of 300. Which fits?",
+   "answer": "I've been reading this novel all week.",
+   "wrong": [
+    "I've read this novel this week.",
+    "I read this novel last week.",
+    "I'm going to read this novel."
+   ],
+   "why": "Not finished, so present perfect continuous."
+  },
+  {
+   "id": "pc11",
+   "note": "tense-present-perfect-continuous",
+   "q": "Which sentence is **wrong**?",
+   "answer": "I have been knowing her since school.",
+   "wrong": [
+    "I have known her since school.",
+    "I have been learning English since school.",
+    "She has been working here since May."
+   ],
+   "why": "'Know' is stative, so no -ing: I have known her."
+  },
+  {
+   "id": "pc12",
+   "note": "tense-present-perfect-continuous",
+   "q": "What's the key difference the lesson tells you to stress?",
+   "answer": "Present perfect = finished; present perfect continuous = not finished yet",
+   "wrong": [
+    "Present perfect is for the future",
+    "The continuous form is only for negatives",
+    "There is no difference"
+   ],
+   "why": "Then give lots of example pairs."
+  },
+  {
+   "id": "pc13",
+   "note": "tense-present-perfect-continuous",
+   "q": "**Sam ___ guitar since he was ten.** (he still plays)",
+   "answer": "has been playing",
+   "wrong": [
+    "has played yesterday",
+    "is play",
+    "played"
+   ],
+   "why": "Started in the past and still going: has + been + -ing."
   }
  ]
 }
