@@ -3179,6 +3179,138 @@
     "Students predict next week"
    ],
    "why": "That brings out 'I was … -ing' naturally."
+  },
+  {
+   "id": "pq1",
+   "note": "tense-past-perfect",
+   "q": "**When we got to the station, the train had left.**\nWhich happened first?",
+   "answer": "The train left",
+   "wrong": [
+    "We got to the station",
+    "Both at the same time",
+    "You can't tell"
+   ],
+   "why": "'Had left' = the earlier action. We arrived too late."
+  },
+  {
+   "id": "pq2",
+   "note": "tense-past-perfect",
+   "q": "Which sentence is in the past perfect?",
+   "answer": "They had eaten before we arrived.",
+   "wrong": [
+    "They have eaten already.",
+    "They were eating when we arrived.",
+    "They ate at six."
+   ],
+   "why": "had + past participle."
+  },
+  {
+   "id": "pq3",
+   "note": "tense-past-perfect",
+   "q": "Fill the gap with **forget**.\n**I couldn't get in because I ___ my keys.**",
+   "answer": "had forgotten",
+   "wrong": [
+    "have forgotten",
+    "forget",
+    "had forgot"
+   ],
+   "why": "Forgetting came before 'couldn't get in'. Forget, forgot, forgotten: the participle is 'forgotten'."
+  },
+  {
+   "id": "pq4",
+   "note": "tense-past-perfect",
+   "q": "**By 2020, she had lived in Canada for twenty years.**\nWhat does the past perfect show here?",
+   "answer": "How long something lasted up to a point in the past",
+   "wrong": [
+    "Something happening right now",
+    "A future plan",
+    "A habit in the present"
+   ],
+   "why": "Like the course's 'I had worked at the school for ten years'."
+  },
+  {
+   "id": "pq5",
+   "note": "tense-past-perfect",
+   "q": "What does the lesson recommend using to teach the past perfect?",
+   "answer": "A timeline of events",
+   "wrong": [
+    "A word tree",
+    "Gap-fills with apostrophes",
+    "Simon says"
+   ],
+   "why": "A timeline makes the order of past events visible."
+  },
+  {
+   "id": "pq6",
+   "note": "tense-past-perfect",
+   "q": "Which sentence is correct?",
+   "answer": "She had never seen snow before that trip.",
+   "wrong": [
+    "She had never saw snow before that trip.",
+    "She has never seen snow before that trip last year.",
+    "She had never see snow before that trip."
+   ],
+   "why": "had + past participle (seen)."
+  },
+  {
+   "id": "pr8",
+   "note": "tense-past-perfect-continuous",
+   "q": "**We had been waiting for an hour when the bus finally came.**\nWhat do we know?",
+   "answer": "The waiting went on for an hour before the bus came",
+   "wrong": [
+    "The bus came first, then they waited",
+    "They are still waiting now",
+    "They will wait tomorrow"
+   ],
+   "why": "An ongoing past action up to another past point."
+  },
+  {
+   "id": "pr9",
+   "note": "tense-past-perfect-continuous",
+   "q": "Which sentence is correct?",
+   "answer": "They had been playing for ten minutes when it started to rain.",
+   "wrong": [
+    "They had playing for ten minutes when it started to rain.",
+    "They had been play for ten minutes when it started to rain.",
+    "They have been played for ten minutes when it started to rain."
+   ],
+   "why": "had + been + -ing."
+  },
+  {
+   "id": "pr10",
+   "note": "tense-past-perfect-continuous",
+   "q": "How often does this tense come up in everyday conversation, according to the lesson?",
+   "answer": "Rarely, so it's mostly for advanced classes",
+   "wrong": [
+    "In almost every sentence",
+    "Only with young learners",
+    "It's the first tense to teach"
+   ],
+   "why": "Context like a long-awaited past event helps when you do teach it."
+  },
+  {
+   "id": "pr11",
+   "note": "tense-past-perfect-continuous",
+   "q": "What's another name for the past perfect continuous?",
+   "answer": "past perfect progressive",
+   "wrong": [
+    "past simple",
+    "present perfect continuous",
+    "future perfect"
+   ],
+   "why": "Continuous and progressive mean the same."
+  },
+  {
+   "id": "pr12",
+   "note": "tense-past-perfect-continuous",
+   "q": "**Her eyes were red. She ___.**",
+   "answer": "had been crying",
+   "wrong": [
+    "has been crying yesterday",
+    "had been cry",
+    "was been crying"
+   ],
+   "why": "An activity going on before a past moment, with a visible result."
   }
  ]
 }

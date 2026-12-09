@@ -776,6 +776,38 @@
    "source": "Past tenses: Simple and continuous",
    "order": 48,
    "added": "2026-12-09"
+  },
+  {
+   "id": "tense-past-perfect",
+   "term": "Past perfect",
+   "module": "Teaching Grammar",
+   "emoji": "⏮️",
+   "easy": "The 'past before the past': something that had already happened by a point in the past.",
+   "hook": "HAD = happened FIRST. On a timeline, the 'had' action sits furthest left: ①had swum → ②mother joined → NOW. Form: had + past participle (for everyone: I had, she had, they had).",
+   "definition": "Used for something that started in the past and continued until a given time in the past. Useful for clearly showing the order of actions in the past. Formed with 'had' + the past participle of the main verb. Can also show how long something went on before ending at a point in the past.",
+   "example": "Example | What it shows\nHe had swum two laps of the pool before his mother joined him. | order: swimming came first\nOn the twentieth of July, I had worked at the school for ten years. | how long, up to a past point\nTimeline | 1st | 2nd\nHe had swum two laps before his mother joined him. | had swum | joined",
+   "tip": "Use a timeline to show when events happened, so students can see what they're describing. To make it more interesting, first ask students about things they've done in the past and build the timeline from their answers.",
+   "watch": "The course's definition ('started and continued until a time in the past') fits the second example. The most common everyday use is simpler: an action that was finished before another past action ('When I arrived, the film had started').\nWith before / after the order is already clear, so the past simple is often fine too: 'He swam two laps before his mother joined him' is also correct.\nShort form: I'd, she'd (she'd left = she had left).",
+   "confidence": "new",
+   "source": "Past tenses: Perfect and perfect continuous",
+   "order": 49,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "tense-past-perfect-continuous",
+   "term": "Past perfect continuous",
+   "module": "Teaching Grammar",
+   "emoji": "⌛",
+   "easy": "Something had been going on for a while up to a point in the past.",
+   "hook": "HAD BEEN + -ing = a past action that was already running when something else happened. It usually comes with 'for' + a length of time: She had been walking for an hour when her phone rang.",
+   "definition": "Also called the past perfect progressive. Used for ongoing actions from the past that continued until another point. That use doesn't say whether the action stopped at that point. It can also show an ongoing past event that did stop at a specific past time. Formed with 'had been' + the -ing form.",
+   "example": "Example | Did it stop at that point?\nShe had been walking for an hour when her phone rang. | not said (maybe she kept walking)\nI had been working at the library for a year when I was fired. | yes, it stopped\nForm | Example\nhad + been + -ing | had been walking",
+   "tip": "Rarely used in everyday conversation, so it may only come up in advanced classes or lessons about specific scenarios. Context helps a lot, for example talking about a long-awaited past event and everything that led up to it.",
+   "watch": "Stative verbs don't take -ing here either: 'I had known her for years', not 'had been knowing'.\nCompare: past perfect continuous stresses the activity going on (had been painting), past perfect stresses the finished result (had painted the room).",
+   "confidence": "new",
+   "source": "Past tenses: Perfect and perfect continuous",
+   "order": 50,
+   "added": "2026-12-09"
   }
  ],
  "startStats": {
