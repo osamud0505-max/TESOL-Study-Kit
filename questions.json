@@ -3851,6 +3851,150 @@
     "Students split words into prefix and suffix"
    ],
    "why": "It also works with small groups and piles of sentences."
+  },
+  {
+   "id": "cx1",
+   "note": "sentence-complex",
+   "q": "Which is a **complex** sentence?",
+   "answer": "We stayed inside because it was cold.",
+   "wrong": [
+    "We stayed inside.",
+    "It was cold, so we stayed inside.",
+    "It was cold, and we stayed inside."
+   ],
+   "why": "'Because it was cold' can't stand alone: a dependent clause."
+  },
+  {
+   "id": "cx2",
+   "note": "sentence-complex",
+   "q": "Which one is punctuated correctly?",
+   "answer": "After the film ended, we went home.",
+   "wrong": [
+    "After the film ended we, went home.",
+    "We went home, after the film ended.",
+    "After, the film ended we went home."
+   ],
+   "why": "Dependent clause first → comma after it. Second → no comma."
+  },
+  {
+   "id": "cx3",
+   "note": "sentence-complex",
+   "q": "**I'll call you once I land.**\nWhich part is the dependent clause?",
+   "answer": "once I land",
+   "wrong": [
+    "I'll call you",
+    "I'll call",
+    "you once"
+   ],
+   "why": "It starts with the subordinating conjunction 'once' and can't stand alone."
+  },
+  {
+   "id": "cx4",
+   "note": "sentence-complex",
+   "q": "**Until the rain stops, we'll wait here.**\nWhy is there a comma?",
+   "answer": "The dependent clause comes first",
+   "wrong": [
+    "The sentence is compound",
+    "It joins two lists",
+    "It shows a question"
+   ],
+   "why": "Dependent clause first → comma."
+  },
+  {
+   "id": "cx5",
+   "note": "sentence-complex",
+   "q": "Which word would turn **It was late. We kept working.** into a complex sentence?",
+   "answer": "Although",
+   "wrong": [
+    "And",
+    "But",
+    "Or"
+   ],
+   "why": "'Although it was late, we kept working.' And, but and or would make it compound."
+  },
+  {
+   "id": "cx6",
+   "note": "sentence-complex",
+   "q": "What should students know before learning complex sentences?",
+   "answer": "Simple and compound sentences, and several subordinate conjunctions",
+   "wrong": [
+    "Only interjections",
+    "The future perfect continuous",
+    "Every irregular verb"
+   ],
+   "why": "For example where, before, once, after, until, though."
+  },
+  {
+   "id": "cc1",
+   "note": "sentence-compound-complex",
+   "q": "Which is a **compound-complex** sentence?",
+   "answer": "When the bell rang, the kids ran out and the teacher sat down.",
+   "wrong": [
+    "When the bell rang, the kids ran out.",
+    "The kids ran out and the teacher sat down.",
+    "The kids ran out."
+   ],
+   "why": "Two independent clauses (joined by 'and') plus a dependent clause ('When the bell rang')."
+  },
+  {
+   "id": "cc2",
+   "note": "sentence-compound-complex",
+   "q": "**I wanted to swim, but the pool was closed because it was a holiday.**\nWhat type is this?",
+   "answer": "Compound-complex",
+   "wrong": [
+    "Simple",
+    "Compound",
+    "Complex"
+   ],
+   "why": "Two full sentences joined by 'but', plus 'because it was a holiday'."
+  },
+  {
+   "id": "cc3",
+   "note": "sentence-compound-complex",
+   "q": "What does a compound-complex sentence need at minimum?",
+   "answer": "Two independent clauses and one dependent clause",
+   "wrong": [
+    "One independent clause only",
+    "Two dependent clauses only",
+    "One independent and one dependent clause"
+   ],
+   "why": "That last option describes a complex sentence."
+  },
+  {
+   "id": "cc4",
+   "note": "sentence-compound-complex",
+   "q": "What activity does the lesson suggest once students reach compound-complex sentences?",
+   "answer": "Writing short stories",
+   "wrong": [
+    "Simon says",
+    "Matching pictures to nouns",
+    "Copying the alphabet"
+   ],
+   "why": "Stories let them be creative and practise all the structures."
+  },
+  {
+   "id": "cc5",
+   "note": "sentence-compound-complex",
+   "q": "Why does the lesson say it's worth starting sentence structures early?",
+   "answer": "Even simple sentences feel like a giant leap and show students their work is paying off",
+   "wrong": [
+    "Students must finish grammar before vocabulary",
+    "Sentences replace pronunciation practice",
+    "Beginners can't learn vocabulary"
+   ],
+   "why": "Being able to express themselves is very motivating."
+  },
+  {
+   "id": "cc6",
+   "note": "sentence-compound-complex",
+   "q": "**She smiled.** What type of sentence is this?",
+   "answer": "Simple",
+   "wrong": [
+    "Compound",
+    "Complex",
+    "Compound-complex"
+   ],
+   "why": "One independent clause."
   }
  ]
 }
