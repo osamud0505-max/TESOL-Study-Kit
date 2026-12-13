@@ -888,6 +888,22 @@
    "source": "Tenses: Summary",
    "order": 55,
    "added": "2026-12-13"
+  },
+  {
+   "id": "sentences-overview",
+   "term": "Sentence structures: the 4 types",
+   "module": "Teaching Grammar",
+   "emoji": "🧱",
+   "easy": "There are 4 basic sentence types: simple, compound, complex and compound-complex.",
+   "hook": "Build up like Lego: Simple (1 brick) → Compound (2 bricks side by side) → Complex (1 brick + a hanging piece) → Compound-complex (both at once). Order to remember: S, C, C, CC.",
+   "definition": "As students progress, they can string their vocabulary and knowledge of tenses together into more complex sentences. This is where they really learn to communicate meaningfully: expressing themselves and their thoughts more clearly, and understanding more when they listen to others. There are four basic sentence types students need to grasp: simple, compound, complex and compound-complex.",
+   "example": "Type | Quick preview | Example\nSimple | one main clause | I like tea.\nCompound | two main clauses joined (and, but, so…) | I like tea, but my sister likes coffee.\nComplex | a main clause + a part that can't stand alone (because, when, if…) | I drink tea when I'm tired.\nCompound-complex | two main clauses + a part that can't stand alone | I drink tea when I'm tired, but my sister drinks coffee.",
+   "tip": "Build on what students already know: their vocabulary and tenses become the pieces of longer sentences.",
+   "watch": "The previews and examples in the table are mine, because this page only names the four types. The course explains each one on the next pages, and I'll match the card to its wording.\nThis links back to conjunctions: and, but, or (coordinating) build compound sentences; because, when, if (subordinating) build complex ones.",
+   "confidence": "new",
+   "source": "Sentence structures: Introduction",
+   "order": 56,
+   "added": "2026-12-13"
   }
  ],
  "startStats": {

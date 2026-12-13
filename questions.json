@@ -3659,6 +3659,54 @@
     "Future continuous"
    ],
    "why": "Present 'be' + -ing."
+  },
+  {
+   "id": "st1",
+   "note": "sentences-overview",
+   "q": "How many basic sentence types does the course say students need to grasp?",
+   "answer": "4",
+   "wrong": [
+    "2",
+    "3",
+    "12"
+   ],
+   "why": "Simple, compound, complex and compound-complex."
+  },
+  {
+   "id": "st2",
+   "note": "sentences-overview",
+   "q": "Which of these is **not** one of the course's basic sentence types?",
+   "answer": "Continuous",
+   "wrong": [
+    "Compound",
+    "Complex",
+    "Simple"
+   ],
+   "why": "Continuous is a tense type, not a sentence type."
+  },
+  {
+   "id": "st3",
+   "note": "sentences-overview",
+   "q": "According to the lesson, what do students gain from learning sentence structures?",
+   "answer": "They can express their thoughts more clearly and understand more when listening",
+   "wrong": [
+    "They no longer need tenses",
+    "They stop needing vocabulary",
+    "They only improve their spelling"
+   ],
+   "why": "Sentence structures let students combine vocabulary and tenses to communicate meaningfully."
+  },
+  {
+   "id": "st4",
+   "note": "sentences-overview",
+   "q": "What do students combine to build more complex sentences, according to the lesson?",
+   "answer": "Their vocabulary and their knowledge of tenses",
+   "wrong": [
+    "Only punctuation marks",
+    "Only interjections",
+    "Pictures and realia"
+   ],
+   "why": "As students progress, they string these together."
   }
  ]
 }
