@@ -3995,6 +3995,54 @@
     "Compound-complex"
    ],
    "why": "One independent clause."
+  },
+  {
+   "id": "cd1",
+   "note": "conditionals-overview",
+   "q": "Which of these is **not** one of the course's four conditionals?",
+   "answer": "Fifth conditional",
+   "wrong": [
+    "Zero conditional",
+    "Second conditional",
+    "Third conditional"
+   ],
+   "why": "The four are zero, first, second and third."
+  },
+  {
+   "id": "cd2",
+   "note": "conditionals-overview",
+   "q": "According to the lesson, what do conditional sentences let students do?",
+   "answer": "Discuss hypothetical situations, different outcomes and future predictions",
+   "wrong": [
+    "Only describe colours",
+    "Only list objects",
+    "Stop using tenses"
+   ],
+   "why": "They make students more creative with language."
+  },
+  {
+   "id": "cd3",
+   "note": "conditionals-overview",
+   "q": "How many sentence types will the course have covered by the end of conditionals?",
+   "answer": "8",
+   "wrong": [
+    "4",
+    "6",
+    "12"
+   ],
+   "why": "4 basic types + 4 conditionals."
+  },
+  {
+   "id": "cd4",
+   "note": "conditionals-overview",
+   "q": "What does the 'Z' in 'Z conditional' stand for?",
+   "answer": "Zero",
+   "wrong": [
+    "Zone",
+    "Zigzag",
+    "Zeta"
+   ],
+   "why": "It's normally called the zero conditional."
   }
  ]
 }

@@ -968,6 +968,22 @@
    "source": "Sentence structures: Complex and compound-complex",
    "order": 60,
    "added": "2026-12-13"
+  },
+  {
+   "id": "conditionals-overview",
+   "term": "Conditional sentences: the 4 types",
+   "module": "Teaching Grammar",
+   "emoji": "🔀",
+   "easy": "'If' sentences: if this happens, then that happens. There are four types: zero, first, second and third.",
+   "hook": "Count from real to unreal: 0 = always true, 1 = likely in the future, 2 = imaginary now, 3 = too late, it's the past. The higher the number, the further from reality.",
+   "definition": "Beyond simple, compound, complex and compound-complex, conditional sentences are more advanced structures that are especially useful to learn. There are four: the zero conditional, first conditional, second conditional and third conditional. They let students be more creative with language: discussing hypothetical situations, different outcomes, and making predictions about the future. They can be hard at first, but once their purpose is clear they help students communicate on a deeper level. Together with the four basic types, that makes 8 sentence types.",
+   "example": "Type | Quick preview | Example\nZero | always true (facts) | If you heat ice, it melts.\nFirst | a real possibility in the future | If it rains tomorrow, I'll stay home.\nSecond | imaginary now or in the future | If I won the lottery, I would travel.\nThird | imaginary past (too late to change) | If I had studied, I would have passed.",
+   "tip": "Make the purpose of each type clear first. Once students see what each one is for, conditionals become valuable tools.",
+   "watch": "The course writes 'Z conditional'. It's normally called the zero conditional.\nThe previews and examples in the table are mine, because this page only names the four types. I'll switch them to the course's wording when the next pages arrive.\nConditionals are complex sentences: the 'if' part is a dependent clause, so the comma rule is the same (if-part first → comma).",
+   "confidence": "new",
+   "source": "Sentence structures: Conditional sentences",
+   "order": 61,
+   "added": "2026-12-13"
   }
  ],
  "startStats": {
