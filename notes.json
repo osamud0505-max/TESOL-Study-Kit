@@ -768,7 +768,7 @@
    "emoji": "🎞️",
    "easy": "For something that was in progress at a time in the past.",
    "hook": "Past continuous = a video 🎞️ that was playing in the past. Form: was / were + -ing. Ask 'What were you doing at 8 o'clock?'",
-   "definition": "Used for events that were ongoing in the past. Formed with the past form of 'to be' (was / were) + the -ing form of the verb.",
+   "definition": "Used for events that were ongoing in the past. Formed with the past form of 'to be' (was / were) + the -ing form of the verb. The summary adds that the event was ongoing before and after another action or time.",
    "example": "Subject | was / were | Verb + ing\nI / he / she / it | was | flying\nyou / we / they | were | singing\nOften with the past simple | Meaning\nI was cooking when the phone rang. | cooking = in progress; rang = interrupted it",
    "tip": "Fairly simple for students who already know the present continuous and the past simple. Make a daily schedule and ask students what they were doing at different times. That brings out the correct form naturally. Then move on to harder uses.",
    "watch": "Was for I / he / she / it, were for you / we / they. 'They was' is a common mistake.\nThe 'when the phone rang' use (an action interrupted by another) is one of the 'more complicated uses' the course mentions. It's the most common use in real life.\nStative verbs don't take -ing here either: 'I knew', not 'I was knowing'.",
@@ -871,6 +871,22 @@
    "confidence": "new",
    "source": "Future tenses: Perfect and perfect continuous",
    "order": 54,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "tenses-summary",
+   "term": "Tenses summary (cheat sheet)",
+   "module": "Teaching Grammar",
+   "emoji": "📋",
+   "easy": "All 12 tenses on one card: the form and one example for each.",
+   "hook": "Build any tense from 3 switches. Time: did / do / will. Continuous? add be + -ing. Perfect? add have + past participle. Both? have been + -ing.",
+   "definition": "A recap of the present, past and future tenses. Look back at the tenses and examples you wrote at the start of the module, and see what you could add now. Non-native speakers often do better at this than native speakers, because native speakers learned the tenses through immersion rather than by studying the rules.",
+   "example": "Tense | Form | Example\nPast simple | past form (verb + ed for regular) | He walked home. / He went home.\nPast continuous | was / were + -ing | They were singing.\nPast perfect | had + past participle | He had swum two laps before his mother joined him.\nPast perfect continuous | had been + -ing | She had been walking for an hour when her phone rang.\nPresent simple | base verb (+ s for he/she/it) | She sings in the choir.\nPresent continuous | am / is / are + -ing | She is jumping.\nPresent perfect | have / has + past participle | She has lost her keys.\nPresent perfect continuous | have / has been + -ing | I have been playing the piano for years.\nFuture simple | will + verb / am, is, are + going to + verb | I will go to school tomorrow. / They are going to run a marathon.\nFuture continuous | will be + -ing | They will be watching the news tomorrow evening.\nFuture perfect | will have + past participle | I will have finished my assignment by Monday.\nFuture perfect continuous | will have been + -ing | In June, I will have been living here for a year.",
+   "tip": "Revisit the tense list you wrote at the start of the module and add to it. All the examples on this card are the course's own.",
+   "watch": "The course's summary table lists the past tenses. The present and future rows here come from the course's own lesson pages. If your summary table words any of them differently, send it and I'll match it.\nThe summary adds one detail to past continuous: the action was going on before AND after another action or time ('I was cooking when the phone rang': cooking had started before and carried on after).",
+   "confidence": "new",
+   "source": "Tenses: Summary",
+   "order": 55,
    "added": "2026-12-13"
   }
  ],

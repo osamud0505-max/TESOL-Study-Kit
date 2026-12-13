@@ -3599,6 +3599,66 @@
     "just now"
    ],
    "why": "It measures how long, so 'for + time' is typical."
+  },
+  {
+   "id": "sm1",
+   "note": "tenses-summary",
+   "q": "Why do non-native speakers often do better than native speakers at listing English tenses?",
+   "answer": "They studied the rules, while native speakers learned by immersion",
+   "wrong": [
+    "They speak faster",
+    "Native speakers don't use tenses",
+    "The tenses are different in each country"
+   ],
+   "why": "Native speakers use the tenses well but often never learned their names or rules."
+  },
+  {
+   "id": "sm2",
+   "note": "tenses-summary",
+   "q": "**had been + -ing** is the form of which tense?",
+   "answer": "Past perfect continuous",
+   "wrong": [
+    "Present perfect continuous",
+    "Past continuous",
+    "Future perfect continuous"
+   ],
+   "why": "had = past, been + -ing = perfect continuous."
+  },
+  {
+   "id": "sm3",
+   "note": "tenses-summary",
+   "q": "**will have + past participle** is the form of which tense?",
+   "answer": "Future perfect",
+   "wrong": [
+    "Future continuous",
+    "Present perfect",
+    "Future perfect continuous"
+   ],
+   "why": "will = future, have + past participle = perfect."
+  },
+  {
+   "id": "sm4",
+   "note": "tenses-summary",
+   "q": "**I was cooking when the phone rang.**\nAccording to the summary, what's true about the cooking?",
+   "answer": "It was going on before and after the phone rang",
+   "wrong": [
+    "It started after the phone rang",
+    "It had finished before the phone rang",
+    "It's still happening now"
+   ],
+   "why": "Past continuous: ongoing before and after another action."
+  },
+  {
+   "id": "sm5",
+   "note": "tenses-summary",
+   "q": "Match the form to the tense: **am / is / are + -ing**",
+   "answer": "Present continuous",
+   "wrong": [
+    "Past continuous",
+    "Present perfect",
+    "Future continuous"
+   ],
+   "why": "Present 'be' + -ing."
   }
  ]
 }
