@@ -3707,6 +3707,150 @@
     "Pictures and realia"
    ],
    "why": "As students progress, they string these together."
+  },
+  {
+   "id": "sp1",
+   "note": "sentence-simple",
+   "q": "Which is a **simple** sentence?",
+   "answer": "My cat sleeps on the sofa.",
+   "wrong": [
+    "My cat sleeps, and my dog barks.",
+    "My cat sleeps because she's tired.",
+    "My cat sleeps, but my dog plays."
+   ],
+   "why": "One independent clause. The others have two clauses."
+  },
+  {
+   "id": "sp2",
+   "note": "sentence-simple",
+   "q": "**Tom and Ana sang and danced.**\nWhat type of sentence is this?",
+   "answer": "Simple",
+   "wrong": [
+    "Compound",
+    "Complex",
+    "Not a sentence"
+   ],
+   "why": "Two subjects and two verbs, but it's still one clause. You can't cut it into two full sentences."
+  },
+  {
+   "id": "sp3",
+   "note": "sentence-simple",
+   "q": "**She reads books.**\nLabel the parts in S-V-O order.",
+   "answer": "She (S) / reads (V) / books (O)",
+   "wrong": [
+    "She (V) / reads (S) / books (O)",
+    "She (O) / reads (V) / books (S)",
+    "She (S) / reads (O) / books (V)"
+   ],
+   "why": "Subject first, then verb, then object."
+  },
+  {
+   "id": "sp4",
+   "note": "sentence-simple",
+   "q": "According to the lesson, what's most important when first teaching sentences?",
+   "answer": "Correct word order",
+   "wrong": [
+    "Long vocabulary lists",
+    "Perfect pronunciation",
+    "Using every tense"
+   ],
+   "why": "Pre-set structures like SVO help with word order."
+  },
+  {
+   "id": "sp5",
+   "note": "sentence-simple",
+   "q": "A beginner writes **\"Apples like I.\"** What does the course suggest to help?",
+   "answer": "Give a fixed S-V-O pattern to follow: I like ___",
+   "wrong": [
+    "Teach compound sentences first",
+    "Teach the past perfect",
+    "Ignore word order for now"
+   ],
+   "why": "Easy pre-defined structures fix the word order."
+  },
+  {
+   "id": "sp6",
+   "note": "sentence-simple",
+   "q": "Which of these is **not** a complete simple sentence?",
+   "answer": "Running in the park.",
+   "wrong": [
+    "Dogs bark.",
+    "I like apples.",
+    "She sings."
+   ],
+   "why": "It has no subject and no full verb, so it doesn't make sense on its own."
+  },
+  {
+   "id": "cp1",
+   "note": "sentence-compound",
+   "q": "Which is a **compound** sentence?",
+   "answer": "I wanted pizza, but the shop was closed.",
+   "wrong": [
+    "I wanted pizza.",
+    "I wanted pizza because I was hungry.",
+    "Pizza and pasta are tasty."
+   ],
+   "why": "Two independent clauses joined by 'but'."
+  },
+  {
+   "id": "cp2",
+   "note": "sentence-compound",
+   "q": "Which joining word fits best?\n**It was raining, ___ we stayed home.**",
+   "answer": "so",
+   "wrong": [
+    "but",
+    "or",
+    "because"
+   ],
+   "why": "The second part is the result of the first. ('Because' would turn it into a complex sentence and doesn't fit the meaning.)"
+  },
+  {
+   "id": "cp3",
+   "note": "sentence-compound",
+   "q": "**The girl ran, the boy jumped.**\nWhat's wrong with it?",
+   "answer": "Two full sentences joined with only a comma",
+   "wrong": [
+    "It has no subject",
+    "It's a simple sentence",
+    "Nothing, it's correct"
+   ],
+   "why": "Add a conjunction: The girl ran, and the boy jumped."
+  },
+  {
+   "id": "cp4",
+   "note": "sentence-compound",
+   "q": "What must each part of a compound sentence have?",
+   "answer": "Its own subject and predicate",
+   "wrong": [
+    "Its own question mark",
+    "An adjective",
+    "An adverb of time"
+   ],
+   "why": "Each part is an independent clause."
+  },
+  {
+   "id": "cp5",
+   "note": "sentence-compound",
+   "q": "Which conjunctions should students know before compound sentences, according to the lesson?",
+   "answer": "and, but, or, so",
+   "wrong": [
+    "because, although, when",
+    "if, unless, since",
+    "in, on, under"
+   ],
+   "why": "Those are the coordinating conjunctions that join full sentences."
+  },
+  {
+   "id": "cp6",
+   "note": "sentence-compound",
+   "q": "What's the course's classroom activity for compound sentences?",
+   "answer": "Two students combine their simple sentences with a conjunction",
+   "wrong": [
+    "Students mime actions",
+    "Students build a word tree",
+    "Students split words into prefix and suffix"
+   ],
+   "why": "It also works with small groups and piles of sentences."
   }
  ]
 }
