@@ -840,6 +840,38 @@
    "source": "Future tenses: Simple and continuous",
    "order": 52,
    "added": "2026-12-09"
+  },
+  {
+   "id": "tense-future-perfect",
+   "term": "Future perfect",
+   "module": "Teaching Grammar",
+   "emoji": "🏁",
+   "easy": "Looking back from a point in the future at something that will be finished by then.",
+   "hook": "Stand at the finish line 🏁 in the future and look back: 'By Monday, I will have finished.' Form: will have + past participle. 'BY + a time' is the giveaway.",
+   "definition": "Talks about a future action as if it has already been completed. Hard to master, and even native speakers rarely use it. The most common form is 'will have' + the past participle.",
+   "example": "Form | Example\nwill have + past participle | I will have finished my assignment by Monday.\nTimeline | Before the special day | The special day\nBy my birthday… | I will have saved $500. | birthday ✅",
+   "tip": "Use a timeline task. Mark a special day in the future, list events that might happen before it, then have students make sentences about what they or others will have done by the time it arrives.",
+   "watch": "'By' (by Monday, by the time…) is the key word that goes with it.\nIt's 'will have finished', never 'will has finished', even with he/she/it.\nAfter 'by the time' you use the present simple, not 'will': 'By the time you arrive, I will have left' (not 'by the time you will arrive').",
+   "confidence": "new",
+   "source": "Future tenses: Perfect and perfect continuous",
+   "order": 53,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "tense-future-perfect-continuous",
+   "term": "Future perfect continuous",
+   "module": "Teaching Grammar",
+   "emoji": "🗓️",
+   "easy": "How long something will have been going on by a point in the future.",
+   "hook": "Count up to a future date: 'In June, I will have been living here for a year.' Form: will have been + -ing, almost always with 'for' + a length of time.",
+   "definition": "The course describes it as ongoing future actions that will be completed at some point in the future. It sounds complicated but is simpler than some other future tenses. The most common form is 'will have been' + the present participle (the -ing form).",
+   "example": "Form | Example\nwill have been + -ing | In June, I will have been living here for a year.\nCompare | Focus\nBy June, I will have painted the house. | the finished job (future perfect)\nBy June, I will have been painting for a month. | how long the activity has gone on (future perfect continuous)",
+   "tip": "Students should be at an advanced level, with lots of vocabulary, before learning this. One activity: students draw up five-year plans and share what they will have done by the end of the five years.",
+   "watch": "The course says the action 'will be completed', but it doesn't have to be. In the course's own example ('In June, I will have been living here for a year') you probably keep living there. The tense measures how long something has gone on up to that point.\nThe five-year-plan activity ('what they will have done') actually practises the future perfect. For the continuous, ask 'How long will you have been studying / working by then?'\nStative verbs don't take -ing: 'By June I will have known her for ten years', not 'will have been knowing'.",
+   "confidence": "new",
+   "source": "Future tenses: Perfect and perfect continuous",
+   "order": 54,
+   "added": "2026-12-13"
   }
  ],
  "startStats": {

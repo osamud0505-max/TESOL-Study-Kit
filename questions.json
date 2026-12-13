@@ -3455,6 +3455,150 @@
     "Present perfect: I have met Sam."
    ],
    "why": "The lesson says casual English often uses the present continuous for future plans."
+  },
+  {
+   "id": "fp1",
+   "note": "tense-future-perfect",
+   "q": "Which sentence is in the future perfect?",
+   "answer": "By 9 pm, we will have eaten dinner.",
+   "wrong": [
+    "At 9 pm, we will be eating dinner.",
+    "We are going to eat dinner at 9 pm.",
+    "We ate dinner at 9 pm."
+   ],
+   "why": "will have + past participle."
+  },
+  {
+   "id": "fp2",
+   "note": "tense-future-perfect",
+   "q": "Which sentence is correct?",
+   "answer": "She will have left by the time you arrive.",
+   "wrong": [
+    "She will has left by the time you arrive.",
+    "She will have leave by the time you arrive.",
+    "She will have left by the time you will arrive."
+   ],
+   "why": "'will have' never changes to 'has', and after 'by the time' use the present simple."
+  },
+  {
+   "id": "fp3",
+   "note": "tense-future-perfect",
+   "q": "**By next summer, I ___ my degree.** (finish)",
+   "answer": "will have finished",
+   "wrong": [
+    "will have finish",
+    "have finished",
+    "will finishing"
+   ],
+   "why": "Done before a future point: will have + past participle."
+  },
+  {
+   "id": "fp4",
+   "note": "tense-future-perfect",
+   "q": "Which word most often signals the future perfect?",
+   "answer": "by (by Friday, by then)",
+   "wrong": [
+    "yesterday",
+    "now",
+    "usually"
+   ],
+   "why": "'By + a time' marks the future point you look back from."
+  },
+  {
+   "id": "fp5",
+   "note": "tense-future-perfect",
+   "q": "What kind of task does the lesson recommend for the future perfect?",
+   "answer": "A timeline with a special future day and events before it",
+   "wrong": [
+    "A word tree",
+    "Miming actions happening now",
+    "Listing daily habits"
+   ],
+   "why": "Students say what will have happened by the special day."
+  },
+  {
+   "id": "fp6",
+   "note": "tense-future-perfect",
+   "q": "How common is the future perfect, according to the lesson?",
+   "answer": "Rare, even native speakers seldom use it",
+   "wrong": [
+    "The most common tense in English",
+    "Only used by children",
+    "Used in every question"
+   ],
+   "why": "It's hard to master and not used much."
+  },
+  {
+   "id": "fq1",
+   "note": "tense-future-perfect-continuous",
+   "q": "Which sentence is in the future perfect continuous?",
+   "answer": "By May, she will have been teaching for ten years.",
+   "wrong": [
+    "By May, she will have taught ten classes.",
+    "In May, she will be teaching.",
+    "She has been teaching for ten years."
+   ],
+   "why": "will have been + -ing."
+  },
+  {
+   "id": "fq2",
+   "note": "tense-future-perfect-continuous",
+   "q": "**In June, I will have been living here for a year.**\nWill the speaker probably still live there after June?",
+   "answer": "Probably yes; the tense just measures how long up to June",
+   "wrong": [
+    "No, they must move out in June",
+    "They've already moved out",
+    "They've never lived there"
+   ],
+   "why": "It shows duration up to a future point. It doesn't say the action stops."
+  },
+  {
+   "id": "fq3",
+   "note": "tense-future-perfect-continuous",
+   "q": "Which sentence is correct?",
+   "answer": "They will have been driving for six hours when they arrive.",
+   "wrong": [
+    "They will have be driving for six hours when they arrive.",
+    "They will has been driving for six hours when they arrive.",
+    "They will been driving for six hours when they arrive."
+   ],
+   "why": "will + have + been + -ing."
+  },
+  {
+   "id": "fq4",
+   "note": "tense-future-perfect-continuous",
+   "q": "What level does the lesson say students should be at before learning this tense?",
+   "answer": "Advanced, with lots of vocabulary",
+   "wrong": [
+    "Complete beginners",
+    "Young learners",
+    "Any level, on day one"
+   ],
+   "why": "It's the last tense, for advanced learners."
+  },
+  {
+   "id": "fq5",
+   "note": "tense-future-perfect-continuous",
+   "q": "**By December, I ___ Spanish for two years.** (learn)",
+   "answer": "will have been learning",
+   "wrong": [
+    "will have been learn",
+    "will been learning",
+    "am learning since"
+   ],
+   "why": "Duration up to a future point: will have been + -ing."
+  },
+  {
+   "id": "fq6",
+   "note": "tense-future-perfect-continuous",
+   "q": "Which word usually comes with the future perfect continuous?",
+   "answer": "for (for a year, for two hours)",
+   "wrong": [
+    "yesterday",
+    "ago",
+    "just now"
+   ],
+   "why": "It measures how long, so 'for + time' is typical."
   }
  ]
 }
