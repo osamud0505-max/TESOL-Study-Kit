@@ -1080,6 +1080,22 @@
    "source": "Sentences: Recap",
    "order": 67,
    "added": "2026-12-14"
+  },
+  {
+   "id": "colloc-intro",
+   "term": "Collocation",
+   "module": "Teaching Grammar",
+   "emoji": "🤝",
+   "easy": "A collocation is a group of words that native speakers usually put together, like 'have a good time' or 'make a difference'.",
+   "hook": "Co-LOCATION = words that live in the same location. Like best friends: they turn up together. Test: swap one word for a synonym. If it suddenly sounds odd ('do a difference'), it's a collocation.",
+   "definition": "In the simplest terms, a collocation is two or more words that often go well together. There's no one reason why certain word combinations became accepted. Often the words just sound right together. Collocations help students speak and understand native speakers, but they're less vital than other grammar points. A wrong collocation sounds strange but is usually still understandable. A wrong tense can distort the whole meaning. So collocations are often taught after students have a strong grasp of the key grammar, or as they come up naturally in context.",
+   "example": "Collocation | Words that go together\nHave a good time | have + good time\nMake a difference | make + difference\nHard-earned money | hard-earned + money\nGo bankrupt | go + bankrupt\n\nMistake | Type | What happens\nI did a mess. | collocation (should be 'made a mess') | sounds strange, still understood\nThe exam was on Friday. (it's actually this coming Friday) | tense | causes real problems",
+   "tip": "Teach collocations once the vital grammar is solid, or when they pop up naturally in a lesson. Prioritise them for learners with certain goals. Business professionals talking to English-speaking clients will benefit a lot. A private class preparing for a trip overseas doesn't need much focus on them.",
+   "watch": "The course says the 'wrong' word is still understandable, so don't over-correct collocation errors in lower levels. Fix tense errors first, because they change the meaning.",
+   "confidence": "new",
+   "source": "Collocation: Introduction",
+   "order": 68,
+   "added": "2026-12-14"
   }
  ],
  "startStats": {

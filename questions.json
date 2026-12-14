@@ -4355,6 +4355,90 @@
     "If I knew her number, I will call her."
    ],
    "why": "Second conditional: no 'would' in the if-clause. Use the past simple there ('knew') and would + base verb in the result."
+  },
+  {
+   "id": "co1",
+   "note": "colloc-intro",
+   "q": "A student says: **We made a great time at the party.** What's the main issue?",
+   "answer": "It's a collocation slip: it sounds odd, but the meaning is still clear",
+   "wrong": [
+    "It's a tense error that changes when the party happened",
+    "It makes the sentence mean the opposite",
+    "It's a conditional error"
+   ],
+   "why": "Native speakers say 'have a great time'. The listener still understands, which is why the course treats collocation errors as less serious than tense errors."
+  },
+  {
+   "id": "co2",
+   "note": "colloc-intro",
+   "q": "Which learner mistake is **most likely** to cause a real misunderstanding?",
+   "answer": "Saying 'The meeting was at 3' when the meeting is actually later today",
+   "wrong": [
+    "Saying 'She did a big difference'",
+    "Saying 'It's a strong rain today'",
+    "Saying 'Can you make your homework now?'"
+   ],
+   "why": "The other three are collocation slips (make a difference, heavy rain, do your homework). They sound strange but are understood. The wrong tense makes the listener think the meeting already happened."
+  },
+  {
+   "id": "co3",
+   "note": "colloc-intro",
+   "q": "When does the course say collocations are usually taught?",
+   "answer": "After students have a strong grasp of the key grammar, or when they come up naturally",
+   "wrong": [
+    "On day one, before nouns and verbs",
+    "Before tenses, because they're easier",
+    "Never: students pick them up on their own"
+   ],
+   "why": "They're useful but less vital than grammar like tenses, so they come later or as they appear in context."
+  },
+  {
+   "id": "co4",
+   "note": "colloc-intro",
+   "q": "Which class would benefit **most** from a focus on collocation?",
+   "answer": "Sales staff who will email and call English-speaking clients",
+   "wrong": [
+    "A family learning survival phrases for a two-week holiday",
+    "A beginner group learning numbers 1–10",
+    "A traveller learning how to order food abroad"
+   ],
+   "why": "The course says learners using English for business with native-speaking clients get the most value. Trip-focused learners don't need much."
+  },
+  {
+   "id": "co5",
+   "note": "colloc-intro",
+   "q": "Why do certain words become collocations, according to the course?",
+   "answer": "There's often no single reason: they just sound right together",
+   "wrong": [
+    "A grammar rule always decides which words can pair",
+    "The words always share the same root",
+    "Each pair was chosen by dictionary writers"
+   ],
+   "why": "The course stresses there's no one reason. It's often just how the words sound together."
+  },
+  {
+   "id": "co6",
+   "note": "colloc-intro",
+   "q": "Which of these is **not** a natural English collocation?",
+   "answer": "make a holiday",
+   "wrong": [
+    "take a photo",
+    "heavy rain",
+    "fast food"
+   ],
+   "why": "English speakers say 'take a holiday' or 'have a holiday'. The other three are standard pairings."
+  },
+  {
+   "id": "co7",
+   "note": "colloc-intro",
+   "q": "What usually happens when a learner gets a collocation wrong?",
+   "answer": "It sounds strange, but people still understand",
+   "wrong": [
+    "The meaning of the sentence is reversed",
+    "Listeners hear it as a different tense",
+    "Nothing: native speakers never notice"
+   ],
+   "why": "Wrong collocations sound odd but stay understandable, unlike tense errors."
   }
  ]
 }
