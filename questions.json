@@ -5759,6 +5759,102 @@
     "Writing is always formal"
    ],
    "why": "The course says that with writing, mistakes or gaps can be very obvious."
+  },
+  {
+   "id": "wf1",
+   "note": "write-formal-informal",
+   "q": "Which sentence suits a **formal** email to a client?",
+   "answer": "I am writing to inform you that the meeting has been postponed.",
+   "wrong": [
+    "Just letting you know the meeting's off.",
+    "Heads up: the meeting got pushed back!",
+    "FYI, we're not doing the meeting today."
+   ],
+   "why": "No contractions, no slang, and formal phrasing. The others use contractions, idioms or slang."
+  },
+  {
+   "id": "wf2",
+   "note": "write-formal-informal",
+   "q": "Which line from a job application breaks one of the course's formal-writing rules?",
+   "answer": "I can't wait to hear from you.",
+   "wrong": [
+    "I look forward to hearing from you.",
+    "Thank you for your consideration.",
+    "Please find my CV attached."
+   ],
+   "why": "'Can't' is a contraction, and 'can't wait' is informal. Formal writing avoids both."
+  },
+  {
+   "id": "wf3",
+   "note": "write-formal-informal",
+   "q": "Which sentence should be avoided in a formal report?",
+   "answer": "The new system cost an arm and a leg.",
+   "wrong": [
+    "The new system was very expensive.",
+    "The new system exceeded its budget.",
+    "Therefore, costs must be reduced."
+   ],
+   "why": "'Cost an arm and a leg' is an idiom, and formal writing avoids idioms and slang."
+  },
+  {
+   "id": "wf4",
+   "note": "write-formal-informal",
+   "q": "How does the course suggest advanced students learn formal vs informal rules?",
+   "answer": "Compare a formal and an informal email on the same subject and find the differences",
+   "wrong": [
+    "Memorise a list of rules from the board",
+    "Only write informal emails",
+    "Translate emails into their first language"
+   ],
+   "why": "Discovering the rules themselves is better for advanced learners than being told."
+  },
+  {
+   "id": "wf5",
+   "note": "write-formal-informal",
+   "q": "What risk does the course mention if students can't tell formal from informal writing?",
+   "answer": "They may struggle at work and even cause offence without realising",
+   "wrong": [
+    "They'll forget how to speak",
+    "Their spelling will get worse",
+    "They won't be able to read stories"
+   ],
+   "why": "Business emails and emails to friends need entirely different language rules."
+  },
+  {
+   "id": "wf6",
+   "note": "write-adv-sentences",
+   "q": "Why does the course suggest constantly asking advanced students 'why' about word positions?",
+   "answer": "So they think about why something is right or wrong and can self-correct",
+   "wrong": [
+    "To test their memory of grammar terms",
+    "To fill time in the lesson",
+    "Because advanced students don't need new structures"
+   ],
+   "why": "Questioning builds the ability to check and correct their own mistakes."
+  },
+  {
+   "id": "wf7",
+   "note": "write-structures",
+   "q": "Which three parts make up the writing structures the course says to teach?",
+   "answer": "Introduction, main body, conclusion",
+   "wrong": [
+    "Title, picture, caption",
+    "Greeting, sign-off, signature",
+    "Subject, verb, object"
+   ],
+   "why": "These overarching structures organise longer writing, especially academic writing."
+  },
+  {
+   "id": "wf8",
+   "note": "write-structures",
+   "q": "What happens to students' writing without an understanding of writing structures, according to the course?",
+   "answer": "It stays disorganised and ineffective",
+   "wrong": [
+    "It becomes too formal",
+    "It has more spelling errors",
+    "It becomes too short"
+   ],
+   "why": "Structures like intro, body and conclusion are vital, especially in academic writing."
   }
  ]
 }
