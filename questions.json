@@ -4223,6 +4223,138 @@
     "They're only used in songs"
    ],
    "why": "Students with academic or professional goals will need them."
+  },
+  {
+   "id": "rc1",
+   "note": "sentence-types-recap",
+   "q": "Which type of sentence is this?\n**My brother fixed the bike, but the chain still squeaks.**",
+   "answer": "Compound",
+   "wrong": [
+    "Simple",
+    "Complex",
+    "Compound-complex"
+   ],
+   "why": "Two independent clauses ('My brother fixed the bike' / 'the chain still squeaks'), joined by the coordinating conjunction 'but'. No dependent clause."
+  },
+  {
+   "id": "rc2",
+   "note": "sentence-types-recap",
+   "q": "Which type of sentence is this?\n**Although the bus was late, Maya reached the interview on time.**",
+   "answer": "Complex",
+   "wrong": [
+    "Simple",
+    "Compound",
+    "Compound-complex"
+   ],
+   "why": "'Although the bus was late' can't stand alone (dependent clause); 'Maya reached the interview on time' can. One independent + one dependent = complex."
+  },
+  {
+   "id": "rc3",
+   "note": "sentence-types-recap",
+   "q": "Which type of sentence is this?\n**Tom and Lucy washed and dried the dishes.**",
+   "answer": "Simple",
+   "wrong": [
+    "Compound",
+    "Complex",
+    "Compound-complex"
+   ],
+   "why": "Trap: two 'and's, but only ONE clause. 'Tom and Lucy' is one (compound) subject and 'washed and dried' is one (compound) verb. One independent clause = simple."
+  },
+  {
+   "id": "rc4",
+   "note": "sentence-types-recap",
+   "q": "Which type of sentence is this?\n**The shop closed early because the power went out, so we went home.**",
+   "answer": "Compound-complex",
+   "wrong": [
+    "Simple",
+    "Compound",
+    "Complex"
+   ],
+   "why": "Two independent clauses ('The shop closed early' / 'we went home') joined by 'so', plus a dependent clause ('because the power went out')."
+  },
+  {
+   "id": "rc5",
+   "note": "sentence-types-recap",
+   "q": "Which conditional is this?\n**If you mix blue and yellow, you get green.**",
+   "answer": "Zero conditional",
+   "wrong": [
+    "First conditional",
+    "Second conditional",
+    "Third conditional"
+   ],
+   "why": "A fact that's always true, with the present simple in both clauses. 'If' could be swapped for 'when'."
+  },
+  {
+   "id": "rc6",
+   "note": "sentence-types-recap",
+   "q": "Which conditional is this?\n**If the train is late again, I'll take a taxi.**",
+   "answer": "First conditional",
+   "wrong": [
+    "Zero conditional",
+    "Second conditional",
+    "Third conditional"
+   ],
+   "why": "A real, likely future situation: present simple in the if-clause + will ('ll) in the result."
+  },
+  {
+   "id": "rc7",
+   "note": "sentence-types-recap",
+   "q": "Which conditional is this?\n**If dogs could talk, they would complain about baths.**",
+   "answer": "Second conditional",
+   "wrong": [
+    "Zero conditional",
+    "First conditional",
+    "Third conditional"
+   ],
+   "why": "Imaginary present situation: past form in the if-clause ('could' is the past of 'can') + would + base verb."
+  },
+  {
+   "id": "rc8",
+   "note": "sentence-types-recap",
+   "q": "Which conditional is this?\n**If we had left at six, we would have missed the traffic.**",
+   "answer": "Third conditional",
+   "wrong": [
+    "Zero conditional",
+    "First conditional",
+    "Second conditional"
+   ],
+   "why": "Unreal past (it's too late now): had + past participle in the if-clause + would have + past participle."
+  },
+  {
+   "id": "rc9",
+   "note": "sentence-types-recap",
+   "q": "Which sentence is **compound-complex**?",
+   "answer": "When the rain stopped, the kids ran outside and their dog followed.",
+   "wrong": [
+    "The kids ran outside and their dog followed.",
+    "When the rain stopped, the kids ran outside.",
+    "The kids and their dog ran outside after the rain."
+   ],
+   "why": "It has a dependent clause ('When the rain stopped') plus two independent clauses joined by 'and'. The others are compound, complex and simple ('after the rain' is a phrase, not a clause: no verb)."
+  },
+  {
+   "id": "rc10",
+   "note": "sentence-types-recap",
+   "q": "Which sentence is a **second** conditional?",
+   "answer": "If I had wings, I would fly to work.",
+   "wrong": [
+    "If I have time, I will call you.",
+    "If I had had time, I would have called you.",
+    "If you press this button, the light turns on."
+   ],
+   "why": "Past simple ('had') + would + base verb = imaginary present. The others are first, third and zero."
+  },
+  {
+   "id": "rc11",
+   "note": "sentence-types-recap",
+   "q": "A student writes: **If I would know her number, I would call her.** What's the correct version?",
+   "answer": "If I knew her number, I would call her.",
+   "wrong": [
+    "If I know her number, I would call her.",
+    "If I had know her number, I would call her.",
+    "If I knew her number, I will call her."
+   ],
+   "why": "Second conditional: no 'would' in the if-clause. Use the past simple there ('knew') and would + base verb in the result."
   }
  ]
 }

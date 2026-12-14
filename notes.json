@@ -1064,6 +1064,22 @@
    "source": "Sentence structures: Second and third conditional",
    "order": 66,
    "added": "2026-12-13"
+  },
+  {
+   "id": "sentence-types-recap",
+   "term": "Recap: all 8 sentence types",
+   "module": "Teaching Grammar",
+   "emoji": "🗂️",
+   "easy": "There are 8 sentence types to know: 4 built from clauses (simple, compound, complex, compound-complex) and 4 conditionals (zero, first, second, third).",
+   "hook": "Two families of four. Clause family: count the clauses (1 → 2 equal → 1 + a hanging one → both). If family: real → unreal, now → past (always true, likely, daydream, too late).",
+   "definition": "A recap of the 8 sentence types covered in this unit. Practise by writing your own sentence for each type, first without looking at the table.",
+   "example": "Type | Course description | Course example\nSimple | one independent clause | I like apples.\nCompound | two or more independent clauses joined by a conjunction | The girl ran, and the boy jumped.\nComplex | one independent clause + at least one dependent clause | When you're tired, take a rest.\nCompound-complex | two or more independent clauses + a dependent clause | The girl ate an apple and the boy played when they got home.\nZero conditional | simple truths: present simple in both clauses | When you heat ice, it melts.\nFirst conditional | real/likely: present simple + 'will' with the future | If you drive too fast, you will crash.\nSecond conditional | hypothetical: past simple + 'would' with the present simple | If I won the lottery, I would buy a Porsche.\nThird conditional | unreal past: past condition + 'would have' with the past participle | If I had known that she didn't have any money, I would have bought her dinner.",
+   "tip": "Course exercise: take a pen and paper and write one sentence for each of the 8 types. Try it first without the table, then check. Keep doing this so you build up a bank of examples in your head, ready to use in class.",
+   "watch": "✏️ Correct version (second conditional): after 'would' comes the base verb, not the present simple: 'I would buy', never 'I would buys'.\n✏️ Correct version (third conditional): the 'past condition' must be past perfect: 'If I had known', not 'If I knew'.\nConditionals are also complex sentences (the if-clause is a dependent clause), so the two families overlap.",
+   "confidence": "new",
+   "source": "Sentences: Recap",
+   "order": 67,
+   "added": "2026-12-14"
   }
  ],
  "startStats": {
