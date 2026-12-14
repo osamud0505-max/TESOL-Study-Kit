@@ -4439,6 +4439,102 @@
     "Nothing: native speakers never notice"
    ],
    "why": "Wrong collocations sound odd but stay understandable, unlike tense errors."
+  },
+  {
+   "id": "cw1",
+   "note": "colloc-strong-weak",
+   "q": "Which word behaves like **big** in the course, forming a weak collocation because it pairs with lots of nouns?",
+   "answer": "good",
+   "wrong": [
+    "rancid",
+    "pitch (as in pitch dark)",
+    "shrug"
+   ],
+   "why": "'Good' combines freely: good idea, good food, good luck, good friend. 'Rancid' almost only goes with butter, oil or fat. 'Pitch' goes with dark or black. 'Shrug' goes with your shoulders. Those three are strong collocations."
+  },
+  {
+   "id": "cw2",
+   "note": "colloc-strong-weak",
+   "q": "What makes a collocation **strong**?",
+   "answer": "The words are almost always said together and rarely pair with other words",
+   "wrong": [
+    "The words are long or formal",
+    "One of the words is a verb",
+    "It's used mainly in business English"
+   ],
+   "why": "Strength is about how fixed the pairing is, not length, word type or topic."
+  },
+  {
+   "id": "cw3",
+   "note": "colloc-verb",
+   "q": "Which sentence uses **make** and **do** correctly?",
+   "answer": "She did the dishes and made a cake.",
+   "wrong": [
+    "She made the dishes and did a cake.",
+    "She did the dishes and did a cake.",
+    "She made the dishes and made a cake."
+   ],
+   "why": "Washing dishes is an activity or chore, so 'do'. Baking a cake creates something new, so 'make'."
+  },
+  {
+   "id": "cw4",
+   "note": "colloc-verb",
+   "q": "Which collocation **breaks** the 'make = create something new' rule of thumb?",
+   "answer": "make the bed",
+   "wrong": [
+    "make a cake",
+    "make a model plane",
+    "make a dress"
+   ],
+   "why": "You don't create a bed, you tidy it, but English still says 'make'. Learn exceptions like this as fixed chunks."
+  },
+  {
+   "id": "cw5",
+   "note": "colloc-verb",
+   "q": "A student writes: **I made my homework last night.** What's the correct version?",
+   "answer": "I did my homework last night.",
+   "wrong": [
+    "I have made my homework last night.",
+    "I done my homework last night.",
+    "I made the homework last night."
+   ],
+   "why": "Homework is an activity, so the collocation is 'do your homework'. 'Done' needs 'have', and 'have done' can't go with 'last night'."
+  },
+  {
+   "id": "cw6",
+   "note": "colloc-verb",
+   "q": "According to the course, which type of collocation is the **most common** in everyday conversation?",
+   "answer": "Verb + noun",
+   "wrong": [
+    "Adjective + adjective",
+    "Business collocations",
+    "Strong collocations only"
+   ],
+   "why": "Verb-noun pairs describe actions and give instructions, so they come up constantly."
+  },
+  {
+   "id": "cw7",
+   "note": "colloc-business",
+   "q": "You're about to teach a group of hotel receptionists. What does the course suggest you do first?",
+   "answer": "Research and prepare the collocations they'll actually need at work",
+   "wrong": [
+    "Teach a general list of strong collocations",
+    "Skip collocations, because they're not vital",
+    "Only teach make vs do"
+   ],
+   "why": "For a specific professional purpose, research the industry and prepare its most useful collocations (e.g. 'check in a guest', 'book a room')."
+  },
+  {
+   "id": "cw8",
+   "note": "colloc-business",
+   "q": "Your manager says: **We finally landed the contract!** What does **landed** mean here?",
+   "answer": "Successfully won or secured it",
+   "wrong": [
+    "Put it down on a desk",
+    "Lost it at the last minute",
+    "Delayed signing it"
+   ],
+   "why": "'Land a deal/contract' is a business collocation meaning to win it, like landing a fish you've been trying to catch."
   }
  ]
 }
