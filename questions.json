@@ -4955,6 +4955,114 @@
     "Skip lower case letters for now"
    ],
    "why": "Changing fonts on purpose teaches students that small variations are still the same letter."
+  },
+  {
+   "id": "rp1",
+   "note": "read-phonics",
+   "q": "Which of these is a **CVC** word?",
+   "answer": "sun",
+   "wrong": [
+    "tree",
+    "stop",
+    "egg"
+   ],
+   "why": "S-U-N is consonant, vowel, consonant. 'Tree' is CCVV, 'stop' is CCVC, and 'egg' starts with a vowel."
+  },
+  {
+   "id": "rp2",
+   "note": "read-phonics",
+   "q": "You write **P___i___n** on the board and slowly close the gaps. What are students learning?",
+   "answer": "To blend separate letter sounds into one word",
+   "wrong": [
+    "To spell words backwards",
+    "To say the letter names in order",
+    "To find the stressed syllable"
+   ],
+   "why": "Closing the gaps step by step moves students from separate sounds to a blended word."
+  },
+  {
+   "id": "rp3",
+   "note": "read-phonics",
+   "q": "A teenage student says sounding out 'c-a-t' feels childish. What's the course's view?",
+   "answer": "It may seem childish, but blending sounds is a key skill they need",
+   "wrong": [
+    "They're right, so skip it for teens",
+    "Only teach phonics to under-10s",
+    "Replace it with the alphabet song"
+   ],
+   "why": "The course admits it can feel childish, but says every student must learn to blend letter sounds at some point."
+  },
+  {
+   "id": "rp4",
+   "note": "read-phonics-games",
+   "q": "In running dictation, what does the **partner who stays seated** do?",
+   "answer": "Writes down the words as they hear them",
+   "wrong": [
+    "Hides the word cards",
+    "Reads the cards aloud",
+    "Rolls the dice"
+   ],
+   "why": "One student finds and reads the words aloud while the other writes them down. Then they swap."
+  },
+  {
+   "id": "rp5",
+   "note": "read-phonics-games",
+   "q": "In the phonics version of snakes and ladders, what must a student do when they land on a word tile?",
+   "answer": "Read the word aloud",
+   "wrong": [
+    "Spell the word backwards",
+    "Draw a picture of the word",
+    "Skip their next turn"
+   ],
+   "why": "Landing on a word tile means reading it out. Fun tiles like 'SING' or 'DANCE' can be added too."
+  },
+  {
+   "id": "rp6",
+   "note": "read-phonics-advanced",
+   "q": "Which word starts with a consonant **blend**, where you can still hear each letter?",
+   "answer": "stop",
+   "wrong": [
+    "ship",
+    "chin",
+    "that"
+   ],
+   "why": "In 'st' you hear both s and t. 'Sh', 'ch' and 'th' are digraphs: two letters that make one new sound."
+  },
+  {
+   "id": "rp7",
+   "note": "read-phonics-advanced",
+   "q": "Which word has a **silent letter**?",
+   "answer": "lamb",
+   "wrong": [
+    "lamp",
+    "land",
+    "last"
+   ],
+   "why": "The b in 'lamb' isn't said, like climb and thumb. The other words pronounce every letter."
+  },
+  {
+   "id": "rp8",
+   "note": "read-phonics-advanced",
+   "q": "Which word contains a **vowel combination** (two vowels making one sound)?",
+   "answer": "boat",
+   "wrong": [
+    "bat",
+    "bet",
+    "bit"
+   ],
+   "why": "'Oa' in boat is two vowels making one sound, like 'ee' in sleep. The others are single-vowel CVC words."
+  },
+  {
+   "id": "rp9",
+   "note": "read-phonics-advanced",
+   "q": "According to the course, what's the **most important thing** in phonics?",
+   "answer": "Students accurately sound out the letter combinations they read",
+   "wrong": [
+    "Students read as fast as possible",
+    "Students learn the names of every rule",
+    "Students spell every word perfectly"
+   ],
+   "why": "Accurate sounding out comes first. Speed and spelling build on it."
   }
  ]
 }
