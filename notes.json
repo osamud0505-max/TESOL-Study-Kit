@@ -1395,11 +1395,11 @@
    "emoji": "🔍",
    "order": 87,
    "easy": "Once basic reading is easy, teach three real-world reading skills: scanning, skimming and reading for detail.",
-   "hook": "SCAN = Search for one thing 🔍 (like finding your name on a list).",
+   "hook": "SCAN = Search for one thing 🔍. SKIM = Skate over the top for the gist ⛸️. DETAIL = Detective with a magnifying glass 🕵️, checking every word.",
    "definition": "As students progress, basic reading and comprehension become easier. When that's no longer a challenge, the focus should move to more advanced reading skills: scanning, skimming and reading for detail. These can be practised to copy situations students will face outside the classroom.",
-   "example": "Skill | What it means\nScanning | Looking for a specific piece of information in a text\nSkimming | (tab not added yet)\nReading for detail | (tab not added yet)",
+   "example": "Skill | What it means | Course activity\nScanning | Looking for a specific piece of information | Student summaries: answer fact questions before time runs out\nSkimming | Reading quickly for the general idea (gist) | Timed previews: read only headlines and images, then guess the content\nReading for detail | Reading carefully to catch everything | Proofreading your own work",
    "tip": "Teaching all three lets students use their reading in a range of real-world situations. Use texts of ever-increasing difficulty to practise reading and test vocabulary at the same time.",
-   "watch": "Only the Scanning tab has been added so far."
+   "watch": "The Skimming and Reading for detail tabs weren't pasted, so those two meanings are the standard definitions, not the course's wording."
   },
   {
    "module": "Teaching Reading",
@@ -1416,6 +1416,22 @@
    "example": "Real-life text | What you scan for\nEvent listing | when and where it's held\nTrain timetable | when a certain train departs\nNews article | one specific detail",
    "tip": "Use a timer. The time pressure stops students from reading every word.",
    "watch": "Scanning isn't careless reading: students still need to recognise the exact fact (a number, name or keyword) when they find it."
+  },
+  {
+   "id": "read-skills-activities",
+   "term": "Reading skill activities",
+   "module": "Teaching Reading",
+   "emoji": "🎯",
+   "order": 89,
+   "easy": "One activity per skill: timed previews (skimming), fact questions against the clock (scanning) and proofreading (reading for detail). Adapt the texts to your class's interests.",
+   "hook": "PEEK, SEEK, CHECK 🎯. Peek at headlines and pictures (skim), seek the answers (scan), check your own writing (detail).",
+   "definition": "These activities practise different reading skills and can easily be adapted to your class's aims and preferences.",
+   "example": "Skill | Activity | How it works\nSkimming | Timed previews | Students read only the headlines and images of an article, then suggest what it's about\nScanning | Student summaries | Each student gets a passage and questions. Set a time limit, then check how many they answered.\nReading for detail | Proofreading | Students proofread their own work to find mistakes\n\nClass | Text to choose\nKorean teens who love a K-pop star | An article about that music group\nAdults | A lifestyle magazine or newspaper article",
+   "tip": "Timed previews are a good way to start any reading lesson. They build independence because students have to work out the context and subject from visual clues.\nFor scanning, choose questions with definite answers in the text (how many, what time, who, what happened), not opinion questions.\nEveryone makes errors, even native or very fluent speakers. Spotting mistakes is essential in academic and professional writing.",
+   "watch": "✏️ Correct version: the scanning activity's name, 'Student summaries', is misleading. Students answer fact questions, not write summaries. Summarising tests the general idea, which is closer to skimming.\nTimed previews (guessing from headlines and pictures) is often called 'predicting' or 'previewing'. It's a warm-up before skimming the actual text.",
+   "confidence": "new",
+   "source": "Practicing reading with advanced students: Activities",
+   "added": "2026-12-14"
   }
  ],
  "startStats": {

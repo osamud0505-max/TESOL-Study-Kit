@@ -5243,6 +5243,90 @@
     "They only matter for exams"
    ],
    "why": "They prepare students for real-world reading such as timetables, listings and news."
+  },
+  {
+   "id": "rs1",
+   "note": "read-skills-activities",
+   "q": "You're writing questions for a scanning activity about a museum leaflet. Which question fits best?",
+   "answer": "What time does the museum open on Sundays?",
+   "wrong": [
+    "Do you think the museum is worth visiting?",
+    "How would you feel walking through the museum?",
+    "Which exhibit sounds most interesting to you?"
+   ],
+   "why": "Scanning questions need definite answers found in the text. The others ask for opinions or feelings."
+  },
+  {
+   "id": "rs2",
+   "note": "read-skills-activities",
+   "q": "In a **timed preview**, what are students allowed to read?",
+   "answer": "Only the headlines and images",
+   "wrong": [
+    "The whole article, slowly",
+    "Only the last paragraph",
+    "A word list and nothing else"
+   ],
+   "why": "Students use headlines and pictures as clues to suggest what the article is about."
+  },
+  {
+   "id": "rs3",
+   "note": "read-skills-activities",
+   "q": "Why does the course recommend timed previews at the start of a reading lesson?",
+   "answer": "Students build independence by working out the context from visual clues",
+   "wrong": [
+    "It lets the teacher skip planning",
+    "It tests students' spelling",
+    "It replaces the main reading task"
+   ],
+   "why": "Using clues to guess the subject makes students think for themselves before reading."
+  },
+  {
+   "id": "rs4",
+   "note": "read-skills-activities",
+   "q": "Which activity does the course use to practise **reading for detail**?",
+   "answer": "Proofreading their own writing",
+   "wrong": [
+    "Reading only the headlines",
+    "Racing to find a train time",
+    "Drawing a word tree"
+   ],
+   "why": "Proofreading needs very careful, word-by-word reading, which is reading for detail taken to the extreme."
+  },
+  {
+   "id": "rs5",
+   "note": "read-skills-activities",
+   "q": "An advanced student says: 'I'm fluent, so I don't need to proofread.' What's the course's answer?",
+   "answer": "Everyone makes errors, and spotting them is essential for academic and professional writing",
+   "wrong": [
+    "They're right: proofreading is only for beginners",
+    "Proofreading only matters in exams",
+    "Fluent speakers should only skim their work"
+   ],
+   "why": "Even native speakers make mistakes, so proofreading is a key skill at every level."
+  },
+  {
+   "id": "rs6",
+   "note": "read-skills-activities",
+   "q": "Your class of teenagers in Seoul loves a particular K-pop group. How could you adapt a reading activity?",
+   "answer": "Use an article about that group",
+   "wrong": [
+    "Use a financial newspaper report",
+    "Avoid anything they're interested in",
+    "Use the same text as your adult class"
+   ],
+   "why": "The course suggests adapting texts to the class's interests: K-pop for these teens, lifestyle magazines or newspapers for adults."
+  },
+  {
+   "id": "rs7",
+   "note": "read-skills-activities",
+   "q": "The course's activity 'Student summaries' asks students to answer fact questions against the clock. Which skill does it **really** practise?",
+   "answer": "Scanning",
+   "wrong": [
+    "Summarising the main idea",
+    "Proofreading",
+    "Phonics"
+   ],
+   "why": "Despite its name, students hunt for specific facts, which is scanning. Writing a real summary would test the general idea instead."
   }
  ]
 }
