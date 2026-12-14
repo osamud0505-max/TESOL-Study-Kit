@@ -5327,6 +5327,90 @@
     "Phonics"
    ],
    "why": "Despite its name, students hunt for specific facts, which is scanning. Writing a real summary would test the general idea instead."
+  },
+  {
+   "id": "rw1",
+   "note": "read-coherence",
+   "q": "**The bakery opened in 1990. It has won three awards since.**\nWhich grammar link does a reader need to follow?",
+   "answer": "'It' refers back to the bakery",
+   "wrong": [
+    "'It' refers to the year 1990",
+    "'It' introduces a new place",
+    "'Since' refers to the awards"
+   ],
+   "why": "The pronoun 'it' replaces 'the bakery'. That's the same kind of link as 'she' replacing 'the ship'."
+  },
+  {
+   "id": "rw2",
+   "note": "read-coherence",
+   "q": "**Mia packed an umbrella. The forecast said 90%.**\nWhat does a reader need to connect these sentences?",
+   "answer": "Knowledge of the world: a forecast percentage is the chance of rain",
+   "wrong": [
+    "Phonics: sounding out 'umbrella'",
+    "Knowing the alphabet in capitals",
+    "Recognising silent letters"
+   ],
+   "why": "The text never says 'rain'. The reader fills the gap with world knowledge, like the Real Madrid example."
+  },
+  {
+   "id": "rw3",
+   "note": "read-coherence",
+   "q": "A story assumes readers know what happens at a Thanksgiving dinner. Why might some of your students struggle?",
+   "answer": "The text doesn't match their culture or understanding of the world",
+   "wrong": [
+    "They can't pronounce the words",
+    "The sentences are too short",
+    "They haven't learned CVC words"
+   ],
+   "why": "Coherence can be limited by world knowledge, especially when a text doesn't align with a student's culture."
+  },
+  {
+   "id": "rw4",
+   "note": "read-coherence",
+   "q": "According to the course, what is **coherence** in reading?",
+   "answer": "Understanding the overall connection between sentences",
+   "wrong": [
+    "Pronouncing every word correctly",
+    "Reading as fast as possible",
+    "Knowing every letter of the alphabet"
+   ],
+   "why": "Reading isn't only about pronunciation. It's about how the sentences connect."
+  },
+  {
+   "id": "rw5",
+   "note": "read-struggle-factors",
+   "q": "Your students lose focus quickly with long texts. What does the course suggest when choosing materials?",
+   "answer": "Choose texts that challenge them enough without being too difficult",
+   "wrong": [
+    "Always choose the longest text to build stamina",
+    "Avoid reading in class completely",
+    "Only use texts far below their level"
+   ],
+   "why": "Pitching materials just right keeps students engaged and builds skills over time."
+  },
+  {
+   "id": "rw6",
+   "note": "read-struggle-factors",
+   "q": "Which is a possible reason, given by the course, that a learner doesn't see the value of extensive reading?",
+   "answer": "Cultural differences between home and school about educational values",
+   "wrong": [
+    "They've already mastered phonics",
+    "Their textbook has too many pictures",
+    "They prefer scanning to skimming"
+   ],
+   "why": "Different expectations at home and school can shape how much a learner values reading."
+  },
+  {
+   "id": "rw7",
+   "note": "read-struggle-factors",
+   "q": "A student has very few books at home, and their parents have literacy issues. What does the course recommend you do?",
+   "answer": "Provide useful, interesting materials and show why reading is valuable",
+   "wrong": [
+    "Assume they won't improve",
+    "Send home a list of grammar rules",
+    "Stop giving them reading tasks"
+   ],
+   "why": "Giving access to captivating materials and demonstrating their value helps combat home-environment difficulties."
   }
  ]
 }

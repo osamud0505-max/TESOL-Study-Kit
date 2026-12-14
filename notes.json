@@ -1432,6 +1432,38 @@
    "confidence": "new",
    "source": "Practicing reading with advanced students: Activities",
    "added": "2026-12-14"
+  },
+  {
+   "module": "Teaching Reading",
+   "confidence": "new",
+   "source": "Teaching reading: Why some learners struggle",
+   "added": "2026-12-14",
+   "id": "read-coherence",
+   "term": "Coherence in reading",
+   "emoji": "🔗",
+   "order": 90,
+   "easy": "Coherence means understanding how sentences connect. Students can struggle if they miss a grammar link (like 'she' = the ship) or lack the background knowledge the text assumes.",
+   "hook": "Coherence = the invisible chain 🔗 between sentences. Two weak links: GRAMMAR (who is 'she'?) and WORLD KNOWLEDGE (why does Real Madrid matter?).",
+   "definition": "Reading isn't just pronouncing words. It also involves understanding the overall connection between the sentences being read. This is known as coherence. A student's coherence can be limited by their understanding of grammar patterns, and by their knowledge of the world. Most of us have re-read a sentence two or three times to work out its meaning. For students reading in a foreign language, this is amplified, especially for younger students or when the text doesn't match their culture or understanding of the world.",
+   "example": "Limited by | Course example | What the reader must work out\nGrammar patterns | The ship sails on Sunday. She should arrive there in two weeks. | 'She' replaces 'the ship'\nKnowledge of the world | Alejandro was surprised that his new classmate, Tom, was so good at football. Then he heard that Tom's brother is signed up with Real Madrid. | Sporting talent often (not always) runs in families, and Real Madrid is a top football club",
+   "tip": "Before reading, check whether the text relies on cultural or world knowledge your students might not have, and pre-teach it.",
+   "watch": "Many grammar books call the 'she = the ship' link cohesion (grammar and word links between sentences) and keep coherence for whether the text makes sense overall. The course groups both under coherence.\nCalling a ship 'she' is traditional and is still used, but many modern writers and style guides use 'it'. That makes it extra confusing for learners."
+  },
+  {
+   "module": "Teaching Reading",
+   "confidence": "new",
+   "source": "Teaching reading: Why some learners struggle",
+   "added": "2026-12-14",
+   "id": "read-struggle-factors",
+   "term": "Why learners struggle: attention and home",
+   "emoji": "🏠",
+   "order": 91,
+   "easy": "Besides coherence, students may struggle because of short attention spans, little interest in reading, or a home life with few books or little support for reading.",
+   "hook": "The 3 A's of struggling readers: ATTENTION (texts feel too long), ATTITUDE (can't see the value of reading) and ACCESS (few books or little reading support at home).",
+   "definition": "Aside from neurological reasons, there are practical factors to consider. Attention spans vary: the length of reading materials can be daunting, and some learners have little interest and a limited attention span. Some learners fail to see the value of extensive reading. This may be because of cultural differences between home and school (e.g. educational values and expectations). Or it could be their exposure to reading at home: limited reading materials, parents with literacy issues (due to socioeconomic problems), or reading simply not getting much attention.",
+   "example": "Factor | What to do\nAttention span | Understand your class and individual students; choose materials that challenge them enough without being too difficult\nNo interest / can't see the value | Provide useful, interesting or captivating materials and show their value\nHome environment | Same: give access to good materials and demonstrate why reading matters",
+   "tip": "Materials pitched just right (challenging but not too hard) keep students engaged and build stronger reading skills over time.",
+   "watch": "The course mentions neurological reasons (such as dyslexia) but doesn't cover them. Students who still struggle with the right materials may need specialist support."
   }
  ],
  "startStats": {
