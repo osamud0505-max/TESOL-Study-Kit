@@ -5063,6 +5063,54 @@
     "Students spell every word perfectly"
    ],
    "why": "Accurate sounding out comes first. Speed and spelling build on it."
+  },
+  {
+   "id": "sl1",
+   "note": "read-silent-letters",
+   "q": "Which word has a **silent w**?",
+   "answer": "wrist",
+   "wrong": [
+    "window",
+    "sweet",
+    "swim"
+   ],
+   "why": "In wr- words (wrist, wrap, write) the w isn't said. In the others you hear the w."
+  },
+  {
+   "id": "sl2",
+   "note": "read-silent-letters",
+   "q": "Which word has a **silent g**?",
+   "answer": "sign",
+   "wrong": [
+    "signal",
+    "glad",
+    "big"
+   ],
+   "why": "Trap: the g is silent in 'sign' but you hear it in 'signal'."
+  },
+  {
+   "id": "sl3",
+   "note": "read-silent-letters",
+   "q": "Which word has a **silent p**?",
+   "answer": "cupboard",
+   "wrong": [
+    "cupcake",
+    "pepper",
+    "helped"
+   ],
+   "why": "In 'cupboard' the p is swallowed (say 'cubberd'). In the other words you hear every p."
+  },
+  {
+   "id": "sl4",
+   "note": "read-phonics",
+   "q": "Which word is spelled CVC but actually has **four** sounds?",
+   "answer": "fox",
+   "wrong": [
+    "fog",
+    "fin",
+    "fun"
+   ],
+   "why": "X makes two sounds, /k/ + /s/, so 'fox' is f-o-k-s. The others have exactly three sounds."
   }
  ]
 }

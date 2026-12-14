@@ -1317,9 +1317,9 @@
    "easy": "Phonics teaches which sounds letters make, so students can sound out words. Start with simple consonant-vowel-consonant words like 'dog' and 'cat'.",
    "hook": "CVC = Consonant-Vowel-Consonant, like a sandwich 🥪: consonant bread, vowel filling (d-o-g). Squeeze the gaps shut: D___o___g → D_o_g → Dog.",
    "definition": "After beginners have mastered the alphabet, they must learn the sounds made by combining letters. This lets them 'sound out' written words they know, and perhaps some new ones. This is often called 'phonics': the pairing of letters to form distinct sounds. A good way to begin is with CVC words (consonant-vowel-consonant). Show individual letters and have students say them back. As they mirror the pronunciation successfully, close the gap between the letters until students are saying the full word.\n✏️ Correct version: phonics is the link between letters and the sounds they make, starting with single letters (d = /d/), not only letters combined. Combinations like 'sh' and 'ee' come later.",
-   "example": "CVC words | dog, cat, hat, dad, hop\n\nStep | What students say\n1 | D____o____g\n2 | D__o__g\n3 | D_o_g\n4 | Dog",
+   "example": "CVC words | dog, cat, hat, dad, hop\n\nStep | What students say\n1 | D____o____g\n2 | D__o__g\n3 | D_o_g\n4 | Dog\n\nCVC word bank | Words\nA | bad, bag, bat, cab, cap, cat, dad, fan, fat, gap, gas, hat, jam, lap, mad, man, map, nap, pan, ram, rat, sad, tan, van, wag, zap\nE | bed, beg, bet, get, hen, jet, leg, let, men, met, net, peg, pen, pet, red, set, ten, vet, web, wet\nI | bid, big, bin, bit, did, dig, fig, fin, fit, hid, him, hip, hit, jig, kid, kit, lid, lip, mix, pig, pin, rib, rip, sip, sit, six, tin, tip, win, zip",
    "tip": "It might seem a bit childish to piece words together like this, but blending letter sounds is a key skill students must learn at some point.",
-   "watch": "Use the letter SOUNDS here (/d/ /ɒ/ /g/), not the letter names ('dee', 'oh', 'gee'). Names blended together don't make 'dog'."
+   "watch": "Use the letter SOUNDS here (/d/ /ɒ/ /g/), not the letter names ('dee', 'oh', 'gee'). Names blended together don't make 'dog'.\nTrap in the CVC worksheet: x makes TWO sounds (/ks/), so mix, six, fix and hex are CVC by spelling but have 4 sounds. Teach them after the plain ones."
   },
   {
    "module": "Teaching Reading",
@@ -1350,8 +1350,24 @@
    "hook": "Three new 'tricks' letters play: TEAM UP (vowel pairs: ee, oo), SQUISH TOGETHER (blends: br, sw, where you still hear each letter) and HIDE (silent letters: the k in knife).",
    "definition": "After mastering CVCs, use similar techniques to move on to more advanced letter combinations. If you move slowly, use words students already know and give lots of practice, they'll soon be able to read increasingly complex words. The most important thing with phonics is making sure students can accurately sound out the letter combinations they're reading.\n✏️ Correct version: in the course's blend examples, 'char' and 'think' are really digraphs. 'Ch' and 'th' are two letters making ONE new sound, not a blend. In a true blend (br in brown, sw in swim) you can still hear both letters.",
    "example": "Combination | Course examples | What happens\nVowel combinations | sleep, food, great | two vowels make one sound\nConsonant blends | brown, swim (char, think: see correction) | each consonant still heard\nSilent letters | what/when/why, knife/know, climb/thumb | a letter is written but not said (w-h, k-n, m-b)",
-   "tip": "Move slowly, use familiar words, and give lots of practice.",
+   "tip": "Move slowly, use familiar words, and give lots of practice.\nConsonant blends word lists (course link): https://www.enchantedlearning.com/consonantblends/",
    "watch": "'Great' is a tricky vowel example: 'ea' usually sounds like 'ee' (eat, sea), and 'great' is an exception.\nIn what/when/why, most speakers don't say the h. Some Scottish and Irish speakers, and some Americans, still do."
+  },
+  {
+   "id": "read-silent-letters",
+   "term": "Silent letters chart",
+   "module": "Teaching Reading",
+   "emoji": "🤫",
+   "easy": "Many English words have a letter you write but don't say, like the k in knee or the b in climb. Learn them by pattern.",
+   "hook": "Spot the pairs 🤫: KN- (knee), WR- (wrist), -MB (thumb), -GN (sign), PS- (psychology), -MN (autumn). The first or last letter of the pair goes quiet.",
+   "definition": "A reference chart of silent letters (from the course resources), grouped by the letter that goes silent. Use it alongside the 'silent letters' stage of phonics.",
+   "example": "Silent | Examples\nB | bomb, climb, comb, debt, doubt, lamb, thumb, plumber, subtle\nT | castle, Christmas, fasten, listen, mortgage, whistle, soften (also match, watch, witch)\nH | ghost, honest, hour, rhythm, what, when, where, why\nK | knee, knew, knife, knight, knit, knock, knot, know, knuckle\nW | answer, sword, two, whole, wrap, wrist, wreck, write, wriggle\nG | sign, campaign, champagne, gnome, design, foreigner, align\nU | guard, biscuit, building, guilty, guitar, guess, guest, tongue\nC | muscle, scissors, descend, fascinate, crescent, disciple\nL | talk, calf, calm, chalk, walk, folk, half, palm, salmon\nP | coup, cupboard, pneumonia, psychology, raspberry\nE | age, bridge, change, clothes, hate (end e)\nD | handsome, sandwich, Wednesday (also badge, edge, hedge)\nA | artistically, logically, musically (-ically)\nN | autumn, column, damn, hymn\nS | aisle, island",
+   "tip": "Teach them in pattern groups (kn-, wr-, -mb, -gn), not as a random list. Start with common words students already know: knife, two, half, hour, island.",
+   "watch": "Grammar books disagree on some chart entries. In tch (match), dge (edge), ch (school) and sc (conscious), the letter isn't really silent: the letters team up to make one sound. Accent matters too. Many people say the t in 'often' and the l in 'almond', and some say the h in 'what' and 'why'.\nThe silent g comes back in longer words: sign → signal, design → designate. That's a nice word-roots link.",
+   "confidence": "new",
+   "source": "Teaching reading to beginners: Phonics (resources)",
+   "order": 85,
+   "added": "2026-12-14"
   }
  ],
  "startStats": {
