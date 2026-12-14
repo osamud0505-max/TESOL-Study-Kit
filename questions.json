@@ -4859,6 +4859,102 @@
     "Objects can only show verbs"
    ],
    "why": "Images work for complete beginners, but progressing students soon need a more structured approach."
+  },
+  {
+   "id": "ra1",
+   "note": "read-alphabet",
+   "q": "You hold up the card **M**. A student quietly sings 'A, B, C, D, E…' before answering 'M'. What does this show?",
+   "answer": "They've memorised the sequence, not the individual letters",
+   "wrong": [
+    "They can recognise letters instantly",
+    "They don't know the alphabet song",
+    "They're mixing up upper and lower case"
+   ],
+   "why": "This is the side effect of rote memorisation the course warns about: the song is learned, but each letter isn't known on its own."
+  },
+  {
+   "id": "ra2",
+   "note": "read-alphabet",
+   "q": "Your new class's first language uses a completely different writing system. What does the course recommend?",
+   "answer": "Start at a slower pace",
+   "wrong": [
+    "Skip the alphabet and teach whole words",
+    "Teach only capital letters",
+    "Use the alphabet song only"
+   ],
+   "why": "A very different native alphabet means more time and repetition is needed."
+  },
+  {
+   "id": "ra3",
+   "note": "read-alphabet",
+   "q": "To be good readers, what must students be able to do with letters?",
+   "answer": "Identify them without stopping to think",
+   "wrong": [
+    "Write them in perfect handwriting",
+    "Recite them backwards",
+    "Spell their names in Latin"
+   ],
+   "why": "Memorising isn't enough. Recognition must be instant, in both upper and lower case."
+  },
+  {
+   "id": "ra4",
+   "note": "read-alphabet-games",
+   "q": "Which game mainly trains students to match the **look** of capital and lower case letters?",
+   "answer": "Letter Pairs",
+   "wrong": [
+    "Alphabet Bingo",
+    "Singing the alphabet song",
+    "A 3-minute root race"
+   ],
+   "why": "Letter Pairs matches a capital card with its lower case card, so it focuses on visual differences. Bingo focuses on sounds."
+  },
+  {
+   "id": "ra5",
+   "note": "read-alphabet-games",
+   "q": "In Alphabet Bingo, what are students actually practising when they cross out a letter?",
+   "answer": "Matching the letter they hear to the letter they see",
+   "wrong": [
+    "Matching capitals to lower case cards",
+    "Putting letters in alphabetical order",
+    "Writing letters from memory"
+   ],
+   "why": "The teacher reads letters at random, and students must link that sound to the written letter."
+  },
+  {
+   "id": "ra6",
+   "note": "read-alphabet-games",
+   "q": "Why do Letter Pairs and Alphabet Bingo help students who learned the alphabet song?",
+   "answer": "They show letters out of order, so students can't rely on the sequence",
+   "wrong": [
+    "They teach a new song",
+    "They only use capital letters",
+    "They're played in the students' first language"
+   ],
+   "why": "Random order forces students to recognise each letter on its own."
+  },
+  {
+   "id": "ra7",
+   "note": "read-fonts",
+   "q": "Which class is **most likely** to need extra practice with the same letter in different fonts?",
+   "answer": "Beginners from Thailand",
+   "wrong": [
+    "Beginners from Spain",
+    "Advanced students from France",
+    "Beginners from Italy"
+   ],
+   "why": "The course names China, Japan, Thailand and Myanmar as having very different writing systems. Spanish, French and Italian already use the Latin alphabet."
+  },
+  {
+   "id": "ra8",
+   "note": "read-fonts",
+   "q": "A student says the italic **ɑ** on your worksheet is 'a new letter'. What does the course suggest?",
+   "answer": "Vary fonts across exercises so they see letters can look slightly different",
+   "wrong": [
+    "Use only one font so they're never confused",
+    "Tell them italics aren't used in English",
+    "Skip lower case letters for now"
+   ],
+   "why": "Changing fonts on purpose teaches students that small variations are still the same letter."
   }
  ]
 }

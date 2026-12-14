@@ -1084,7 +1084,7 @@
   {
    "id": "colloc-intro",
    "term": "Collocation",
-   "module": "Teaching Grammar",
+   "module": "Teaching Vocabulary",
    "emoji": "🤝",
    "easy": "A collocation is a group of words that native speakers usually put together, like 'have a good time' or 'make a difference'.",
    "hook": "Co-LOCATION = words that live in the same location. Like best friends: they turn up together. Test: swap one word for a synonym. If it suddenly sounds odd ('do a difference'), it's a collocation.",
@@ -1098,7 +1098,7 @@
    "added": "2026-12-14"
   },
   {
-   "module": "Teaching Grammar",
+   "module": "Teaching Vocabulary",
    "confidence": "new",
    "source": "Collocation: Types of collocations",
    "added": "2026-12-14",
@@ -1114,7 +1114,7 @@
    "watch": "Grammar books don't agree on exactly where strong ends and weak begins. The course admits this too.\nSome of the course's 'big' examples are less natural than others. 'High price' or 'heavy price' is more common than 'big price', although 'pay a big price' is heard informally."
   },
   {
-   "module": "Teaching Grammar",
+   "module": "Teaching Vocabulary",
    "confidence": "new",
    "source": "Collocation: Types of collocations",
    "added": "2026-12-14",
@@ -1130,7 +1130,7 @@
    "watch": "They can form a full sentence on their own as an instruction: 'Make the bed.' 'Do your homework.'"
   },
   {
-   "module": "Teaching Grammar",
+   "module": "Teaching Vocabulary",
    "confidence": "new",
    "source": "Collocation: Types of collocations",
    "added": "2026-12-14",
@@ -1148,7 +1148,7 @@
   {
    "id": "colloc-teaching",
    "term": "Teaching collocations",
-   "module": "Teaching Grammar",
+   "module": "Teaching Vocabulary",
    "emoji": "🔦",
    "easy": "Teaching collocations is mainly about helping students notice them. Use words they already know, find collocations in a real text, then have students find more and make sentences.",
    "hook": "Spotlight 🔦 → Hunt 🔍 → Build 🧱. Shine a light on collocations in a text, let students hunt for more, then they build their own sentences (and you spot their mistakes).",
@@ -1162,7 +1162,7 @@
    "added": "2026-12-14"
   },
   {
-   "module": "Teaching Grammar",
+   "module": "Teaching Vocabulary",
    "confidence": "new",
    "source": "Word roots: Introduction",
    "added": "2026-12-14",
@@ -1178,7 +1178,7 @@
    "watch": "The course uses 'word root' and 'root word' as the same thing. Some books separate them: a root word can stand alone (help → helpful), while a word root usually can't ('bio' in biology).\nIn biography, autobiography and biosphere, the other parts (graph, auto, sphere) are Greek roots too, not simple affixes. That's the 'lot more to consider' the course mentions."
   },
   {
-   "module": "Teaching Grammar",
+   "module": "Teaching Vocabulary",
    "confidence": "new",
    "source": "Word roots: Introduction",
    "added": "2026-12-14",
@@ -1194,7 +1194,7 @@
    "watch": "Compounds can be written closed (basketball), with a hyphen (mother-in-law) or as two words (bus stop). The course only shows the closed type."
   },
   {
-   "module": "Teaching Grammar",
+   "module": "Teaching Vocabulary",
    "confidence": "new",
    "added": "2026-12-14",
    "id": "roots-why",
@@ -1210,7 +1210,7 @@
    "watch": "Inferring from roots is a strong clue, not a guarantee. Some words have drifted from their root meaning (e.g. 'nice' once meant 'foolish'), so students should still check new words in context."
   },
   {
-   "module": "Teaching Grammar",
+   "module": "Teaching Vocabulary",
    "confidence": "new",
    "added": "2026-12-14",
    "id": "roots-teaching",
@@ -1226,7 +1226,7 @@
    "watch": "'Television' mixes a Greek part (tele) with a Latin part (vision). Roots don't always come from the same language."
   },
   {
-   "module": "Teaching Grammar",
+   "module": "Teaching Vocabulary",
    "confidence": "new",
    "added": "2026-12-14",
    "id": "roots-activities",
@@ -1244,7 +1244,7 @@
   {
    "id": "vocab-summary",
    "term": "Teaching vocabulary: by level",
-   "module": "Teaching Grammar",
+   "module": "Teaching Vocabulary",
    "emoji": "📈",
    "easy": "You'll teach new words in almost every lesson, so match your method to the level: pictures and objects for beginners, meaning + form + pronunciation as they grow, then roots and collocations for advanced students.",
    "hook": "Picture → MFP → Deep dive. Beginners SEE it, improvers learn M-F-P ('My Friend Pat': Meaning, Form, Pronunciation), and advanced students dig into roots and collocations.",
@@ -1256,6 +1256,54 @@
    "source": "Teaching vocabulary: Summary",
    "order": 78,
    "added": "2026-12-14"
+  },
+  {
+   "module": "Teaching Reading",
+   "confidence": "new",
+   "source": "Teaching reading to beginners: The alphabet",
+   "added": "2026-12-14",
+   "id": "read-alphabet",
+   "term": "Teaching the alphabet",
+   "emoji": "🔤",
+   "order": 79,
+   "easy": "For beginners, the alphabet comes first. Students must recognise every letter, in capitals and lower case, instantly and without the song.",
+   "hook": "Know it, don't just sing it 🎵❌. If a student has to sing 'A, B, C, D…' to find the letter G, they've learned the song, not the letters.",
+   "definition": "For many beginners, learning the English alphabet is the first step to master. If students' native language has a very different alphabet, start at a slower pace. To become good readers, students must not only memorise the alphabet but understand it, and identify letters without stopping to think. Much of this is based on repetition and a range of exercises that challenge students to identify both upper and lower case letters. Students must recognise the letters and match them with the correct sounds.",
+   "example": "Problem | What it looks like | Fix\nRote memorisation | Student can sing the alphabet song, but has to sing it through to name a letter shown on its own | Games that show letters out of order (Letter Pairs, Alphabet Bingo)\nVery different native alphabet | Slow progress at first | Start at a slower pace, with lots of repetition",
+   "tip": "Use a range of exercises, and test letters out of sequence so students identify each one on its own.",
+   "watch": "Rote memorisation teaches the sequence, not the individual letters and sounds. That's the 'unfortunate side effect' of the alphabet song.\nLetter names aren't the same as letter sounds: the letter A is named 'ay', but in 'cat' it sounds /æ/. The course's bingo game practises letter names, so practise the sounds separately too."
+  },
+  {
+   "module": "Teaching Reading",
+   "confidence": "new",
+   "source": "Teaching reading to beginners: The alphabet",
+   "added": "2026-12-14",
+   "id": "read-alphabet-games",
+   "term": "Alphabet games: Letter Pairs and Bingo",
+   "emoji": "🎲",
+   "order": 80,
+   "easy": "Letter Pairs is a memory game that matches capitals to lower case. Alphabet Bingo makes students match a letter they hear to one they see.",
+   "hook": "PAIRS = what letters LOOK like (A ↔ a 👀). BINGO = what letters SOUND like (hear 'bee', cross out B 👂).",
+   "definition": "Activities like these help students practise letter recognition.",
+   "example": "Game | Set-up | How to win | What it trains\nLetter Pairs | Alphabet in capitals on one set of cards and lower case on another, all face down. Students take turns turning over two cards. | Keep matching pairs. Most pairs at the end wins. | Matching the visual differences between upper and lower case\nAlphabet Bingo | Each student gets a sheet with several letters. The teacher reads letters out at random and students cross them out. | First to cross out a full line wins | Matching each letter's sound to its written form",
+   "tip": "Both games show letters out of order, which pushes students to identify letters and sounds outside the alphabet song.",
+   "watch": "In Bingo you read out the letter's name ('gee', 'aitch'), which is what the course calls its 'sound'."
+  },
+  {
+   "module": "Teaching Reading",
+   "confidence": "new",
+   "source": "Teaching reading to beginners: The alphabet",
+   "added": "2026-12-14",
+   "id": "read-fonts",
+   "term": "Alphabet fonts",
+   "emoji": "🖋️",
+   "order": 81,
+   "easy": "The same letter can look different in different fonts. Students from very different writing systems need practice spotting that it's still the same letter.",
+   "hook": "Same letter, different outfit 👗. 'a' in a dress is still 'a'. Switch fonts in your worksheets so students meet every outfit.",
+   "definition": "When students' native language uses a very different writing system, consider the different ways letters and words can be written. Students in countries such as China, Japan, Thailand and Myanmar have very unique written forms of language and may not be familiar with the small variations in written English. Change the fonts you use in different exercises to show how some letters vary slightly. Some classes or students will find this harder than others, but with a little extra practice they'll soon master the alphabet and move on to more advanced reading.",
+   "example": "Letter | Variations to show\nA a | upright and bold capitals; lower case 'a' with a top hook, or round 'ɑ' in italics and handwriting\nE e | plain, bold and italic\nK k | upright k, or a curly italic k\nQ q | bold, italic and plain\nR r | italic R, bold R and a serif r\nT t | bold T, italic T, and t with or without a curved tail",
+   "tip": "Mix fonts across worksheets and flashcards rather than always using the same one.",
+   "watch": "Two letters that often confuse learners aren't in the course's sample: 'g' (two-storey g vs one-storey ɡ) and handwritten/cursive letters. Worth showing too."
   }
  ],
  "startStats": {
