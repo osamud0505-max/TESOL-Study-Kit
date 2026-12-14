@@ -5711,6 +5711,54 @@
     "Focused on organising whole essays"
    ],
    "why": "Micro work zooms in on getting individual words and sentences right."
+  },
+  {
+   "id": "wh1",
+   "note": "write-hump",
+   "q": "An intermediate student says: 'I can already write a bit, so I'll only practise speaking now.' What's the course's view?",
+   "answer": "Writing still matters, because written mistakes and gaps are very obvious",
+   "wrong": [
+    "They're right: speaking is all that matters",
+    "Writing only matters for children",
+    "They should stop speaking practice instead"
+   ],
+   "why": "Many fluent speakers are let down by their writing in emails, letters and assignments."
+  },
+  {
+   "id": "wh2",
+   "note": "write-hump",
+   "q": "Your student uses English easily in meetings at work. Where does the course say their English could still let them down?",
+   "answer": "Emails, letters and assignments",
+   "wrong": [
+    "Ordering food",
+    "Small talk with colleagues",
+    "Phone calls with friends"
+   ],
+   "why": "Strong speakers can still have weak writing, and it shows in written work."
+  },
+  {
+   "id": "wh3",
+   "note": "write-hump",
+   "q": "What does the course call your **main challenge** when teaching writing at this level?",
+   "answer": "Creating interesting activities so students don't mind continuing",
+   "wrong": [
+    "Teaching the alphabet again",
+    "Removing writing from the syllabus",
+    "Correcting only their speaking"
+   ],
+   "why": "Writing can be unpopular, so engaging activities keep students practising."
+  },
+  {
+   "id": "wh4",
+   "note": "write-hump",
+   "q": "Why are gaps in learning often more noticeable in writing than in speaking?",
+   "answer": "Written mistakes stay on the page and are very obvious",
+   "wrong": [
+    "Writing uses different grammar to speaking",
+    "Readers never notice spoken mistakes",
+    "Writing is always formal"
+   ],
+   "why": "The course says that with writing, mistakes or gaps can be very obvious."
   }
  ]
 }
