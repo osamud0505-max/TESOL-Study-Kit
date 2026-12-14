@@ -5615,6 +5615,102 @@
     "The signature"
    ],
    "why": "The salutation is the greeting at the start. 'Best regards,' at the end is the sign-off or closing."
+  },
+  {
+   "id": "wm1",
+   "note": "write-macro",
+   "q": "Which activity focuses on a **macro** skill?",
+   "answer": "Writing a topic sentence for each paragraph of a report",
+   "wrong": [
+    "Correcting the commas in a paragraph",
+    "Swapping 'happy' for 'delighted' in five sentences",
+    "Fixing the spelling of 'necessary'"
+   ],
+   "why": "Topic sentences organise content, which is macro. The others focus on accuracy in single words or sentences, which is micro."
+  },
+  {
+   "id": "wm2",
+   "note": "write-micro",
+   "q": "Which activity focuses on a **micro** skill?",
+   "answer": "Put these words in order: always / she / late / is",
+   "wrong": [
+    "Plan a 1-page essay",
+    "Write an advertisement for a new phone",
+    "Put the paragraphs of a story in order"
+   ],
+   "why": "Reordering words inside one sentence is a controlled accuracy exercise. Reordering paragraphs is macro."
+  },
+  {
+   "id": "wm3",
+   "note": "write-macro",
+   "q": "What is a **topic sentence**?",
+   "answer": "A sentence near the start of a paragraph that outlines its main idea",
+   "wrong": [
+    "The last sentence of an essay",
+    "A sentence with no verb",
+    "The title of the piece"
+   ],
+   "why": "It tells the reader what the paragraph is about."
+  },
+  {
+   "id": "wm4",
+   "note": "write-macro",
+   "q": "Which word is a **transition word** that creates cohesion?",
+   "answer": "However",
+   "wrong": [
+    "Table",
+    "Beautiful",
+    "Swim"
+   ],
+   "why": "Transition words link ideas together (however, furthermore, as a result)."
+  },
+  {
+   "id": "wm5",
+   "note": "write-micro",
+   "q": "Which is a **sentence extension** of 'I bought a car'?",
+   "answer": "I bought a small red car last week because my old one broke down.",
+   "wrong": [
+    "I bought car.",
+    "Car I bought.",
+    "I buy a car."
+   ],
+   "why": "Extension adds detail while keeping the sentence correct. The others remove words, scramble the order or change the tense."
+  },
+  {
+   "id": "wm6",
+   "note": "write-micro",
+   "q": "Students change **The weather is warm** to **The weather is freezing**. Which exercise is this?",
+   "answer": "Substitution",
+   "wrong": [
+    "Sentence extension",
+    "Reordering",
+    "Forming a topic sentence"
+   ],
+   "why": "One word is replaced to change the meaning."
+  },
+  {
+   "id": "wm7",
+   "note": "write-macro",
+   "q": "A student writes a motivational story. When assessing **macro** skills, what should you mainly look at?",
+   "answer": "Whether it gets its message across, meets its goal and is well structured",
+   "wrong": [
+    "Only how many spelling mistakes it has",
+    "Only the punctuation",
+    "How neat the handwriting is"
+   ],
+   "why": "Macro assessment is about ideas, purpose and structure. Spelling and punctuation are micro."
+  },
+  {
+   "id": "wm8",
+   "note": "write-micro",
+   "q": "How are micro-skill exercises usually described in the course?",
+   "answer": "More controlled and focused on accuracy",
+   "wrong": [
+    "Free and creative, with no right answer",
+    "Long projects like short plays",
+    "Focused on organising whole essays"
+   ],
+   "why": "Micro work zooms in on getting individual words and sentences right."
   }
  ]
 }

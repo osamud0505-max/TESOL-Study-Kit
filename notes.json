@@ -1544,6 +1544,38 @@
    "example": "Part | Course example\nGreeting (salutation) | Dear James,\nMessage | Tomorrow morning I will go to the dentist.\nSign-off (closing) | Best regards,\nName | Elissa\n\nInformal | Formal\nHi Sam, | Dear Ms Lee,\nSee you soon, | Best regards,",
    "tip": "Restricting the topic helps students focus on the right language.",
    "watch": "For a fixed plan like a dentist appointment, native speakers often say 'I'm going to the dentist tomorrow' (present continuous). 'I will go' is fine for beginners, though."
+  },
+  {
+   "module": "Teaching Writing",
+   "confidence": "new",
+   "source": "Advanced writing skills: Macro vs micro skills",
+   "added": "2026-12-14",
+   "id": "write-macro",
+   "term": "Macro writing skills",
+   "emoji": "🗺️",
+   "order": 97,
+   "easy": "Macro skills are the big picture: content and organisation. Having a message, organising your ideas and expressing them in a suitable style.",
+   "hook": "MACRO = the MAP 🗺️ of your writing: where the ideas go and how they connect. Zoom OUT.",
+   "definition": "To produce great writing, learners need a range of skills, grouped into macro and micro skills. Macro skills focus on content and organisation. Writing is about having a message and communicating it successfully. Learners need macro skills to form ideas, organise them well and express them in a suitable style. For advanced students, encourage larger, complete pieces (1-page essays, longer stories, short plays, advertisements). Then assess how well they transfer ideas, meet the writing's target (e.g. a motivational story) and how well they're structured.",
+   "example": "Macro activity | What it means\nOrdering paragraphs or sentences coherently | Putting ideas in a logical order\nForming topic sentences | A sentence near the start of a paragraph that outlines its overall idea\nCreating cohesion with transition words | Linking words like however, first, as a result, furthermore",
+   "tip": "Macro skills need longer pieces of work. You can't practise organisation in a single sentence.",
+   "watch": "Not every framework agrees on where things go. Some (e.g. H. Douglas Brown) list cohesive devices as micro skills and choosing a suitable style as a macro skill, the opposite of how the course sorts transition words and word choice."
+  },
+  {
+   "module": "Teaching Writing",
+   "confidence": "new",
+   "source": "Advanced writing skills: Macro vs micro skills",
+   "added": "2026-12-14",
+   "id": "write-micro",
+   "term": "Micro writing skills",
+   "emoji": "🔬",
+   "order": 98,
+   "easy": "Micro skills are about accuracy: correct spelling, punctuation, grammar and word choice in individual words and sentences.",
+   "hook": "MICRO = the MICROSCOPE 🔬: zoom IN on each word and sentence. Four exercise types: SWAP (substitution), STRETCH (extension), SHUFFLE (reordering), SPELL (spelling and punctuation).",
+   "definition": "Micro-level writing skills promote accuracy, or using the correct written form. Learners focus on individual words and sentences. Exercises are usually more controlled and focus on accuracy. Working on both macro and micro skills helps advanced students create more natural, effective writing.",
+   "example": "Micro skills | Spelling and punctuation; correct grammar and structure; words and phrases suited to the kind of writing\n\nExercise | What students do | Example\nSubstitution | Replace words to change the meaning | The weather is warm → The weather is freezing\nSentence extension | Expand a sentence | I bought a car → I bought a small red car last week.\nReordering | Rearrange words to get a certain result | late / is / she / always → She is always late.\nSpelling or punctuation | Fix errors | recieve → receive",
+   "tip": "Use controlled micro exercises alongside bigger macro tasks, not instead of them.",
+   "watch": "Reordering words in a sentence is micro. Reordering paragraphs or sentences in a text is macro. Same idea, different zoom level."
   }
  ],
  "startStats": {
