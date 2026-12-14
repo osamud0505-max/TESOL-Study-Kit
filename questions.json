@@ -4607,6 +4607,90 @@
     "They've mixed up the past tense"
    ],
    "why": "The tense ('made', past) is fine. The problem is the verb: it's 'do the laundry'. This is exactly the kind of verb gap the activity is meant to reveal."
+  },
+  {
+   "id": "wr1",
+   "note": "roots-intro",
+   "q": "A student meets the word **centipede** for the first time. Which part tells them roughly **how many** legs it has?",
+   "answer": "cent",
+   "wrong": [
+    "pede",
+    "tip",
+    "nti"
+   ],
+   "why": "'Cent' means one hundred in Latin, so a centipede is a '100-footed' creature. ('Pede' does mean foot, but the question is about how many.)"
+  },
+  {
+   "id": "wr2",
+   "note": "roots-intro",
+   "q": "Your student sees the word **biodegradable**. What does the root **bio** tell them the word is connected to?",
+   "answer": "life / living things",
+   "wrong": [
+    "the number two",
+    "books and writing",
+    "the earth's rocks"
+   ],
+   "why": "Bio = life (Ancient Greek). Biodegradable things can be broken down by living organisms. Don't confuse it with 'bi' = two."
+  },
+  {
+   "id": "wr3",
+   "note": "roots-intro",
+   "q": "Which word does **not** contain the root meaning 'life'?",
+   "answer": "binoculars",
+   "wrong": [
+    "biography",
+    "biosphere",
+    "autobiography"
+   ],
+   "why": "Trap: binoculars starts with 'bi' (two, for two eyes), not 'bio' (life)."
+  },
+  {
+   "id": "wr4",
+   "note": "roots-intro",
+   "q": "According to the course, which students should you use word roots with?",
+   "answer": "Very advanced students",
+   "wrong": [
+    "Complete beginners",
+    "Young children learning the alphabet",
+    "Any student in their first week"
+   ],
+   "why": "Word roots are a more complicated, higher-level way to explore vocabulary."
+  },
+  {
+   "id": "wr5",
+   "note": "roots-intro",
+   "q": "What is a word root?",
+   "answer": "The basic form of a word before anything is added to it",
+   "wrong": [
+    "The first letter of a word",
+    "The stressed syllable of a word",
+    "The last part of a word"
+   ],
+   "why": "Affixes and other parts are added to the root to change its meaning."
+  },
+  {
+   "id": "wr6",
+   "note": "roots-compound",
+   "q": "Which of these is a **compound word**?",
+   "answer": "toothbrush",
+   "wrong": [
+    "unhappy",
+    "century",
+    "rewrite"
+   ],
+   "why": "Tooth + brush are both complete words. 'Unhappy' and 'rewrite' are prefix + word, and 'century' is a root + suffix."
+  },
+  {
+   "id": "wr7",
+   "note": "roots-compound",
+   "q": "Why does the course say compound words are often easier for students than Latin or Greek roots?",
+   "answer": "Both parts are complete words, so students can understand and spot them themselves",
+   "wrong": [
+    "They're always shorter",
+    "They come from Latin",
+    "They never change meaning in a sentence"
+   ],
+   "why": "Each half is a word students may already know, so the meaning is easy to work out."
   }
  ]
 }

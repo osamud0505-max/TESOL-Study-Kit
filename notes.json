@@ -1160,6 +1160,38 @@
    "source": "Collocation: Teaching collocations",
    "order": 72,
    "added": "2026-12-14"
+  },
+  {
+   "module": "Teaching Grammar",
+   "confidence": "new",
+   "source": "Word roots: Introduction",
+   "added": "2026-12-14",
+   "id": "roots-intro",
+   "term": "Word roots (Latin and Greek)",
+   "emoji": "🌱",
+   "order": 73,
+   "easy": "A word root is the core of a word before anything is added. Many English roots come from Latin or Ancient Greek, so one root can unlock lots of words.",
+   "hook": "Think of a plant 🌱: the root stays the same and new words grow out of it. CENT = 100 (like 100 cents in a dollar). BIO = life (biology = study of life). Careful: BI (no O) = two, as in bicycle.",
+   "definition": "For very advanced students, word roots are a way to explore vocabulary at a higher level. They help students think about new words in more depth and connect previous knowledge to new vocabulary. A word root is the basic form of a word before anything additional is added to it. Affixes can be added to change its meaning, but there's a lot more to consider than the basic affixes covered earlier. Many English words are built from a root from the parent languages Latin or Ancient Greek, and the modern words keep a connected meaning. Not all words are derived from Latin or Ancient Greek, but there's a deep trend that can be useful to explain to students in certain circumstances.\n✏️ Correct version: every example the course gives (cent, bio and their words) really does come from Latin or Greek. The 'not all' point is about English words in general: many everyday words, like the compound words 'basketball' and 'schoolhouse', come from Old English instead.",
+   "example": "Root | Origin and meaning | Words\ncent | Latin: one hundred | percent (prefix + root), century (root + suffix)\nbio | Ancient Greek: life | biography, autobiography, biosphere",
+   "tip": "Use roots as a springboard with very advanced students. Show how one root links words they already know to new ones (century → centipede, centimetre).",
+   "watch": "The course uses 'word root' and 'root word' as the same thing. Some books separate them: a root word can stand alone (help → helpful), while a word root usually can't ('bio' in biology).\nIn biography, autobiography and biosphere, the other parts (graph, auto, sphere) are Greek roots too, not simple affixes. That's the 'lot more to consider' the course mentions."
+  },
+  {
+   "module": "Teaching Grammar",
+   "confidence": "new",
+   "source": "Word roots: Introduction",
+   "added": "2026-12-14",
+   "id": "roots-compound",
+   "term": "Compound words",
+   "emoji": "🧩",
+   "order": 74,
+   "easy": "A compound word is two whole words joined into one, like basket + ball = basketball.",
+   "hook": "Puzzle pieces 🧩: snap two complete words together. Test: cover half the word. If both halves are still real words, it's a compound.",
+   "definition": "Besides adding a prefix or suffix to a root, some words are formed by joining two complete words. These are often much easier for students to understand and to spot for themselves.",
+   "example": "Compound | Word 1 | Word 2\nSchoolhouse | school | house\nCourtyard | court | yard\nBasketball | basket | ball",
+   "tip": "Let students hunt for compound words themselves. They're easy to spot, which makes them a confidence-building first step into word building.",
+   "watch": "Compounds can be written closed (basketball), with a hyphen (mother-in-law) or as two words (bus stop). The course only shows the closed type."
   }
  ],
  "startStats": {
