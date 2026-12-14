@@ -4691,6 +4691,114 @@
     "They never change meaning in a sentence"
    ],
    "why": "Each half is a word students may already know, so the meaning is easy to work out."
+  },
+  {
+   "id": "ry1",
+   "note": "roots-why",
+   "q": "What's the biggest practical benefit of learning word roots, according to the course?",
+   "answer": "Students can work out new words' meanings on their own",
+   "wrong": [
+    "Students can speak basic Latin",
+    "Students no longer need to learn tenses",
+    "Students learn the full history of English"
+   ],
+   "why": "Inferring meaning from roots and affixes is advanced thinking that supports independent learning."
+  },
+  {
+   "id": "ry2",
+   "note": "roots-teaching",
+   "q": "Before you start teaching word roots, what should students already be comfortable with?",
+   "answer": "Basic prefixes and suffixes, like un- and -er",
+   "wrong": [
+    "All four conditionals",
+    "Latin grammar",
+    "Every irregular verb"
+   ],
+   "why": "Roots build on affix knowledge, so check that base first."
+  },
+  {
+   "id": "ry3",
+   "note": "roots-teaching",
+   "q": "You dissect **omnivore** on the whiteboard. What does **omni** tell students?",
+   "answer": "all",
+   "wrong": [
+    "one",
+    "self",
+    "far"
+   ],
+   "why": "Omni = all (as in omnipotent = all-powerful). An omnivore eats all kinds of food. 'Self' is auto, and 'far' is tele."
+  },
+  {
+   "id": "ry4",
+   "note": "roots-teaching",
+   "q": "A student asks about **telephone**. Using the course's word-splitting idea, what does **tele** mean?",
+   "answer": "far",
+   "wrong": [
+    "sound",
+    "self",
+    "light"
+   ],
+   "why": "Tele = far (as in television = far + seeing). 'Phone' is the sound part, 'self' is auto, and 'light' is photo."
+  },
+  {
+   "id": "ry5",
+   "note": "roots-teaching",
+   "q": "Which pair shows the **same kind** of word-building as copy → photocopy?",
+   "answer": "ball → football",
+   "wrong": [
+    "happy → unhappy",
+    "teach → teacher",
+    "run → ran"
+   ],
+   "why": "Copy → photocopy adds another word part in front to make one compound-style word, like foot + ball. The others add a prefix, add a suffix, or change the tense."
+  },
+  {
+   "id": "ry6",
+   "note": "roots-activities",
+   "q": "You teach a lively class of adults. Which activity does the course suggest for them?",
+   "answer": "Teams race for 3 minutes to build words from roots",
+   "wrong": [
+    "Drawing word trees to take home",
+    "Copying root lists from a dictionary",
+    "A lecture on the history of Old English"
+   ],
+   "why": "The race suits teens and adults: it's competitive without getting out of control. Word trees are suggested for younger students."
+  },
+  {
+   "id": "ry7",
+   "note": "roots-activities",
+   "q": "What are the two benefits the course gives for **word trees**?",
+   "answer": "Students see how words link up, and they get a drawing to take home",
+   "wrong": [
+    "It's quiet, and it needs no preparation",
+    "It tests spelling, and it's marked automatically",
+    "It replaces vocabulary lessons, and it's competitive"
+   ],
+   "why": "Word trees work like a family tree, so the links are visual, and students keep their drawing."
+  },
+  {
+   "id": "ry8",
+   "note": "roots-teaching",
+   "q": "Why does the course say teaching word roots has to be gradual?",
+   "answer": "There are no specific rules or techniques that identify all roots",
+   "wrong": [
+    "Roots change every few years",
+    "Students can only learn one root a month",
+    "Roots are only tested at the end of the course"
+   ],
+   "why": "With no fixed rules, students build their understanding piece by piece as new vocabulary comes up."
+  },
+  {
+   "id": "ry9",
+   "note": "roots-activities",
+   "q": "How often should word roots come up in your lessons?",
+   "answer": "Practised from time to time, not every lesson",
+   "wrong": [
+    "In every single lesson",
+    "Once, then never again",
+    "Only in the final week of the course"
+   ],
+   "why": "Regular but occasional practice keeps roots in students' minds for independent learning."
   }
  ]
 }
