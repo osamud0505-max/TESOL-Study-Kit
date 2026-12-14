@@ -1384,6 +1384,38 @@
    "source": "Teaching reading to beginners: Vocab limitations",
    "order": 86,
    "added": "2026-12-14"
+  },
+  {
+   "module": "Teaching Reading",
+   "confidence": "new",
+   "source": "Practicing reading with advanced students: Scanning, skimming & reading for detail",
+   "added": "2026-12-14",
+   "id": "read-advanced-skills",
+   "term": "Advanced reading skills: the 3 types",
+   "emoji": "🔍",
+   "order": 87,
+   "easy": "Once basic reading is easy, teach three real-world reading skills: scanning, skimming and reading for detail.",
+   "hook": "SCAN = Search for one thing 🔍 (like finding your name on a list).",
+   "definition": "As students progress, basic reading and comprehension become easier. When that's no longer a challenge, the focus should move to more advanced reading skills: scanning, skimming and reading for detail. These can be practised to copy situations students will face outside the classroom.",
+   "example": "Skill | What it means\nScanning | Looking for a specific piece of information in a text\nSkimming | (tab not added yet)\nReading for detail | (tab not added yet)",
+   "tip": "Teaching all three lets students use their reading in a range of real-world situations. Use texts of ever-increasing difficulty to practise reading and test vocabulary at the same time.",
+   "watch": "Only the Scanning tab has been added so far."
+  },
+  {
+   "module": "Teaching Reading",
+   "confidence": "new",
+   "source": "Practicing reading with advanced students: Scanning, skimming & reading for detail",
+   "added": "2026-12-14",
+   "id": "read-scanning",
+   "term": "Scanning",
+   "emoji": "🔎",
+   "order": 88,
+   "easy": "Scanning means hunting through a text for one specific fact, like a time, date or place, without reading everything.",
+   "hook": "Scan like a barcode scanner 🔎: it only cares about one thing. Your eyes zip down the page until they 'beep' on the fact you want.",
+   "definition": "Scanning is a type of reading that involves looking for a specific piece of information in a written text. To practise, base activities around timed exercises. Students read a text and find certain pieces of information before the timer runs out. This pushes them to scan rather than read the whole passage carefully.",
+   "example": "Real-life text | What you scan for\nEvent listing | when and where it's held\nTrain timetable | when a certain train departs\nNews article | one specific detail",
+   "tip": "Use a timer. The time pressure stops students from reading every word.",
+   "watch": "Scanning isn't careless reading: students still need to recognise the exact fact (a number, name or keyword) when they find it."
   }
  ],
  "startStats": {

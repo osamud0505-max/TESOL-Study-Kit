@@ -5183,6 +5183,66 @@
     "It makes the lesson shorter"
    ],
    "why": "Learning the words first and then meeting them in a text does two jobs at once."
+  },
+  {
+   "id": "sc1",
+   "note": "read-scanning",
+   "q": "A student checks a cinema website only to find what time the 7 o'clock film ends. Which reading skill is that?",
+   "answer": "Scanning",
+   "wrong": [
+    "Reading every word carefully",
+    "Pre-teaching",
+    "Phonics"
+   ],
+   "why": "Looking for one specific piece of information is scanning."
+  },
+  {
+   "id": "sc2",
+   "note": "read-scanning",
+   "q": "Why does the course suggest a **timer** for scanning practice?",
+   "answer": "Time pressure pushes students to scan instead of reading the whole text carefully",
+   "wrong": [
+    "It makes the lesson shorter",
+    "It tests their handwriting speed",
+    "It replaces the need for a text"
+   ],
+   "why": "With limited time, students must jump straight to the information they need."
+  },
+  {
+   "id": "sc3",
+   "note": "read-scanning",
+   "q": "Which task is the best scanning activity?",
+   "answer": "Find the platform number for the 9:15 train to Leeds in this timetable",
+   "wrong": [
+    "Read this story and describe how the main character feels",
+    "Sound out these CVC words",
+    "Write a summary of this article in your own words"
+   ],
+   "why": "Scanning means finding a specific fact. The others test feelings, phonics and summarising."
+  },
+  {
+   "id": "sc4",
+   "note": "read-advanced-skills",
+   "q": "When should the focus move to advanced reading skills like scanning?",
+   "answer": "When basic reading and comprehension are no longer a challenge",
+   "wrong": [
+    "On the first day of class",
+    "Before students learn the alphabet",
+    "Only in the final week of a course"
+   ],
+   "why": "Advanced skills come once the basics are easy."
+  },
+  {
+   "id": "sc5",
+   "note": "read-advanced-skills",
+   "q": "Why are scanning, skimming and reading for detail worth teaching?",
+   "answer": "They copy reading situations students will face outside the classroom",
+   "wrong": [
+    "They're needed to pass phonics tests",
+    "They replace vocabulary teaching",
+    "They only matter for exams"
+   ],
+   "why": "They prepare students for real-world reading such as timetables, listings and news."
   }
  ]
 }
