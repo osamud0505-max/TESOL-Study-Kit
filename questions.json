@@ -4799,6 +4799,66 @@
     "Only in the final week of the course"
    ],
    "why": "Regular but occasional practice keeps roots in students' minds for independent learning."
+  },
+  {
+   "id": "vs1",
+   "note": "vocab-summary",
+   "q": "Your new class has never studied English before. Which approach fits them best?",
+   "answer": "Hold up objects and picture cards while saying and showing the word",
+   "wrong": [
+    "Split words into Latin and Greek roots",
+    "Compare strong and weak collocations",
+    "Run a 3-minute root race"
+   ],
+   "why": "Complete beginners start by pairing spoken and written words with images or real objects."
+  },
+  {
+   "id": "vs2",
+   "note": "vocab-summary",
+   "q": "Your students now know the difference between nouns, verbs and adjectives. Which framework does the course suggest for new words?",
+   "answer": "Meaning, form and pronunciation",
+   "wrong": [
+    "Spotlight, hunt and build",
+    "Root, prefix and suffix only",
+    "Strong, weak and business"
+   ],
+   "why": "Once students know the word types, teaching meaning, form and pronunciation helps them use new words themselves."
+  },
+  {
+   "id": "vs3",
+   "note": "vocab-summary",
+   "q": "Which approaches does the course save for **more advanced** students?",
+   "answer": "Word roots and collocations",
+   "wrong": [
+    "Flashcards and classroom objects",
+    "Pairing spoken and written words",
+    "Pointing at pictures"
+   ],
+   "why": "Advanced students are ready for new ways of examining words, like roots and collocations."
+  },
+  {
+   "id": "vs4",
+   "note": "vocab-summary",
+   "q": "Mid-lesson, a student asks what **'umbrella'** means, even though it wasn't in your plan. What does the course say about this?",
+   "answer": "It's normal: new words often come up naturally, so have approaches ready",
+   "wrong": [
+    "Ignore it and stick to the lesson plan",
+    "Tell them to look it up at home",
+    "Only answer if it's a collocation"
+   ],
+   "why": "New words come up both when you plan them for context and naturally during class."
+  },
+  {
+   "id": "vs5",
+   "note": "vocab-summary",
+   "q": "Why does the course say beginners can't rely on pictures and objects forever?",
+   "answer": "As they progress, they need more structure",
+   "wrong": [
+    "Pictures are too expensive",
+    "Older students dislike flashcards",
+    "Objects can only show verbs"
+   ],
+   "why": "Images work for complete beginners, but progressing students soon need a more structured approach."
   }
  ]
 }

@@ -1240,6 +1240,22 @@
    "example": "Activity | Best for | How it works\nRoot race | Teens and adults | Split into groups, give each group several roots, 3 minutes to make as many words as possible. Most correct words wins.\nWord trees | Younger students | Write a root on paper and draw a branch for each word it can form, like a family tree.",
    "tip": "The race works well because it's competitive without getting too out of control. Word trees help students see the links between words, and they get a drawing to take home.",
    "watch": "The course says it's usually teens and adults who start learning roots, and on the previous page that roots suit very advanced students. Word trees for younger students are the gentler exception."
+  },
+  {
+   "id": "vocab-summary",
+   "term": "Teaching vocabulary: by level",
+   "module": "Teaching Grammar",
+   "emoji": "📈",
+   "easy": "You'll teach new words in almost every lesson, so match your method to the level: pictures and objects for beginners, meaning + form + pronunciation as they grow, then roots and collocations for advanced students.",
+   "hook": "Picture → MFP → Deep dive. Beginners SEE it, improvers learn M-F-P ('My Friend Pat': Meaning, Form, Pronunciation), and advanced students dig into roots and collocations.",
+   "definition": "In almost every lesson you'll need to introduce new words, either a set of words to give context for the lesson or a word that comes up naturally in class. So have a range of approaches ready that suit your class's level.",
+   "example": "Level | Approach\nComplete beginners | Pair spoken and written words with images on flashcards or objects in the classroom\nGrowing (aware of word types) | Introduce each word's meaning, form and pronunciation so students can use it themselves\nAdvanced | New ways of examining words, such as word roots and collocations",
+   "tip": "Two reasons new words come up: planned (setting the context for a lesson) and unplanned (a word that comes up naturally). Be ready for both.",
+   "watch": "Beginners can start with pictures and objects, but they'll soon need more structure as they progress.",
+   "confidence": "new",
+   "source": "Teaching vocabulary: Summary",
+   "order": 78,
+   "added": "2026-12-14"
   }
  ],
  "startStats": {
