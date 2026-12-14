@@ -4175,6 +4175,54 @@
     "Neither"
    ],
    "why": "One possible future situation + will. The butter one is always true (zero)."
+  },
+  {
+   "id": "cs1",
+   "note": "conditionals-summary",
+   "q": "Match: **If + present simple, … will + verb**",
+   "answer": "First conditional",
+   "wrong": [
+    "Zero conditional",
+    "Second conditional",
+    "Third conditional"
+   ],
+   "why": "A likely future result."
+  },
+  {
+   "id": "cs2",
+   "note": "conditionals-summary",
+   "q": "Which conditional is the **least real**?",
+   "answer": "Third",
+   "wrong": [
+    "Zero",
+    "First",
+    "Second"
+   ],
+   "why": "It's about a past that can't be changed."
+  },
+  {
+   "id": "cs3",
+   "note": "conditionals-summary",
+   "q": "**If I see her, I'll say hi. / If I saw her, I'd say hi.**\nWhat's the difference?",
+   "answer": "The first is likely; the second is unlikely or imaginary",
+   "wrong": [
+    "No difference at all",
+    "The first is about the past",
+    "The second is always true"
+   ],
+   "why": "First conditional vs second conditional."
+  },
+  {
+   "id": "cs4",
+   "note": "conditionals-summary",
+   "q": "Why are conditionals especially important for some students, according to the course?",
+   "answer": "They're a vital part of academic language",
+   "wrong": [
+    "They're the first thing beginners learn",
+    "They replace all tenses",
+    "They're only used in songs"
+   ],
+   "why": "Students with academic or professional goals will need them."
   }
  ]
 }
