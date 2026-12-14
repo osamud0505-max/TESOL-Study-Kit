@@ -5855,6 +5855,90 @@
     "It becomes too short"
    ],
    "why": "Structures like intro, body and conclusion are vital, especially in academic writing."
+  },
+  {
+   "id": "wj1",
+   "note": "write-journaling",
+   "q": "How does a learning journal help **motivation**, according to the course?",
+   "answer": "Students can see how far they've come",
+   "wrong": [
+    "It replaces homework",
+    "It's marked with a grade each week",
+    "It's shared online with other classes"
+   ],
+   "why": "A written record of progress shows students their improvement."
+  },
+  {
+   "id": "wj2",
+   "note": "write-journaling",
+   "q": "Your advanced students have kept journals for months. What does the course suggest next?",
+   "answer": "Have them go back and correct their own earlier entries",
+   "wrong": [
+    "Throw the old journals away",
+    "Swap journals and copy each other's",
+    "Stop journaling and switch to speaking"
+   ],
+   "why": "Self-correction builds independence, control of learning and awareness of gaps."
+  },
+  {
+   "id": "wj3",
+   "note": "write-rewriting",
+   "q": "Which rewrite keeps the **same meaning** as 'She walked to work'?",
+   "answer": "She went to work on foot.",
+   "wrong": [
+    "She will walk to work.",
+    "She walked home from work.",
+    "She drove to work."
+   ],
+   "why": "'On foot' = walking, and the tense and direction stay the same. The others change the time, direction or transport."
+  },
+  {
+   "id": "wj4",
+   "note": "write-rewriting",
+   "q": "Which rewrite keeps the meaning of **Nobody in the class is taller than Ali**?",
+   "answer": "Ali is the tallest in the class.",
+   "wrong": [
+    "Ali is the shortest in the class.",
+    "Everybody in the class is taller than Ali.",
+    "Ali is taller than some people in the class."
+   ],
+   "why": "If nobody is taller, Ali is the tallest. 'Taller than some' is weaker, because others could be taller."
+  },
+  {
+   "id": "wj5",
+   "note": "write-rewriting",
+   "q": "Before giving students sentence-rewriting tasks, what does the course say you should do?",
+   "answer": "Start with simple sentences and make sure they've been taught the structures they'll need",
+   "wrong": [
+    "Start with the hardest exam sentences",
+    "Give no examples so they discover it alone",
+    "Only use it with beginners"
+   ],
+   "why": "Familiarity with the purpose and the target structures comes first."
+  },
+  {
+   "id": "wj6",
+   "note": "write-rewriting",
+   "q": "Strictly speaking, why is 'I have been at university for a year' **not quite** the same as 'I started university one year ago'?",
+   "answer": "It suggests you're still at university now",
+   "wrong": [
+    "It's in the wrong tense to be correct English",
+    "It changes when you started",
+    "It's informal"
+   ],
+   "why": "'Have been… for a year' (present perfect) links to now, so it says you're still there. The original doesn't say whether you've left."
+  },
+  {
+   "id": "wj7",
+   "note": "write-rewriting",
+   "q": "Besides exam practice, what does sentence rewriting test?",
+   "answer": "An in-depth understanding of words and phrases",
+   "wrong": [
+    "Handwriting speed",
+    "Pronunciation",
+    "Knowledge of the alphabet"
+   ],
+   "why": "You can only rewrite without changing meaning if you really understand the language."
   }
  ]
 }

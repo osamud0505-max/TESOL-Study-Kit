@@ -1640,6 +1640,38 @@
    "example": "Rule | Informal | Formal\nNo contractions | I can't come | I cannot attend\nNo slang or idioms | It was a piece of cake | It was straightforward\nFormal words and phrases | Hi / so / because of / cheers | Sir/Madam, therefore, thus, due to, kind regards",
    "tip": "Let advanced students discover the rules themselves. Give them two printed emails on the same subject, one formal and one informal, and have them find the language differences.",
    "watch": "These are guidelines. Many modern business emails are less strict ('I'm writing to…' is common), but academic writing and first contact with a client should follow them."
+  },
+  {
+   "module": "Teaching Writing",
+   "confidence": "new",
+   "source": "Advanced writing skills: Activities continued",
+   "added": "2026-12-14",
+   "id": "write-journaling",
+   "term": "Journaling",
+   "emoji": "📔",
+   "order": 103,
+   "easy": "Students write a short journal entry after every lesson. It records their progress, keeps them motivated, and later they can go back and fix their own mistakes.",
+   "hook": "Journal = time machine 📔: look BACK to see how far you've come, and fix past-you's mistakes.",
+   "definition": "Asking students to keep a journal about their language learning can accelerate their writing ability. A short entry after every lesson gives them a written record of their progress and a reminder of previous work. It also helps motivation, because they can see how far they've come. As students get more advanced, encourage them to go back and correct their own earlier entries. Seeing and correcting their own mistakes builds independence and greater control of their own learning. It can also make them more aware of gaps in their understanding or writing ability.",
+   "example": "Stage | What students do | Benefit\nEvery lesson | Write a short entry about their learning | Record of progress, reminder of past work, motivation\nMore advanced | Go back and correct old entries | Independence, control of learning, awareness of gaps",
+   "tip": "Keep entries short so the habit sticks after every lesson.",
+   "watch": "This is similar to the personal spelling notebook for beginners: both help students see their own progress."
+  },
+  {
+   "module": "Teaching Writing",
+   "confidence": "new",
+   "source": "Advanced writing skills: Activities continued",
+   "added": "2026-12-14",
+   "id": "write-rewriting",
+   "term": "Sentence rewriting",
+   "emoji": "🔄",
+   "order": 104,
+   "easy": "Rewrite a sentence in a different way without changing its meaning. It's hard, but essential for some English exams.",
+   "hook": "Same meaning, new outfit 🔄: 'I took the bus to the pool' → 'I got to the pool by bus.' Check: would both sentences be true in exactly the same situation?",
+   "definition": "Sentence rewriting is a very difficult but essential skill for students taking ESL exams. Students examine a sentence and rewrite it without changing its meaning. It also tests their understanding of words and phrases, because it needs an in-depth understanding of the language. Start with simple sentences so students get familiar with the purpose and techniques, and make sure they've been taught the sentence structures they'll need. This takes extra planning, but it's very important for students who need it for exams.\n✏️ Correct version: the course names IELTS, but IELTS doesn't have a sentence-rewriting section. 'Key word transformation' rewriting is a famous part of Cambridge exams (B2 First, C1 Advanced).",
+   "example": "Original | Course's rewrites\nI started university one year ago. | One year ago I started university. / I have been at university for a year.\nI took the bus to the pool. | I got to the pool by bus.",
+   "tip": "Try the course exercise yourself first: rewrite each sentence on paper before checking the answers.",
+   "watch": "Strictly, 'I have been at university for a year' adds a meaning: that you're STILL there. 'I started university one year ago' doesn't say whether you've left. Close, but not identical. Good to discuss with advanced students."
   }
  ],
  "startStats": {
