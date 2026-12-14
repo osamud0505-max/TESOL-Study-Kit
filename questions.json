@@ -4043,6 +4043,138 @@
     "Zeta"
    ],
    "why": "It's normally called the zero conditional."
+  },
+  {
+   "id": "z1",
+   "note": "conditional-zero",
+   "q": "Which is a **zero** conditional?",
+   "answer": "If you mix red and blue, you get purple.",
+   "wrong": [
+    "If you mix red and blue, you will get purple tomorrow.",
+    "If I mixed red and blue, I'd get purple.",
+    "If I had mixed them, I'd have got purple."
+   ],
+   "why": "A fact that's always true, present + present."
+  },
+  {
+   "id": "z2",
+   "note": "conditional-zero",
+   "q": "Which tense is in **both** clauses of the zero conditional?",
+   "answer": "Present simple",
+   "wrong": [
+    "Future simple",
+    "Past simple",
+    "Present perfect"
+   ],
+   "why": "If I don't eat, I get hungry."
+  },
+  {
+   "id": "z3",
+   "note": "conditional-zero",
+   "q": "**If water reaches 100°C, it boils.**\nWhich word could replace 'If' without changing the meaning?",
+   "answer": "When",
+   "wrong": [
+    "Because",
+    "Although",
+    "Unless"
+   ],
+   "why": "In zero conditionals 'if' and 'when' mean the same."
+  },
+  {
+   "id": "z4",
+   "note": "conditional-zero",
+   "q": "Fill the gap.\n**If you ___ plants, they die.**",
+   "answer": "don't water",
+   "wrong": [
+    "won't water",
+    "didn't water",
+    "hadn't watered"
+   ],
+   "why": "Zero conditional: present simple in both parts."
+  },
+  {
+   "id": "z5",
+   "note": "conditional-zero",
+   "q": "What practice activity does the lesson suggest for the zero conditional?",
+   "answer": "Turn students' answers into sentences with gaps, then students fill them in",
+   "wrong": [
+    "Sentence chains about the future",
+    "Writing five-year plans",
+    "Building a word tree"
+   ],
+   "why": "Gap-fills also check they choose the right tense."
+  },
+  {
+   "id": "f1",
+   "note": "conditional-first",
+   "q": "Which sentence is correct?",
+   "answer": "If it rains tomorrow, we'll stay inside.",
+   "wrong": [
+    "If it will rain tomorrow, we'll stay inside.",
+    "If it rains tomorrow, we stayed inside.",
+    "If it rained tomorrow, we will stay inside."
+   ],
+   "why": "If + present, will + verb. No 'will' in the if-part."
+  },
+  {
+   "id": "f2",
+   "note": "conditional-first",
+   "q": "**If you study, you ___ the test.**",
+   "answer": "will pass",
+   "wrong": [
+    "passed",
+    "would have passed",
+    "are passing yesterday"
+   ],
+   "why": "A likely future result: will + verb."
+  },
+  {
+   "id": "f3",
+   "note": "conditional-first",
+   "q": "What kind of situation is the first conditional for?",
+   "answer": "A real or very likely situation in the future",
+   "wrong": [
+    "Something that's always true",
+    "An imaginary past",
+    "Something that can never happen"
+   ],
+   "why": "A very possible condition and its likely result."
+  },
+  {
+   "id": "f4",
+   "note": "conditional-first",
+   "q": "**If you will come to lunch, I will buy you a meal.**\nWhat's the mistake?",
+   "answer": "'Will' shouldn't be in the if-part: If you come…",
+   "wrong": [
+    "'Buy' should be 'bought'",
+    "There should be no comma",
+    "Nothing, it's correct"
+   ],
+   "why": "The if-clause uses the present simple."
+  },
+  {
+   "id": "f5",
+   "note": "conditional-first",
+   "q": "What's the course's pair activity for the first conditional?",
+   "answer": "Sentence chains: one student starts the if-clause, the other finishes it",
+   "wrong": [
+    "Miming actions",
+    "Splitting words into prefixes",
+    "Writing a short story alone"
+   ],
+   "why": "The partner adds a likely outcome."
+  },
+  {
+   "id": "f6",
+   "note": "conditional-first",
+   "q": "**If I see Mia, I'll tell her.** vs **If you heat butter, it melts.**\nWhich is the first conditional?",
+   "answer": "If I see Mia, I'll tell her.",
+   "wrong": [
+    "If you heat butter, it melts.",
+    "Both",
+    "Neither"
+   ],
+   "why": "One possible future situation + will. The butter one is always true (zero)."
   }
  ]
 }
