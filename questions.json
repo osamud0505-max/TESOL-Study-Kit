@@ -5411,6 +5411,114 @@
     "Stop giving them reading tasks"
    ],
    "why": "Giving access to captivating materials and demonstrating their value helps combat home-environment difficulties."
+  },
+  {
+   "id": "ww1",
+   "note": "write-foundations",
+   "q": "Which **two** things should students know before you start teaching writing?",
+   "answer": "Basic punctuation and basic parts of speech",
+   "wrong": [
+    "Cursive handwriting and phrasal verbs",
+    "All 12 tenses and conditionals",
+    "Collocations and word roots"
+   ],
+   "why": "Capital letters, periods, and recognising nouns, verbs and adjectives come first."
+  },
+  {
+   "id": "ww2",
+   "note": "write-foundations",
+   "q": "Why does it help beginners to recognise nouns, verbs and adjectives before writing?",
+   "answer": "They can understand and reproduce the simple sentence structures you give them",
+   "wrong": [
+    "They'll never make spelling mistakes",
+    "They can skip punctuation",
+    "They can write long essays straight away"
+   ],
+   "why": "Knowing word types lets students copy a model sentence pattern with their own words."
+  },
+  {
+   "id": "ww3",
+   "note": "write-foundations",
+   "q": "Your beginners groan when you say 'writing'. According to the course, what's your challenge?",
+   "answer": "Show them writing can be easier than they think, and interesting",
+   "wrong": [
+    "Give them more copying practice",
+    "Skip writing until they're advanced",
+    "Mark every mistake in red"
+   ],
+   "why": "Students link writing with assignments, copying and mistakes, so your job is to change that view."
+  },
+  {
+   "id": "ww4",
+   "note": "write-spelling",
+   "q": "A student adds -ing to **shine**. Which spelling is correct?",
+   "answer": "shining",
+   "wrong": [
+    "shinning",
+    "shineing",
+    "shinying"
+   ],
+   "why": "'Shine' has a long vowel, so the consonant stays single and the silent e drops, like hope → hoping."
+  },
+  {
+   "id": "ww5",
+   "note": "write-spelling",
+   "q": "A student adds -ing to **stop**. Which spelling is correct?",
+   "answer": "stopping",
+   "wrong": [
+    "stoping",
+    "stopeing",
+    "stoppeing"
+   ],
+   "why": "'Stop' ends in one short vowel + one consonant, so the consonant doubles, like hop → hopping."
+  },
+  {
+   "id": "ww6",
+   "note": "write-spelling",
+   "q": "Which word **breaks** the 'i before e except after c' rule?",
+   "answer": "weird",
+   "wrong": [
+    "piece",
+    "believe",
+    "receive"
+   ],
+   "why": "'Weird' has ei without a c before it. 'Piece' and 'believe' follow the ie part, and 'receive' follows the 'after c' part."
+  },
+  {
+   "id": "ww7",
+   "note": "write-spelling",
+   "q": "A student writes **wen** for 'when'. What caused the mistake?",
+   "answer": "The silent h",
+   "wrong": [
+    "A missing double letter",
+    "A missing capital letter",
+    "The wrong vowel"
+   ],
+   "why": "The h in 'when' isn't pronounced by most speakers, so students who spell by sound leave it out."
+  },
+  {
+   "id": "ww8",
+   "note": "write-spelling",
+   "q": "What should students put in their personal spelling notebook?",
+   "answer": "Words they misspelled, written correctly, plus other words with the same pattern",
+   "wrong": [
+    "Every new word from the textbook",
+    "Only words they already spell correctly",
+    "Grammar rules copied from the board"
+   ],
+   "why": "The notebook targets each student's own trouble words, and it shows their progress over time."
+  },
+  {
+   "id": "ww9",
+   "note": "write-spelling",
+   "q": "Why does the course say not to rely **only** on spelling patterns?",
+   "answer": "It can put students off writing and make lessons dull",
+   "wrong": [
+    "Patterns are always wrong",
+    "Students can't remember any patterns",
+    "Spelling doesn't matter in writing"
+   ],
+   "why": "Patterns help, but a mix of approaches (like the personal notebook) works better."
   }
  ]
 }

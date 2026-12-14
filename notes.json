@@ -1464,6 +1464,38 @@
    "example": "Factor | What to do\nAttention span | Understand your class and individual students; choose materials that challenge them enough without being too difficult\nNo interest / can't see the value | Provide useful, interesting or captivating materials and show their value\nHome environment | Same: give access to good materials and demonstrate why reading matters",
    "tip": "Materials pitched just right (challenging but not too hard) keep students engaged and build stronger reading skills over time.",
    "watch": "The course mentions neurological reasons (such as dyslexia) but doesn't cover them. Students who still struggle with the right materials may need specialist support."
+  },
+  {
+   "module": "Teaching Writing",
+   "confidence": "new",
+   "source": "Teaching writing to beginners: Foundations",
+   "added": "2026-12-14",
+   "id": "write-foundations",
+   "term": "Writing foundations for beginners",
+   "emoji": "✍️",
+   "order": 92,
+   "easy": "Beginners often dislike writing. Show them it can be easy and interesting, and first make sure they know basic punctuation and basic parts of speech.",
+   "hook": "Before the pen moves ✍️: CAPITAL at the start, PERIOD at the end, and spot the N-V-A (Noun, Verb, Adjective).",
+   "definition": "Beginner ESL classes often dislike writing lessons. They may link writing with assignments, copying vocabulary over and over, and making lots of mistakes. Part of your job is to show them writing doesn't have to be boring and difficult, or they'll be reluctant to practise. Your challenge is to show that writing can be easier than they think, and interesting. Before you start teaching writing, students should already know two things.",
+   "example": "Students should know | Details\n1. Basic punctuation | Sentences start with a capital letter and end with a period. Commas and colons can come later.\n2. Basic parts of speech | Recognise nouns, verbs and adjectives, even with limited vocabulary, so they can understand and reproduce the simple sentence structures you give them.",
+   "tip": "Only start writing activities once students are comfortable with both points.",
+   "watch": "Sentences can also end with a question mark or exclamation mark. The course keeps it to the period for beginners."
+  },
+  {
+   "module": "Teaching Writing",
+   "confidence": "new",
+   "source": "Teaching writing to beginners: Foundations",
+   "added": "2026-12-14",
+   "id": "write-spelling",
+   "term": "Tackling spelling difficulties",
+   "emoji": "🔡",
+   "order": 93,
+   "easy": "Spelling is often the hardest part of writing, because English words aren't always written how they sound. Mix a few spelling patterns with a personal notebook of tricky words.",
+   "hook": "Patterns + Notebook 📓. SHORT vowel doubles (hop → hopping, like the vowel 'hops' over two letters). LONG vowel stays single (hope → hoping). Write every word you get wrong in your 'oops book'.",
+   "definition": "For many students, the hardest part of writing is remembering how to spell the words they need. They might speak quite well, but draw a blank on paper. Fluent speakers can often work out a word's spelling by hearing it, but it's much harder for new students. Over hundreds of years, English has built up many spelling conventions, and words aren't always written how you'd expect. Basic spelling patterns can guide students in many common situations, but relying only on patterns can put students off writing and make lessons dull, so a mix of approaches is usually recommended.\n✏️ Correct version: 'i before e except after c' only reliably works for the 'ee' sound (piece, receive). Common exceptions include their, weird, science and neighbour.\n✏️ Correct version: doubling isn't just about short vowels. It applies when you add an ending like -ing or -ed to a word that ends in ONE short vowel + ONE consonant (hop → hopping). Words with two consonants already don't double (jump → jumping).",
+   "example": "Likely mistake | Correct | Problem\nmiyt / mite | might | silent gh\nabull | able | -le ending\ncomunicate, wel, puting | communicate, well, putting | missing double letter\nwen | when | silent h\nspeeking | speaking | ea vs ee\ndror | draw | sounds like 'dror' in some accents\n\nPattern | Examples\ni before e except after c | ceiling, receive\nShort vowel: double the consonant | hop → hopping, pin → pinning\nLong vowel: single consonant | hope → hoping, pine → pining",
+   "tip": "Personal spelling notebook: highlight misspelled words, have students write them correctly in their notebook, and add other words that fit the same pattern. Over time, it also shows students how much progress they've made.",
+   "watch": "Hope → hoping also drops the silent e before adding -ing."
   }
  ],
  "startStats": {
