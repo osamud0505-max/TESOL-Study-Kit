@@ -1368,6 +1368,22 @@
    "source": "Teaching reading to beginners: Phonics (resources)",
    "order": 85,
    "added": "2026-12-14"
+  },
+  {
+   "id": "read-vocab-limits",
+   "term": "Vocab limitations in reading",
+   "module": "Teaching Reading",
+   "emoji": "📚",
+   "easy": "Beginners get stuck and give up when a text has too many unknown words. Pick texts carefully, pre-teach tricky words and give a word list.",
+   "hook": "CHECK → TEACH → LIST → READ 📚. Check the book yourself, Teach hard words first as a warm-up, put a word List beside the text, then Read.",
+   "definition": "With beginners, limited vocabulary can be one of the main hindrances in reading lessons. If students don't know the words they're asked to read, they'll soon lose motivation and may stop engaging. Choose books to suit students' age and reading level. Basic children's books like The Gruffalo have images that give context. Books like James and the Giant Peach or the Harry Potter series can also be very useful. Read texts yourself before the lesson to judge if they suit your class.",
+   "example": "Fix | How\nPick the right book | Match age and reading level; picture books give context\nRead it first | Check the text yourself before the lesson\nPre-teach | Teach unfamiliar words as a warm-up activity\nWord list | Put a list of difficult words beside the reading\n\nWord list from the course (James and the Giant Peach) | Meaning\nRustling | a sound made by moving leaves\nEmerging | to come out from a hidden place\nWhiskers | long hairs beside your mouth\nHobbled | to walk with difficulty",
+   "tip": "Learn the words first, then meet them in context. This reinforces vocab memorisation and builds reading skills at the same time.",
+   "watch": "Make each definition match the word's form in the text. The course's sample list says 'Hobbled: to walk with difficulty', but 'walked with difficulty' fits 'hobbled'. Likewise 'coming out from a hidden place' fits 'emerging'. In the story, 'whiskers' means the hair on the old man's face, not just hairs beside a mouth like a cat's.\nFor adult beginners, James and the Giant Peach and Harry Potter can be hard. Use short passages, or graded readers (books simplified for learners).",
+   "confidence": "new",
+   "source": "Teaching reading to beginners: Vocab limitations",
+   "order": 86,
+   "added": "2026-12-14"
   }
  ],
  "startStats": {

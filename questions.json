@@ -5111,6 +5111,78 @@
     "fun"
    ],
    "why": "X makes two sounds, /k/ + /s/, so 'fox' is f-o-k-s. The others have exactly three sounds."
+  },
+  {
+   "id": "rv1",
+   "note": "read-vocab-limits",
+   "q": "Your beginners are given a story full of words they've never seen. What does the course say is likely to happen?",
+   "answer": "They lose motivation and may stop engaging",
+   "wrong": [
+    "They learn faster because it's a challenge",
+    "They'll guess every word from context",
+    "They'll ask to read it again"
+   ],
+   "why": "Too many unknown words is one of the main hindrances for beginner readers."
+  },
+  {
+   "id": "rv2",
+   "note": "read-vocab-limits",
+   "q": "Why does the course recommend picture books like The Gruffalo for beginners?",
+   "answer": "The images give context that helps students understand",
+   "wrong": [
+    "They have no difficult words at all",
+    "They're always written for adults",
+    "They come with grammar exercises"
+   ],
+   "why": "Pictures support meaning when vocabulary is limited."
+  },
+  {
+   "id": "rv3",
+   "note": "read-vocab-limits",
+   "q": "You're thinking of using a chapter from a novel next week. What should you do first?",
+   "answer": "Read it yourself to judge if it suits the class",
+   "wrong": [
+    "Hand it out and see how it goes",
+    "Ask students to translate it at home",
+    "Choose the longest chapter"
+   ],
+   "why": "The course says to read texts yourself before the lesson to assess them."
+  },
+  {
+   "id": "rv4",
+   "note": "read-vocab-limits",
+   "q": "A passage you want to use has five words your students don't know. What does the course suggest?",
+   "answer": "Pre-teach those words as a warm-up, and/or add a word list",
+   "wrong": [
+    "Drop the passage completely",
+    "Remove the five words from the text",
+    "Translate the whole passage for them"
+   ],
+   "why": "Pre-teaching and word lists let you keep a good text while supporting students."
+  },
+  {
+   "id": "rv5",
+   "note": "read-vocab-limits",
+   "q": "Your text says **She trudged home in the snow.** Which word-list entry is best?",
+   "answer": "Trudged: walked slowly and heavily",
+   "wrong": [
+    "Trudged: to walk slowly and heavily",
+    "Trudged: a slow, heavy walk",
+    "Trudged: walking slowly and heavily"
+   ],
+   "why": "The definition should match the form in the text. 'Trudged' is a past-tense verb, so 'walked' fits. The others are an infinitive, a noun and an -ing form."
+  },
+  {
+   "id": "rv6",
+   "note": "read-vocab-limits",
+   "q": "Why does the course say pre-teaching words and then reading them in context works well?",
+   "answer": "It reinforces vocab memory and builds reading skills at the same time",
+   "wrong": [
+    "It means students never need a dictionary again",
+    "It replaces the need for grammar lessons",
+    "It makes the lesson shorter"
+   ],
+   "why": "Learning the words first and then meeting them in a text does two jobs at once."
   }
  ]
 }
