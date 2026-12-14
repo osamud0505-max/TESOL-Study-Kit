@@ -5519,6 +5519,102 @@
     "Spelling doesn't matter in writing"
    ],
    "why": "Patterns help, but a mix of approaches (like the personal notebook) works better."
+  },
+  {
+   "id": "wa1",
+   "note": "write-beginner-activities",
+   "q": "Why do beginner writing activities stick to pre-learned phrases with minimal room for error?",
+   "answer": "To maximise writing time and minimise frustrating mistakes",
+   "wrong": [
+    "To make lessons shorter",
+    "So students never need to think",
+    "Because beginners can't hold a pen"
+   ],
+   "why": "Safe, familiar language keeps students writing instead of getting stuck."
+  },
+  {
+   "id": "wa2",
+   "note": "write-sentence-patterns",
+   "q": "Which sentence follows **Subject + Verb + Object**?",
+   "answer": "My sister drinks coffee.",
+   "wrong": [
+    "The baby sleeps.",
+    "The soup is hot.",
+    "Birds fly."
+   ],
+   "why": "'My sister' (subject) + 'drinks' (verb) + 'coffee' (object). The others are Subject + Verb, or Subject + Verb + Adjective."
+  },
+  {
+   "id": "wa3",
+   "note": "write-sentence-patterns",
+   "q": "Which sentence follows **Subject + Verb + Adjective**?",
+   "answer": "The room is dark.",
+   "wrong": [
+    "Dogs bark.",
+    "Tom kicks the ball.",
+    "The children laugh."
+   ],
+   "why": "'Is' links the subject to the adjective 'dark'."
+  },
+  {
+   "id": "wa4",
+   "note": "write-beginner-activities",
+   "q": "What warm-up does the course suggest before students write basic sentences?",
+   "answer": "Groups sort a word list into nouns, adjectives and verbs",
+   "wrong": [
+    "Students copy the alphabet three times",
+    "Students read a long story aloud",
+    "Students write a formal email"
+   ],
+   "why": "Sorting recaps vocabulary and builds understanding of how sentences are put together."
+  },
+  {
+   "id": "wa5",
+   "note": "write-beginner-activities",
+   "q": "You're starting short-story writing with young learners. What's the best first step?",
+   "answer": "Give a topic, restrict choices and pre-teach what they need, aiming for 3–4 sentences",
+   "wrong": [
+    "Let them write about anything, as long as they like",
+    "Ask for a full page with no help",
+    "Start with a formal letter"
+   ],
+   "why": "Restricted choices stop students getting confused or overwhelmed."
+  },
+  {
+   "id": "wa6",
+   "note": "write-beginner-activities",
+   "q": "How can you turn a 'describe a person' activity into a game?",
+   "answer": "The class guesses who or what the writer is describing",
+   "wrong": [
+    "Students race to spell colours",
+    "The longest description wins",
+    "Students swap and correct each other's grammar"
+   ],
+   "why": "Guessing adds fun while students listen to and read each other's descriptions."
+  },
+  {
+   "id": "wa7",
+   "note": "write-beginner-activities",
+   "q": "Which writing activity does the course suggest for **adults** with basic English?",
+   "answer": "Writing a basic email",
+   "wrong": [
+    "Writing a short story about an elephant",
+    "Sorting words into categories only",
+    "Describing a classmate's appearance"
+   ],
+   "why": "The other activities are geared towards younger learners. Emails are useful for teens and adults, including at work."
+  },
+  {
+   "id": "wa8",
+   "note": "write-email",
+   "q": "In an email, what is **Dear James,** called?",
+   "answer": "The salutation (greeting)",
+   "wrong": [
+    "The sign-off",
+    "The subject line",
+    "The signature"
+   ],
+   "why": "The salutation is the greeting at the start. 'Best regards,' at the end is the sign-off or closing."
   }
  ]
 }
