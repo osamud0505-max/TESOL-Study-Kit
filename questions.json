@@ -4535,6 +4535,78 @@
     "Delayed signing it"
    ],
    "why": "'Land a deal/contract' is a business collocation meaning to win it, like landing a fish you've been trying to catch."
+  },
+  {
+   "id": "ct1",
+   "note": "colloc-teaching",
+   "q": "Your class is about to start collocations. What does the course say has to be in place first?",
+   "answer": "A good level of vocabulary to work with",
+   "wrong": [
+    "A full understanding of all four conditionals",
+    "Knowledge of every irregular verb",
+    "Fluent pronunciation"
+   ],
+   "why": "Students need enough vocabulary to work with, because collocations are built from words they already know."
+  },
+  {
+   "id": "ct2",
+   "note": "colloc-teaching",
+   "q": "When you first introduce collocations, which words should you use?",
+   "answer": "Words and phrases students are already familiar with",
+   "wrong": [
+    "Brand-new advanced vocabulary",
+    "Industry jargon only",
+    "Rare idioms they've never seen"
+   ],
+   "why": "Familiar words let students focus on how the words pair up, not on what each word means."
+  },
+  {
+   "id": "ct3",
+   "note": "colloc-teaching",
+   "q": "What does the course say a large part of teaching collocations is about?",
+   "answer": "Raising students' awareness that collocations exist",
+   "wrong": [
+    "Making students memorise a long list",
+    "Correcting every single collocation slip",
+    "Explaining the grammar rule behind each pair"
+   ],
+   "why": "Many collocations have no rule behind them, so the main job is helping students notice them."
+  },
+  {
+   "id": "ct4",
+   "note": "colloc-teaching",
+   "q": "In a reading activity, a student highlights collocations in this sentence:\n**She made a quick decision and caught the last bus home.**\nWhich pair are verb-noun collocations?",
+   "answer": "made … decision / caught … bus",
+   "wrong": [
+    "decision and / the last",
+    "She made / and caught",
+    "quick decision and / bus home she"
+   ],
+   "why": "'Make a decision' and 'catch a bus' are natural verb-noun pairs. The other options are just neighbouring words, not collocations."
+  },
+  {
+   "id": "ct5",
+   "note": "colloc-teaching",
+   "q": "Why does the course suggest getting students to find their own collocations and make sentences?",
+   "answer": "It uncovers common mistakes and verbs they need more work on",
+   "wrong": [
+    "It saves the teacher from planning",
+    "It replaces the need to teach tenses",
+    "It mainly tests their spelling"
+   ],
+   "why": "Eliciting collocations shows you what students get wrong, such as a confused verb."
+  },
+  {
+   "id": "ct6",
+   "note": "colloc-teaching",
+   "q": "During the activity, a student writes: **Yesterday I made the laundry.** What does this tell you?",
+   "answer": "They need more practice with make vs do",
+   "wrong": [
+    "The text you chose had a typo",
+    "They're ready for business collocations",
+    "They've mixed up the past tense"
+   ],
+   "why": "The tense ('made', past) is fine. The problem is the verb: it's 'do the laundry'. This is exactly the kind of verb gap the activity is meant to reveal."
   }
  ]
 }
