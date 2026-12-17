@@ -7043,6 +7043,102 @@
     "To make the clip longer"
    ],
    "why": "Visual clues help students work out what they're hearing."
+  },
+  {
+   "id": "la1",
+   "note": "listen-advanced",
+   "q": "Which listening source best fits the course's advice for **advanced** students?",
+   "answer": "A real news podcast from Australia",
+   "wrong": [
+    "The beginner coursebook CD",
+    "The teacher reading slowly from a word list",
+    "A recording of CVC words"
+   ],
+   "why": "Advanced students should hear as much real material as possible."
+  },
+  {
+   "id": "la2",
+   "note": "listen-advanced",
+   "q": "Why does the course suggest mixing up listening sources for advanced students?",
+   "answer": "They hear a wider range of accents, like outside the classroom",
+   "wrong": [
+    "It makes lessons shorter",
+    "So they never hear the same accent twice in their lives",
+    "Because coursebooks are banned"
+   ],
+   "why": "Different sources mean different speakers and accents."
+  },
+  {
+   "id": "la3",
+   "note": "listen-advanced",
+   "q": "According to the summary, why do different listening materials help students?",
+   "answer": "People speak differently depending on the situation, who they're talking to and their emotions",
+   "wrong": [
+    "Every speaker uses the same style",
+    "Only formal speech matters",
+    "Listening never changes with emotion"
+   ],
+   "why": "Varied material builds more dynamic listening skills."
+  },
+  {
+   "id": "la4",
+   "note": "listen-adv-activities",
+   "q": "You give students questions **before** showing a TV clip. Which reading skill does this mirror?",
+   "answer": "Scanning",
+   "wrong": [
+    "Reading for detail",
+    "Skimming for the gist",
+    "Proofreading"
+   ],
+   "why": "Students listen for specific pieces of information, like scanning a text."
+  },
+  {
+   "id": "la5",
+   "note": "listen-adv-activities",
+   "q": "What should you do **before** playing an English song in class?",
+   "answer": "Research its meaning and screen it for profanities",
+   "wrong": [
+    "Translate every line into their first language",
+    "Make sure nobody has heard it before",
+    "Check that it's at least ten minutes long"
+   ],
+   "why": "The course says to check the meaning and the language first."
+  },
+  {
+   "id": "la6",
+   "note": "listen-adv-activities",
+   "q": "Your advanced class says listening activities are boring. What does the course suggest?",
+   "answer": "Bring culture into the activities, like TV clips and songs",
+   "wrong": [
+    "Do more of the same drills",
+    "Stop listening practice",
+    "Use only the beginner audio course"
+   ],
+   "why": "Culture adds interest and deeper context."
+  },
+  {
+   "id": "la7",
+   "note": "listen-academic-business",
+   "q": "What's the course's procedure for an academic lecture-listening task?",
+   "answer": "Introduce the context, pre-teach key vocab, then listen for key ideas and take notes",
+   "wrong": [
+    "Play the whole lecture with no preparation",
+    "Give students the transcript to read instead",
+    "Ask them to memorise the lecture"
+   ],
+   "why": "It's the normal listening procedure, applied to lectures."
+  },
+  {
+   "id": "la8",
+   "note": "listen-academic-business",
+   "q": "Why is a **telephone** role play such strong listening practice?",
+   "answer": "There's no visual element, so students must rely on listening",
+   "wrong": [
+    "Phones make voices clearer",
+    "It's always in the students' first language",
+    "It doesn't need any planning"
+   ],
+   "why": "Without faces or gestures, students depend entirely on what they hear."
   }
  ]
 }
