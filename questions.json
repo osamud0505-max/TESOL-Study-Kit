@@ -6551,6 +6551,42 @@
     "Recording a single word"
    ],
    "why": "Sentence construction is the course's advanced option."
+  },
+  {
+   "id": "sa1",
+   "note": "speak-advanced",
+   "q": "Your advanced class can pronounce words well and use stress. What does the course say most of their speaking activities should now revolve around?",
+   "answer": "Using their skills in realistic scenarios",
+   "wrong": [
+    "More drilling of single words",
+    "Learning the alphabet song",
+    "Silent reading"
+   ],
+   "why": "Realistic scenarios push advanced students further."
+  },
+  {
+   "id": "sa2",
+   "note": "speak-advanced",
+   "q": "What's the main challenge the course names for teaching speaking to advanced students?",
+   "answer": "Keeping their interest and pushing them further",
+   "wrong": [
+    "Teaching them basic sounds",
+    "Making them less confident",
+    "Stopping them from using stress"
+   ],
+   "why": "Once the basics are easy, motivation and challenge become the issue."
+  },
+  {
+   "id": "sa3",
+   "note": "speak-advanced",
+   "q": "Which activity best fits the course's idea of advanced speaking practice?",
+   "answer": "A role play of a job interview",
+   "wrong": [
+    "Repeating 'umbrella' after the teacher",
+    "Sorting CVC words",
+    "Similar pairs: ship or sheep?"
+   ],
+   "why": "Job interviews are a realistic scenario. The others are beginner pronunciation activities."
   }
  ]
 }

@@ -1880,6 +1880,22 @@
    "confidence": "new",
    "source": "Sentence stress: Teaching tips",
    "added": "2026-12-17"
+  },
+  {
+   "id": "speak-advanced",
+   "term": "Speaking: advanced classes",
+   "module": "Teaching Speaking",
+   "emoji": "🌍",
+   "order": 118,
+   "easy": "Once pronunciation and stress come easily, keep advanced students interested by having them speak in realistic, real-world situations.",
+   "hook": "Classroom → REAL WORLD 🌍. Advanced speaking = rehearsing life: the café, the interview, the phone call.",
+   "definition": "As students get more advanced, it can be a challenge to keep their interest and push them further. Pronouncing words gets easier, and they learn to use word and sentence stress while speaking. At this point you need new ways to push their speaking skills. As with the other skills, many advanced activities revolve around giving students the chance to use their skills in realistic scenarios.",
+   "example": "Stage | Focus\nBeginners | Pronunciation, drilling, safe environment\nIntermediate | Intonation, word stress, sentence stress\nAdvanced | Using speaking skills in realistic scenarios",
+   "tip": "The challenge at this level is keeping students interested, so make scenarios feel real and relevant to them.",
+   "watch": "",
+   "confidence": "new",
+   "source": "Teaching speaking: Advanced classes",
+   "added": "2026-12-17"
   }
  ],
  "startStats": {
