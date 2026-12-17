@@ -6587,6 +6587,138 @@
     "Similar pairs: ship or sheep?"
    ],
    "why": "Job interviews are a realistic scenario. The others are beginner pronunciation activities."
+  },
+  {
+   "id": "ac1",
+   "note": "speak-conversation",
+   "q": "What group size does the course recommend for a conversation class?",
+   "answer": "2–4 people",
+   "wrong": [
+    "5–8 people",
+    "The whole class together",
+    "10 or more"
+   ],
+   "why": "Bigger groups make it too hard for everyone to get a chance to talk."
+  },
+  {
+   "id": "ac2",
+   "note": "speak-conversation",
+   "q": "Which is one of the course's conversation-class guidelines?",
+   "answer": "Remind students how to disagree respectfully before starting",
+   "wrong": [
+    "Let students interrupt to keep the energy up",
+    "Pick a controversial topic to spark discussion",
+    "Skip vocabulary review so it feels natural"
+   ],
+   "why": "Phrases, vocab and courtesy rules are prepared beforehand. Controversial topics should be avoided."
+  },
+  {
+   "id": "ac3",
+   "note": "speak-conversation",
+   "q": "Your teen class suggests topics. Which approach matches the course?",
+   "answer": "Choose a popular suggestion that's interesting but not controversial",
+   "wrong": [
+    "Choose the most controversial suggestion",
+    "Ignore their ideas and pick your own",
+    "Choose a topic nobody has an opinion on"
+   ],
+   "why": "Older students can suggest topics. Pick a popular one, avoiding both boring and controversial topics."
+  },
+  {
+   "id": "ac4",
+   "note": "speak-debates",
+   "q": "What rule does the course give for debate **preparation**?",
+   "answer": "All preparation must be done in English",
+   "wrong": [
+    "Teams prepare in their first language",
+    "No preparation is allowed",
+    "Only the team captain prepares"
+   ],
+   "why": "Preparing in English is part of the practice."
+  },
+  {
+   "id": "ac5",
+   "note": "speak-debates",
+   "q": "During a debate, what does the rest of the class do?",
+   "answer": "Watch and decide the winner",
+   "wrong": [
+    "Leave the room",
+    "Write a spelling test",
+    "Prepare a different debate silently"
+   ],
+   "why": "The audience acts as the judges."
+  },
+  {
+   "id": "ac6",
+   "note": "speak-debates",
+   "q": "Besides arguments, what do debates help students practise, according to the course?",
+   "answer": "Timing, tone and presentation",
+   "wrong": [
+    "Handwriting and spelling",
+    "The alphabet",
+    "CVC blending"
+   ],
+   "why": "How students argue is almost as important as what they say."
+  },
+  {
+   "id": "ac7",
+   "note": "speak-corners-humour",
+   "q": "What is an **English corner**?",
+   "answer": "A public place where people meet to practise speaking English",
+   "wrong": [
+    "The corner of a classroom with English books",
+    "A grammar section of a textbook",
+    "A type of debate"
+   ],
+   "why": "They're found on campuses, in squares or in parks, and they mix people from all backgrounds."
+  },
+  {
+   "id": "ac8",
+   "note": "speak-corners-humour",
+   "q": "How does the course suggest starting a humour class?",
+   "answer": "Show TV clips that use sarcasm, then have students make role plays",
+   "wrong": [
+    "Ask students to translate jokes word for word",
+    "Give a lecture on the history of comedy",
+    "Start with phonics drills"
+   ],
+   "why": "Clips show sarcasm in context, and role plays let students practise it."
+  },
+  {
+   "id": "ph1",
+   "note": "phonetics-intro",
+   "q": "Are phonetics and phonics the same thing?",
+   "answer": "No: they're different topics",
+   "wrong": [
+    "Yes, two names for the same thing",
+    "Yes, but phonetics is for children",
+    "No: phonics is only for writing"
+   ],
+   "why": "The course stresses they're different. Phonics links letters to sounds for reading. Phonetics studies the speech sounds themselves."
+  },
+  {
+   "id": "ph2",
+   "note": "phonetics-intro",
+   "q": "What do supporters say careful, directed use of phonetics can do?",
+   "answer": "Help students speak and read English more independently",
+   "wrong": [
+    "Replace all grammar teaching",
+    "Guarantee native-level accents",
+    "Remove the need for listening practice"
+   ],
+   "why": "Used carefully, phonetics can build independence. Critics say it can hinder progress."
+  },
+  {
+   "id": "ph3",
+   "note": "phonetics-intro",
+   "q": "Why is teaching phonetics to ESL students controversial?",
+   "answer": "It can help pronunciation, but it can also be one more thing to learn, and may even hinder progress",
+   "wrong": [
+    "It's banned in most schools",
+    "It only works in British English",
+    "Nobody has ever tried it"
+   ],
+   "why": "Teachers disagree on whether the benefits outweigh the extra load."
   }
  ]
 }
