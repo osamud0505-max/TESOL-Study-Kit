@@ -7259,6 +7259,90 @@
     "It must be a slideshow"
    ],
    "why": "It can take different forms, but it's often one page."
+  },
+  {
+   "id": "le1",
+   "note": "lessonplan-example",
+   "q": "Why does the course write its sample lesson plan briefly, like bullet points?",
+   "answer": "So you can find key information at a glance during class",
+   "wrong": [
+    "Because schools limit the word count",
+    "Because details don't matter",
+    "So students can read it"
+   ],
+   "why": "In class you need quick access, not a long guide."
+  },
+  {
+   "id": "le2",
+   "note": "lessonplan-example",
+   "q": "What does the course suggest adding to plans **early in your career**?",
+   "answer": "What to do if an activity is too hard, and why you're doing each stage",
+   "wrong": [
+    "A full script of everything you'll say",
+    "Students' home addresses",
+    "Nothing: shorter is always better"
+   ],
+   "why": "Backups and reasons help new teachers adapt and stay focused."
+  },
+  {
+   "id": "le3",
+   "note": "lessonplan-example",
+   "q": "In the sample plan, students place facial-feature cards on faces drawn on the board. Which stage is this?",
+   "answer": "Production",
+   "wrong": [
+    "Presentation",
+    "Warm up",
+    "Cool down"
+   ],
+   "why": "Students use the new vocab in an engaging activity, which is production."
+  },
+  {
+   "id": "le4",
+   "note": "lessonplan-example",
+   "q": "What's the purpose of the sample plan's **cool down**?",
+   "answer": "Calm students down and review the lesson's vocab before finishing",
+   "wrong": [
+    "Introduce brand-new vocabulary",
+    "Give a surprise test",
+    "Start next week's topic"
+   ],
+   "why": "It brings students back to their seats and reviews what they learned."
+  },
+  {
+   "id": "le5",
+   "note": "lessonplan-example",
+   "q": "What should a lesson plan set out **first**, according to the course?",
+   "answer": "The class context, so you can check the lesson suits the students",
+   "wrong": [
+    "The homework",
+    "The cool-down activity",
+    "A list of student mistakes"
+   ],
+   "why": "Context comes first, then the activities, timing and notes."
+  },
+  {
+   "id": "le6",
+   "note": "lessonplan-methods",
+   "q": "Which methodology does the facial-features sample plan use?",
+   "answer": "PPP",
+   "wrong": [
+    "TTT",
+    "TBL",
+    "IPA"
+   ],
+   "why": "It presents new language first, then practises it, then has students produce it."
+  },
+  {
+   "id": "le7",
+   "note": "lessonplan-methods",
+   "q": "What does **TTT** stand for?",
+   "answer": "Test, Teach, Test",
+   "wrong": [
+    "Teach, Test, Teach",
+    "Talk, Think, Talk",
+    "Task, Teach, Task"
+   ],
+   "why": "TTT starts by testing what students already know."
   }
  ]
 }

@@ -2136,6 +2136,38 @@
    "confidence": "new",
    "source": "Lesson plans: Introduction",
    "added": "2026-12-17"
+  },
+  {
+   "module": "Preparing for Lessons",
+   "confidence": "new",
+   "source": "Lesson plans: Example plan",
+   "added": "2026-12-17",
+   "id": "lessonplan-example",
+   "term": "Example lesson plan (facial features)",
+   "emoji": "👃",
+   "order": 134,
+   "easy": "A sample one-hour beginner plan: warm-up, presentation, practice, production, cool-down. It's written briefly so you can read it at a glance in class.",
+   "hook": "W-P-P-P-C, 'Wake, Present, Practise, Play, Calm' 👃: Warm up, Presentation, Practice, Production, Cool down.",
+   "definition": "Class details: topic = facial features. Students = beginner young learners aged 8–10. Duration = 1 hour. Primary objective = vocab to describe appearance (eyes, nose, ears, mouth, hair, face). Secondary objective = practise speaking in front of the class. Materials = flashcards. The plan is brief, like bullet points, because in class you need to find information at a glance. First set out the class context, so you can check the lesson suits the students and environment. Then give activities, timing and notes. Early in your career, add what to do if an activity is too difficult, and why you're doing each stage.",
+   "example": "Time | Stage | Procedure | Reason\n10:00–10:10 | Warm up | Recap last week with colour flashcard drilling | Refresh vocab, get into a learning mindset\n10:10–10:15 | Presentation | Show new vocab on flashcards: eyes, ears, mouth, nose, hair | Introduce new words audio-visually\n10:15–10:20 | Practice | Drill: show card, say it, students repeat | Start pronouncing, lots of repetition\n10:20–10:35 | Practice | Volunteers (or nominate shy students): point at a feature, elicit the word, model correct pronunciation | Check understanding and pronunciation individually\n10:35–10:50 | Production | Each student gets a feature card. Draw 2 faces. 'Who has a…?' The student places the card. Backup: call names instead. | Engaging practice of the new vocab\n10:50–11:00 | Cool down | Review all the vocab with the flashcards | Calm down and review before finishing",
+   "tip": "Notice the backup in the production stage: if 'Who has a…?' is too hard, call students by name instead.",
+   "watch": "Small slips in the course's sample: the objective lists 'face', but the presentation doesn't teach it; the production cards leave out 'mouth'; and one time is typed '10.35-10-50'."
+  },
+  {
+   "module": "Preparing for Lessons",
+   "confidence": "new",
+   "source": "Lesson plans: Example plan",
+   "added": "2026-12-17",
+   "id": "lessonplan-methods",
+   "term": "Lesson methodologies: PPP, TTT, TBL",
+   "emoji": "🧭",
+   "order": 135,
+   "easy": "Three common frameworks for planning a lesson: PPP (Presentation, Practice, Production), TTT (Test, Teach, Test) and TBL (Task-Based Learning).",
+   "hook": "PPP = I show, we practise, you use it. TTT = try, teach, try again. TBL = the task comes first 🧭.",
+   "definition": "Presenting new information and having students remember it within an hour is a challenge, so several lesson planning methodologies have been developed. The course examines three. The example facial-features plan uses PPP: it first introduces new language, then gives students ways to practise it. The next pages show each method with an example plan on the same topic, so you can compare how one lesson can be taught different ways.",
+   "example": "Method | Stands for\nPPP | Presentation, Practice, Production\nTTT | Test, Teach, Test\nTBL | Task-Based Learning",
+   "tip": "Study each approach and think about how you'd apply it to other topics.",
+   "watch": "Details of TTT and TBL come on the next pages."
   }
  ],
  "startStats": {
