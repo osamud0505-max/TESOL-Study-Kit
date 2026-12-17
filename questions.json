@@ -7607,6 +7607,66 @@
     "Ban questions during the game"
    ],
    "why": "For example, no throwing at people's faces!"
+  },
+  {
+   "id": "wa_1",
+   "note": "wfc-advanced",
+   "q": "Your class keeps saying 'He go to work'. Which activity uses mistakes like this to build grammar awareness?",
+   "answer": "Error mingle",
+   "wrong": [
+    "Two truths, one lie",
+    "Pictionary",
+    "Simon Says"
+   ],
+   "why": "Error mingle puts the class's own common mistakes on cards to spot and correct."
+  },
+  {
+   "id": "wa_2",
+   "note": "wfc-advanced",
+   "q": "In **Find someone who**, how must students ask about the categories?",
+   "answer": "Using complete question forms",
+   "wrong": [
+    "By pointing only",
+    "In their first language",
+    "By writing notes silently"
+   ],
+   "why": "'Do you like grapes?' practises full questions, not just single words."
+  },
+  {
+   "id": "wa_3",
+   "note": "wfc-advanced",
+   "q": "After a two-minute **discussion** warmer about the weekend, what does the course say students should do?",
+   "answer": "Report what their partner did, in the correct forms",
+   "wrong": [
+    "Write a 500-word essay",
+    "Stop talking and take a test",
+    "Repeat the same discussion"
+   ],
+   "why": "Reporting back practises past forms and third person."
+  },
+  {
+   "id": "wa_4",
+   "note": "wfc-advanced",
+   "q": "Which game needs students to already have a reasonable amount of English, and lets them try to trick each other?",
+   "answer": "Two truths, one lie",
+   "wrong": [
+    "Throw and catch",
+    "Alphabet words",
+    "Simon Says"
+   ],
+   "why": "Students write true and false statements about themselves for others to guess."
+  },
+  {
+   "id": "wa_5",
+   "note": "wfc-advanced",
+   "q": "According to the final thoughts, which is **not** a job of warmers, fillers and coolers?",
+   "answer": "Replacing the main lesson content",
+   "wrong": [
+    "Getting the class ready to use English",
+    "Using up spare time",
+    "Giving a few moments of fun at the end"
+   ],
+   "why": "They support the lesson, not replace it."
   }
  ]
 }
