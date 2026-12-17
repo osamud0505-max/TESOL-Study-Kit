@@ -1672,6 +1672,22 @@
    "example": "Original | Course's rewrites\nI started university one year ago. | One year ago I started university. / I have been at university for a year.\nI took the bus to the pool. | I got to the pool by bus.",
    "tip": "Try the course exercise yourself first: rewrite each sentence on paper before checking the answers.",
    "watch": "Strictly, 'I have been at university for a year' adds a meaning: that you're STILL there. 'I started university one year ago' doesn't say whether you've left. Close, but not identical. Good to discuss with advanced students."
+  },
+  {
+   "id": "speak-scene",
+   "term": "Setting the scene for speaking",
+   "module": "Teaching Speaking",
+   "emoji": "🛟",
+   "order": 105,
+   "easy": "Speaking in front of the class is scary, especially in English. Your job is to make the room feel safe for mistakes, so students keep trying.",
+   "hook": "Be a life ring 🛟, not a judge. E-R-O-P: Encourage (don't punish), Reward any effort, Open up pair talk, Pace the push (move on, come back later).",
+   "definition": "For many students, speaking aloud in front of a class is daunting even in their native language. In English the pressure is amplified, because any mistakes are out in the open in front of their peers. Even if they know the answer, they may struggle to find the courage to say it. It's down to you to create an environment where students feel safe enough to make mistakes and confident enough to keep trying when they get things wrong.",
+   "example": "Technique | In practice\nEncourage, don't punish | 'Good try! Nearly there' instead of a telling-off\nReward effort, however small | Praise a single word from a shy student\nLet students speak to each other | Pair or group talk before speaking to the whole class\nJudge how far to push | If a student is stuck, move on and give them a second try later",
+   "tip": "Knowing the answer isn't the same as having the courage to say it. Build the courage first.",
+   "watch": "",
+   "confidence": "new",
+   "source": "Teaching speaking to beginners: Setting the scene",
+   "added": "2026-12-17"
   }
  ],
  "startStats": {

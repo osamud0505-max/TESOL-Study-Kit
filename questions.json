@@ -5939,6 +5939,66 @@
     "Knowledge of the alphabet"
    ],
    "why": "You can only rewrite without changing meaning if you really understand the language."
+  },
+  {
+   "id": "sp1",
+   "note": "speak-scene",
+   "q": "A shy student quietly gives a half-right answer. What fits the course's approach best?",
+   "answer": "Praise the effort, then gently help with the rest",
+   "wrong": [
+    "Correct them loudly so everyone learns",
+    "Ignore it and ask someone else",
+    "Take away points for the mistake"
+   ],
+   "why": "Encourage rather than punish, and reward effort no matter how small."
+  },
+  {
+   "id": "sp2",
+   "note": "speak-scene",
+   "q": "You ask a student a question and they freeze. What does the course suggest?",
+   "answer": "Judge how far to push, then move on and give them another try later",
+   "wrong": [
+    "Keep waiting in silence until they answer",
+    "Tell them they don't have to speak in class any more",
+    "Ask the class to answer for them"
+   ],
+   "why": "Push only as far as the student can handle, then come back to them later."
+  },
+  {
+   "id": "sp3",
+   "note": "speak-scene",
+   "q": "Why can speaking feel **more** stressful in English than in a student's native language?",
+   "answer": "Their mistakes are out in the open in front of their classmates",
+   "wrong": [
+    "English has more sounds than every other language",
+    "Teachers always grade speaking more strictly",
+    "English sentences are always longer"
+   ],
+   "why": "The course says the pressure is amplified because mistakes happen in front of peers."
+  },
+  {
+   "id": "sp4",
+   "note": "speak-scene",
+   "q": "Which activity best matches the course's tip about giving students chances to speak?",
+   "answer": "Students practise a short dialogue in pairs before anyone speaks to the whole class",
+   "wrong": [
+    "Only the teacher speaks for the first month",
+    "Students only speak during tests",
+    "Students read silently and write answers"
+   ],
+   "why": "Speaking to each other is lower pressure than speaking in front of everyone."
+  },
+  {
+   "id": "sp5",
+   "note": "speak-scene",
+   "q": "What's the teacher's main job when setting the scene for speaking?",
+   "answer": "Create a space where students feel safe making mistakes and keep trying",
+   "wrong": [
+    "Make sure nobody ever makes a mistake",
+    "Choose only the most confident students to speak",
+    "Focus only on perfect pronunciation"
+   ],
+   "why": "Safety to make mistakes and confidence to keep trying are the two goals."
   }
  ]
 }
