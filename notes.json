@@ -1864,6 +1864,22 @@
    "example": "Stressed word (my reconstruction: the paste lost the course's bold) | Meaning\nI want to fly to Italy. (stress on I) | I'm the one who wants to, not someone else\nI WANT to fly to Italy. | I really want to, even if I can't\nI want to FLY to Italy. | By plane, not by train or car\nI want to fly to ITALY. | Italy, not somewhere else",
    "tip": "Practise by saying one sentence several times, stressing a different word each time, and have students explain the meaning.",
    "watch": "The four stressed words are my reconstruction, because the course's highlighting didn't copy across."
+  },
+  {
+   "id": "sstress-teaching",
+   "term": "Teaching sentence stress",
+   "module": "Teaching Speaking",
+   "emoji": "🎼",
+   "order": 117,
+   "easy": "At first students over-stress (too loud, angry, wrong words). Work on two things: sounding natural and stressing the right words, with placement first.",
+   "hook": "WHERE before HOW 🎼. Get the stress on the right word first; polish how it sounds later. Natural-sound tools: Spot, Drill, Rhyme, Record. Right-word tools: Swap, Sort.",
+   "definition": "When students start using sentence stress, they may seem to move further from natural speech: too much emphasis, an angry tone, an unnaturally loud voice, or stress on unnecessary words. Your challenge is to focus on two aspects: using sentence stress in a natural-sounding way, and placing it on the correct words. It might feel like you're unwinding their speaking skills, but with time and practice they'll pick it up. The most important part is placing the stresses on the right words first. Don't pay too much attention to how well they vocalise it at the start; that can be fine-tuned over time.",
+   "example": "Goal | Activity | How it works\nNatural-sounding | Stress spotting | You say a sentence several ways, stressing different words (or none). Students mark where the stress was.\nNatural-sounding | Drilling | Students echo you. Use hand or facial gestures to signal pitch or volume changes.\nNatural-sounding | Limericks and rhymes | Musical rhymes follow an internal beat and break robotic speech.\nNatural-sounding | Voice recordings | Students record themselves and listen back to notice how they speak.\nRight words | Stress swapping | One sentence ('I like eating cake') + different scenarios. Students choose the word to stress for each.\nRight words | Sentence construction (advanced) | Groups sort mixed words into content and structure piles, build sentences, and add stress.",
+   "tip": "Stress swapping scenarios for 'I like eating cake': who likes it (I), like or dislike (LIKE), what food (CAKE).",
+   "watch": "Sentence stress is often called the 'music of language', which is why limericks work.",
+   "confidence": "new",
+   "source": "Sentence stress: Teaching tips",
+   "added": "2026-12-17"
   }
  ],
  "startStats": {

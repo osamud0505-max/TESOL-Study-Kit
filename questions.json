@@ -6455,6 +6455,102 @@
     "It only affects structure words"
    ],
    "why": "The course says this stress is much stronger than the everyday stress on content words."
+  },
+  {
+   "id": "st1",
+   "note": "sstress-teaching",
+   "q": "Your students start practising sentence stress and suddenly sound angry and loud. What does the course say?",
+   "answer": "It's a common early stage, so focus on placement first and refine the sound later",
+   "wrong": [
+    "Stop teaching sentence stress",
+    "Tell them to speak in a monotone",
+    "Only let them whisper"
+   ],
+   "why": "Over-emphasis is normal at first. Correct placement matters most."
+  },
+  {
+   "id": "st2",
+   "note": "sstress-teaching",
+   "q": "What does the course say is **most important** when students first learn sentence stress?",
+   "answer": "Putting the stress on the right words",
+   "wrong": [
+    "Making the stress sound perfectly natural",
+    "Speaking as loudly as possible",
+    "Stressing every word equally"
+   ],
+   "why": "Get the placement right first. Vocalising can be fine-tuned over time."
+  },
+  {
+   "id": "st3",
+   "note": "sstress-teaching",
+   "q": "Your friend thinks you **hate** eating cake. Which word do you stress in 'I like eating cake'?",
+   "answer": "LIKE",
+   "wrong": [
+    "I",
+    "eating",
+    "cake"
+   ],
+   "why": "Stressing 'like' corrects the like/dislike confusion."
+  },
+  {
+   "id": "st4",
+   "note": "sstress-teaching",
+   "q": "Your friend thinks you like eating **biscuits**. Which word do you stress in 'I like eating cake'?",
+   "answer": "CAKE",
+   "wrong": [
+    "I",
+    "LIKE",
+    "eating"
+   ],
+   "why": "Stressing 'cake' corrects which food it is."
+  },
+  {
+   "id": "st5",
+   "note": "sstress-teaching",
+   "q": "In which activity does the course suggest using **hand or facial gestures** to show pitch or volume changes?",
+   "answer": "Drilling",
+   "wrong": [
+    "Voice recordings",
+    "Sentence construction",
+    "Stress spotting"
+   ],
+   "why": "While students echo you, gestures show how their pronunciation should change."
+  },
+  {
+   "id": "st6",
+   "note": "sstress-teaching",
+   "q": "Why do limericks and rhymes help with sentence stress?",
+   "answer": "Their internal beat helps students break robotic speech patterns",
+   "wrong": [
+    "They only use structure words",
+    "They have no stressed words",
+    "They're easier to spell"
+   ],
+   "why": "Sentence stress is the 'music of language', and rhymes have a natural beat."
+  },
+  {
+   "id": "st7",
+   "note": "sstress-teaching",
+   "q": "Students record themselves and listen back. What's the main purpose?",
+   "answer": "To become aware of how they actually sound, so they can change it",
+   "wrong": [
+    "To send the recordings to parents",
+    "To replace speaking practice in class",
+    "To test their spelling"
+   ],
+   "why": "Hearing themselves helps students match the correct stress."
+  },
+  {
+   "id": "st8",
+   "note": "sstress-teaching",
+   "q": "Which activity is for **more advanced** students, practising content vs structure words?",
+   "answer": "Sorting mixed words into content and structure piles, then building stressed sentences",
+   "wrong": [
+    "Repeating one word after the teacher",
+    "Listening to a rhyme",
+    "Recording a single word"
+   ],
+   "why": "Sentence construction is the course's advanced option."
   }
  ]
 }
