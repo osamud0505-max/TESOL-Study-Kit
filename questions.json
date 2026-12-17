@@ -7547,6 +7547,66 @@
     "Like the lesson just stopped"
    ],
    "why": "Coolers reaffirm learning and lighten the mood at the end."
+  },
+  {
+   "id": "wb1",
+   "note": "wfc-beginners",
+   "q": "You want a cooler that recaps the vocab you taught at the start of the lesson. Which game does the course specifically suggest?",
+   "answer": "Pictionary",
+   "wrong": [
+    "Alphabet words",
+    "Throw and catch",
+    "Word chain with a random topic"
+   ],
+   "why": "Drawing and guessing the words checks students really understand them."
+  },
+  {
+   "id": "wb2",
+   "note": "wfc-beginners",
+   "q": "Why does the course say **alphabet words** can be a poor filler?",
+   "answer": "It can be a little too distracting mid-lesson",
+   "wrong": [
+    "It needs expensive materials",
+    "It only works with advanced students",
+    "It takes a whole hour"
+   ],
+   "why": "It's better as a warmer to get students thinking in English."
+  },
+  {
+   "id": "wb3",
+   "note": "wfc-beginners",
+   "q": "How can you steer a **word chain** towards today's topic?",
+   "answer": "Start the chain yourself, or put key vocab on the board and praise students who use it",
+   "wrong": [
+    "Ban all words not in the textbook",
+    "Let students pick any topic",
+    "Only let the teacher speak"
+   ],
+   "why": "Both tricks guide students towards the target language."
+  },
+  {
+   "id": "wb4",
+   "note": "wfc-beginners",
+   "q": "You're teaching body parts. How could Simon Says stay productive?",
+   "answer": "Use commands with the new vocab, like 'Simon says touch your elbow'",
+   "wrong": [
+    "Only use commands in the students' first language",
+    "Never let students be Simon",
+    "Play it silently"
+   ],
+   "why": "Commands with lesson vocab turn the game into practice."
+  },
+  {
+   "id": "wb5",
+   "note": "wfc-beginners",
+   "q": "Before playing throw and catch, what does the course remind you to do?",
+   "answer": "Set rules for polite, safe behaviour",
+   "wrong": [
+    "Pick the strongest throwers",
+    "Use a heavy ball",
+    "Ban questions during the game"
+   ],
+   "why": "For example, no throwing at people's faces!"
   }
  ]
 }
