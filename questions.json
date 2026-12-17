@@ -7187,6 +7187,78 @@
     "Phonetics"
    ],
    "why": "Class context = adapting to different environments. Spicing things up = making lessons fun."
+  },
+  {
+   "id": "lpl1",
+   "note": "lessonplan-intro",
+   "q": "The course compares a lesson plan to what?",
+   "answer": "A road-map",
+   "wrong": [
+    "A dictionary",
+    "A report card",
+    "A shopping list"
+   ],
+   "why": "It guides you from the start of the class to the end."
+  },
+  {
+   "id": "lpl2",
+   "note": "lessonplan-intro",
+   "q": "Which question belongs under **aims and objectives**?",
+   "answer": "What will students know by the end that they didn't before?",
+   "wrong": [
+    "How long is the lesson?",
+    "Is this for adults or children?",
+    "Do I need a projector?"
+   ],
+   "why": "Aims = learning outcomes. The others are time, age group and resources."
+  },
+  {
+   "id": "lpl3",
+   "note": "lessonplan-intro",
+   "q": "While planning, you note: **print 20 worksheets, bring the speaker**. Which part of the plan is this?",
+   "answer": "Resource list",
+   "wrong": [
+    "Aims and objectives",
+    "Homework",
+    "Student level"
+   ],
+   "why": "Resources are what you need to prepare beforehand."
+  },
+  {
+   "id": "lpl4",
+   "note": "lessonplan-intro",
+   "q": "Lesson plans are often split into two sections. What are they?",
+   "answer": "Class context information, then a schedule",
+   "wrong": [
+    "Grammar, then vocabulary",
+    "Homework, then a test",
+    "Warm-up, then goodbye"
+   ],
+   "why": "The first part sets the context, and the second shows how the lesson unfolds."
+  },
+  {
+   "id": "lpl5",
+   "note": "lessonplan-intro",
+   "q": "Your class starts and you suddenly blank on what to do. What does the course say a lesson plan is for?",
+   "answer": "Guiding you through the class from start to finish",
+   "wrong": [
+    "Showing the school you did paperwork",
+    "Replacing the need to teach",
+    "Grading the students afterwards"
+   ],
+   "why": "Having a plan to refer to gives confidence and keeps the lesson smooth."
+  },
+  {
+   "id": "lpl6",
+   "note": "lessonplan-intro",
+   "q": "How long is a typical lesson plan, according to the course?",
+   "answer": "Often a single sheet of paper",
+   "wrong": [
+    "At least 20 pages",
+    "A full notebook per lesson",
+    "It must be a slideshow"
+   ],
+   "why": "It can take different forms, but it's often one page."
   }
  ]
 }

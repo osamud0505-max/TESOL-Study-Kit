@@ -2120,6 +2120,22 @@
    "confidence": "new",
    "source": "Preparing for lessons: Introduction",
    "added": "2026-12-17"
+  },
+  {
+   "id": "lessonplan-intro",
+   "term": "What is a lesson plan?",
+   "module": "Preparing for Lessons",
+   "emoji": "🗺️",
+   "order": 133,
+   "easy": "A lesson plan is your road-map for a class: what students will learn and how you'll lead them from start to finish. It usually fits on one page.",
+   "hook": "7 questions, 'All Learners Arrive To Study, Hopefully Ready': Aims, Level, Age, Time, Schedule, Homework, Resources.",
+   "definition": "A lesson plan is like a road-map for your lesson. It contains all the details of what students will learn and how you'll direct the class from start to finish. It's often a single sheet of paper noting what students will do and what material they'll learn, but it can take different forms depending on the teacher. A quality plan gives you confidence that you're fully prepared, and helps the lesson run smoothly. The information is often split into two sections: first the class context, then a schedule showing how the lesson will unfold.",
+   "example": "Question | It answers\nAims and objectives | What will students know by the end that they didn't before?\nStudent level | Beginner, intermediate or advanced?\nAge group | Adults, teenagers or children?\nTime required | How long is the lesson?\nSchedule | Which activities happen, and when?\nHomework | Will there be any?\nResource list | What do you need to prepare?\n\nPlan section | Contains\n1. Class context | Aims, level, age, time, resources\n2. Schedule | How the lesson unfolds, step by step",
+   "tip": "Course scenario: 55 minutes on the clock, all eyes on you. The right move is to refer to your lesson plan. It exists to guide you through the class from start to finish.",
+   "watch": "",
+   "confidence": "new",
+   "source": "Lesson plans: Introduction",
+   "added": "2026-12-17"
   }
  ],
  "startStats": {
