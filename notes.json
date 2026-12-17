@@ -2104,6 +2104,22 @@
    "example": "Type | Activity\nAcademic | Lecture or tutorial excerpt: take notes, then share what they understood (context → pre-teach vocab → listen for key ideas)\nBusiness | Dictation: one student reads a text, the other writes notes or answers questions\nBusiness | Watch a news segment on a related business topic\nBusiness | Telephone role play of a business call (e.g. a job interview), with planning time first",
    "tip": "The telephone role play is excellent listening practice because the visual element is removed.",
    "watch": ""
+  },
+  {
+   "id": "prep-intro",
+   "term": "Preparing for lessons: introduction",
+   "module": "Preparing for Lessons",
+   "emoji": "🗓️",
+   "order": 132,
+   "easy": "Now it's time to string grammar and the four skills together into a full lesson. New teachers often spend up to an hour preparing each class, and it gets quicker with practice.",
+   "hook": "1 hour of prep 🗓️ for 1 class at the start, then RECYCLE old plans to speed up. Three modules: PLAN (60-min lessons), PLACE (class context), PEP (spicing things up).",
+   "definition": "The course has covered the topics that go into lessons (grammar, sentences, tenses, punctuation) and the skills students practise (reading, writing, speaking, listening). Next is stringing them together into a cohesive lesson. A lot of preparation goes on behind the scenes. When starting out, it's common to spend up to an hour preparing each class, and it pays off. As your skills grow, you'll adapt previous lesson preparations for new topics and narrow this time down.",
+   "example": "Module | What it covers\nLesson plans | How to plan effective 60-minute lessons\nClass context | How to adapt lessons to different environments\nSpicing things up | How to make lessons fun and engaging",
+   "tip": "Keep your old lesson plans: adapting them is how prep time shrinks.",
+   "watch": "",
+   "confidence": "new",
+   "source": "Preparing for lessons: Introduction",
+   "added": "2026-12-17"
   }
  ],
  "startStats": {

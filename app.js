@@ -1,7 +1,7 @@
 "use strict";
 const MODULES = [
   ["Teaching Grammar", "#a9c4f5"], ["Teaching Vocabulary", "#a8dcc0"], ["Teaching Reading", "#f7c59f"], ["Teaching Writing", "#d6e8a4"], ["Teaching Speaking", "#b8e0f0"], ["Teaching Listening", "#d9d2f7"], ["The Four Skills", "#f9e0b0"],
-  ["Phonology & Pronunciation", "#cdb4f0"], ["Lesson Planning", "#f2dc8d"], ["Classroom Management", "#f4b6cf"],
+  ["Phonology & Pronunciation", "#cdb4f0"], ["Preparing for Lessons", "#f2dc8d"], ["Classroom Management", "#f4b6cf"],
   ["Assessment", "#f3a9a3"], ["Learner Needs", "#9fdcdc"], ["General", "#c9cbd6"]];
 const MCOL = Object.fromEntries(MODULES);
 const mcol = m => MCOL[m] || "#c9cbd6";

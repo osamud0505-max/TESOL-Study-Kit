@@ -7139,6 +7139,54 @@
     "It doesn't need any planning"
    ],
    "why": "Without faces or gestures, students depend entirely on what they hear."
+  },
+  {
+   "id": "pi1",
+   "note": "prep-intro",
+   "q": "You're a brand-new teacher. How long does the course say it's common to spend preparing each class at first?",
+   "answer": "Up to an hour",
+   "wrong": [
+    "About 5 minutes",
+    "A full day",
+    "No preparation is needed"
+   ],
+   "why": "It seems a lot, but it pays off, and it shrinks with experience."
+  },
+  {
+   "id": "pi2",
+   "note": "prep-intro",
+   "q": "How does preparation time usually get shorter, according to the course?",
+   "answer": "You adapt previous lesson preparations for new topics",
+   "wrong": [
+    "You stop planning altogether",
+    "You copy lessons from students",
+    "You teach the same lesson every day"
+   ],
+   "why": "Reusing and adapting old plans speeds things up."
+  },
+  {
+   "id": "pi3",
+   "note": "prep-intro",
+   "q": "How long are the lessons the course will teach you to plan?",
+   "answer": "60 minutes",
+   "wrong": [
+    "15 minutes",
+    "3 hours",
+    "A full school day"
+   ],
+   "why": "The lesson plans module covers effective 60-minute lessons."
+  },
+  {
+   "id": "pi4",
+   "note": "prep-intro",
+   "q": "Which module covers adapting lessons to **different environments**?",
+   "answer": "Class context",
+   "wrong": [
+    "Lesson plans",
+    "Spicing things up",
+    "Phonetics"
+   ],
+   "why": "Class context = adapting to different environments. Spicing things up = making lessons fun."
   }
  ]
 }
