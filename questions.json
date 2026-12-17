@@ -6947,6 +6947,102 @@
     "To make lessons shorter"
    ],
    "why": "Your way of speaking becomes their model."
+  },
+  {
+   "id": "lp1",
+   "note": "listen-prep",
+   "q": "What's the main purpose of a warm-up before a listening exercise?",
+   "answer": "To give students the best chance of succeeding in the listening task",
+   "wrong": [
+    "To fill time before the real lesson",
+    "To test their spelling",
+    "To replace the listening task"
+   ],
+   "why": "Warm-ups prepare students and remind them of key structures and vocab."
+  },
+  {
+   "id": "lp2",
+   "note": "listen-prep",
+   "q": "Which is a warm-up idea from the course?",
+   "answer": "Show the topic and ask students to predict what will be said",
+   "wrong": [
+    "Play the clip three times with no task",
+    "Give a grammar test on unrelated tenses",
+    "Ask students to write an essay first"
+   ],
+   "why": "Introducing context and predicting is one of the course's warm-ups."
+  },
+  {
+   "id": "lp3",
+   "note": "listen-prep",
+   "q": "Why does the course call listening one of the hardest skills?",
+   "answer": "Native speakers talk fast, in long sentences with few pauses",
+   "wrong": [
+    "English has no vowels",
+    "Students never hear English",
+    "Listening needs perfect spelling"
+   ],
+   "why": "Real speech is much harder than the teacher's clear classroom English."
+  },
+  {
+   "id": "lp4",
+   "note": "listen-audio",
+   "q": "How long should a listening clip for beginners usually be?",
+   "answer": "1–2 minutes",
+   "wrong": [
+    "10–15 minutes",
+    "A full 30-minute episode",
+    "Under 5 seconds"
+   ],
+   "why": "Short clips keep the task manageable."
+  },
+  {
+   "id": "lp5",
+   "note": "listen-audio",
+   "q": "Which accent should you choose for a beginner class's audio?",
+   "answer": "One similar to your own",
+   "wrong": [
+    "The strongest regional accent you can find",
+    "A mix of five different accents",
+    "It doesn't matter at all"
+   ],
+   "why": "A familiar accent avoids confusing beginners."
+  },
+  {
+   "id": "lp6",
+   "note": "listen-audio",
+   "q": "At least how much of the audio content should students be able to understand, according to the course?",
+   "answer": "70%",
+   "wrong": [
+    "10%",
+    "30%",
+    "100%: no new words at all"
+   ],
+   "why": "Some new language is unavoidable, but they should understand at least 70%."
+  },
+  {
+   "id": "lp7",
+   "note": "listen-audio",
+   "q": "What should you tell students before they listen?",
+   "answer": "They don't have to catch every word, just the ones relevant to the task",
+   "wrong": [
+    "They must write down every word",
+    "They'll be tested on every sentence",
+    "They can't use the pictures"
+   ],
+   "why": "Focusing on key words reduces pressure and matches real-life listening."
+  },
+  {
+   "id": "lp8",
+   "note": "listen-audio",
+   "q": "Why does the course suggest adding video to audio?",
+   "answer": "So students learn to get meaning from context",
+   "wrong": [
+    "So they don't have to listen",
+    "Because video has no accents",
+    "To make the clip longer"
+   ],
+   "why": "Visual clues help students work out what they're hearing."
   }
  ]
 }

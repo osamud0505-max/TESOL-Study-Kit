@@ -2024,6 +2024,38 @@
    "confidence": "new",
    "source": "Teaching listening to beginners: Classroom English",
    "added": "2026-12-17"
+  },
+  {
+   "module": "Teaching Listening",
+   "confidence": "new",
+   "source": "Teaching listening to beginners: Prep and practice",
+   "added": "2026-12-17",
+   "id": "listen-prep",
+   "term": "Preparing for listening",
+   "emoji": "🎧",
+   "order": 127,
+   "easy": "Beginner listening lessons are mostly practice, not theory. Always warm up first so students have the best chance of succeeding.",
+   "hook": "Warm up before the workout 🏃: PRE-TEACH words, PREDICT from context, or PLAY a vocab game. The three P's.",
+   "definition": "For basic listening skills, most activities focus on giving students as much listening practice and exposure to spoken English as possible, with little theory. Always plan a relevant warm-up before the listening exercise, to prepare students and remind them of important structures and vocabulary. Whatever you choose, it should give students the best chance of succeeding in the listening exercise. Listening is one of the hardest and most essential parts of your lessons: native speakers talk very quickly, in long sentences with few pauses, and students will later face many accents and culture-specific conventions.",
+   "example": "Warm-up | Example\nPre-teach | Learn new vocabulary from the clip\nPredict | Introduce the context, and students guess what will be said\nPlay | A game with previously learned vocab that appears in the clip",
+   "tip": "Pick a warm-up that links directly to the clip students are about to hear.",
+   "watch": "This page says you'll 'probably speak slowly', but the last page warned against unnaturally slow speech. The difference: slightly slower, clear, natural English is fine. Robotic, word-by-word slowness isn't."
+  },
+  {
+   "module": "Teaching Listening",
+   "confidence": "new",
+   "source": "Teaching listening to beginners: Prep and practice",
+   "added": "2026-12-17",
+   "id": "listen-audio",
+   "term": "Choosing audio for beginners",
+   "emoji": "📻",
+   "order": 128,
+   "easy": "Use short (1–2 minute) clips with a familiar accent, mostly known language (70%+), one simple task, and pictures or video if possible.",
+   "hook": "A-S-T-K-C-V, 'A Short Task Keeps Classes Viewing': Accent like yours, Short (1–2 min), Task (one question), Known language (70%+), Catch only key words, Visuals.",
+   "definition": "You'll speak simply to students, but not everyone will. A good way to build listening even early on is activities with audio of varying difficulty. As students start completing the tasks easily, add more complicated twists.",
+   "example": "Criterion | Details\nAccent | Similar to yours for beginners, so they're not confused\nLength | Short: 1–2 minutes is usually enough\nTask | Simple, to focus their listening, e.g. answer one question about the content\nKnown language | Mostly grammar and vocab they know. Some new words are unavoidable, but they should understand at least 70%.\nNot every word | Students only need to catch the words relevant to the task\nVisuals | Video helps them get meaning from context: 1990s TV comedies (fairly simple dialogue) or short YouTube videos",
+   "tip": "Tell students before the clip that they don't need to understand every word.",
+   "watch": "Research on comprehension (e.g. Paul Nation) suggests learners need to know most of the words, around 90–95%, to follow comfortably. 70% of the content is a minimum; aim higher for beginners.\nSitcoms can be fast and full of cultural jokes, so pick clips carefully."
   }
  ],
  "startStats": {
