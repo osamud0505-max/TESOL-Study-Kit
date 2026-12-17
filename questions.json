@@ -6095,6 +6095,102 @@
     "It needs expensive materials"
    ],
    "why": "That's why you mix in games like similar pairs and telephone."
+  },
+  {
+   "id": "in1",
+   "note": "speak-intonation-patterns",
+   "q": "What intonation does **Where are you from?** usually take?",
+   "answer": "Falling ↘",
+   "wrong": [
+    "Rising ↗",
+    "Completely flat ➔",
+    "Rising, then falling, then rising"
+   ],
+   "why": "Questions starting with a wh- word often fall."
+  },
+  {
+   "id": "in2",
+   "note": "speak-intonation-patterns",
+   "q": "What intonation does **Is it raining?** usually take?",
+   "answer": "Rising ↗",
+   "wrong": [
+    "Falling ↘",
+    "Completely flat ➔",
+    "It doesn't matter for this question"
+   ],
+   "why": "Yes/no questions often rise."
+  },
+  {
+   "id": "in3",
+   "note": "speak-intonation-patterns",
+   "q": "Your friend says **You passed the exam? ↗** with a rising tone. What does it most likely show?",
+   "answer": "Surprise or disbelief",
+   "wrong": [
+    "Total certainty",
+    "Boredom",
+    "A command"
+   ],
+   "why": "Turning a statement into a rising question signals surprise, like 'She wants mint ice cream? ↗'."
+  },
+  {
+   "id": "in4",
+   "note": "speak-intonation-patterns",
+   "q": "In normal English, how does a plain statement like **I live in Toronto** usually end?",
+   "answer": "It falls at the end (the course calls this flat)",
+   "wrong": [
+    "It rises at the end",
+    "It goes up and down on every word",
+    "It has no pitch at all"
+   ],
+   "why": "Standard pronunciation references describe a fall at the end of statements. The course labels it 'flat', but a truly flat tone sounds bored or unfinished."
+  },
+  {
+   "id": "in5",
+   "note": "speak-intonation-teaching",
+   "q": "Why does the course suggest practising intonation with one-word answers like 'yes' and 'no' first?",
+   "answer": "Short answers are easier to control and easier to judge in others",
+   "wrong": [
+    "They have no intonation",
+    "They're the only words with rising tones",
+    "Students already know every intonation rule"
+   ],
+   "why": "Less to say and less to listen to makes the tone easier to hear and produce."
+  },
+  {
+   "id": "in6",
+   "note": "speak-intonation-teaching",
+   "q": "Which drill follows the course's **backwards** method for 'Do you like tea?'",
+   "answer": "Tea? → like tea? → you like tea? → Do you like tea?",
+   "wrong": [
+    "Do → Do you → Do you like → Do you like tea?",
+    "Do you like tea? said five times quickly",
+    "Tea → coffee → juice → water"
+   ],
+   "why": "Start with the last word and its correct tune, then add words in front of it."
+  },
+  {
+   "id": "in7",
+   "note": "speak-intonation-teaching",
+   "q": "A beginner exaggerates their rising intonation so it sounds a bit odd. What does the course say?",
+   "answer": "Don't worry: it becomes more natural with confidence",
+   "wrong": [
+    "Stop them immediately so they don't learn bad habits",
+    "Ban rising intonation until they're advanced",
+    "Tell them to speak in a flat tone instead"
+   ],
+   "why": "Exaggeration is a normal early stage."
+  },
+  {
+   "id": "in8",
+   "note": "speak-intonation",
+   "q": "According to the course, what happens to non-native speakers who don't understand intonation?",
+   "answer": "They sound a bit robotic and miss the emotion behind what they hear",
+   "wrong": [
+    "They can't pronounce any consonants",
+    "They speak too quickly",
+    "They only understand written English"
+   ],
+   "why": "Intonation carries mood and context, so missing it affects both speaking and listening."
   }
  ]
 }
