@@ -6719,6 +6719,54 @@
     "Nobody has ever tried it"
    ],
    "why": "Teachers disagree on whether the benefits outweigh the extra load."
+  },
+  {
+   "id": "ip1",
+   "note": "phonetics-ipa",
+   "q": "In the IPA, what does the mark **ˈ** show?",
+   "answer": "The next syllable carries the main stress",
+   "wrong": [
+    "The vowel is long",
+    "The letter is silent",
+    "The word is a question"
+   ],
+   "why": "ˈ goes just before the stressed syllable: /təˈmɑːtəʊ/ = to-MA-to."
+  },
+  {
+   "id": "ip2",
+   "note": "phonetics-ipa",
+   "q": "In /təˈmɑːtəʊ/, what does the symbol **ː** after ɑ tell you?",
+   "answer": "The vowel is long",
+   "wrong": [
+    "The vowel is silent",
+    "The syllable is stressed",
+    "The word is American"
+   ],
+   "why": "ː lengthens the vowel before it."
+  },
+  {
+   "id": "ip3",
+   "note": "phonetics-ipa",
+   "q": "What's the main difference between UK /təˈmɑːtəʊ/ and US /təˈmeɪtoʊ/ in the middle syllable?",
+   "answer": "UK has an 'ah' vowel (ɑː), US has an 'ay' vowel (eɪ)",
+   "wrong": [
+    "The stress moves to the first syllable in the US",
+    "The UK drops the 't' sounds",
+    "There's no difference"
+   ],
+   "why": "Both stress the middle syllable, but the vowel changes: 'mah' vs 'may'."
+  },
+  {
+   "id": "ip4",
+   "note": "phonetics-ipa",
+   "q": "What's the purpose of the IPA, according to the course?",
+   "answer": "A more scientific way to show how words are pronounced",
+   "wrong": [
+    "A new way to spell English words",
+    "A list of grammar rules",
+    "A reading scheme for children"
+   ],
+   "why": "Each symbol stands for one sound, whatever the spelling."
   }
  ]
 }

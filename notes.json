@@ -1960,6 +1960,22 @@
    "confidence": "new",
    "source": "Phonetics: Introduction",
    "added": "2026-12-17"
+  },
+  {
+   "id": "phonetics-ipa",
+   "term": "International Phonetic Alphabet (IPA)",
+   "module": "Teaching Speaking",
+   "emoji": "🔤",
+   "order": 123,
+   "easy": "The IPA is a set of special symbols, one for each sound, that shows exactly how a word is pronounced, whatever its spelling.",
+   "hook": "IPA = Instructions for Pronouncing Anything 🔤. One symbol = one sound, always. Spot the stress mark ˈ: it sits just BEFORE the stressed syllable.",
+   "definition": "The International Phonetic Alphabet uses a set of unique letters for a more scientific way to show how written words are pronounced. It can be confusing for students and teachers alike, and to use it you first need to learn the different parts of the phonetic alphabet (the IPA chart).\n✏️ Correct version: the US transcription in the course has an extra secondary-stress mark. Dictionaries give US 'tomato' as /təˈmeɪtoʊ/ (Cambridge marks the flapped t: /təˈmeɪ.t̬oʊ/), with no ˌ before the last syllable. Also, the chart comes from the International Phonetic Association (not 'Phonetics').",
+   "example": "Word | IPA\ntomato (UK) | /təˈmɑːtəʊ/\ntomato (US) | /təˈmeɪtoʊ/ (course: təˈmeɪˌtoʊ)\n\nSymbol | Meaning\nˈ | main stress on the next syllable\nˌ | secondary (weaker) stress\nː | long vowel\nə | schwa, the weak 'uh' sound",
+   "tip": "Resources for further study: internationalphoneticassociation.org/content/full-ipa-chart · tophonetics.com (turns text into IPA) · ipa.typeit.org (type IPA symbols)",
+   "watch": "UK and US tomato differ in the middle vowel: /ɑː/ ('mah') vs /eɪ/ ('may'), and in the last vowel: /əʊ/ vs /oʊ/.",
+   "confidence": "new",
+   "source": "Phonetics: International Phonetic Alphabet (IPA)",
+   "added": "2026-12-17"
   }
  ],
  "startStats": {
