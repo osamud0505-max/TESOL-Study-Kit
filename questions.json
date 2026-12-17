@@ -5999,6 +5999,102 @@
     "Focus only on perfect pronunciation"
    ],
    "why": "Safety to make mistakes and confidence to keep trying are the two goals."
+  },
+  {
+   "id": "dr1",
+   "note": "speak-drilling",
+   "q": "In the course's drilling routine, what comes **right after** the whole class echoes the word?",
+   "answer": "Praise the class and say the word again, emphasising the correct pronunciation",
+   "wrong": [
+    "Pick individual students to try it",
+    "Show the picture for the first time",
+    "Move on to a new word straight away"
+   ],
+   "why": "Order: show and say → class echoes → praise and repeat → individuals → praise and correct."
+  },
+  {
+   "id": "dr2",
+   "note": "speak-drilling",
+   "q": "Why drill the whole class **before** asking individuals?",
+   "answer": "It creates a safe space to try without fear of embarrassment",
+   "wrong": [
+    "It's faster than individual drilling",
+    "Individuals never need practice",
+    "It lets the teacher skip modelling"
+   ],
+   "why": "Repeating together means nobody is singled out. Individual drilling comes later to fine-tune."
+  },
+  {
+   "id": "dr3",
+   "note": "speak-drilling",
+   "q": "Why does the course pair the spoken word with a picture?",
+   "answer": "The picture helps bind the word to students' memory",
+   "wrong": [
+    "It replaces the need to say the word",
+    "It's only there to decorate the board",
+    "It shows how to spell the word"
+   ],
+   "why": "Seeing and hearing together makes the word more memorable."
+  },
+  {
+   "id": "dr4",
+   "note": "speak-drilling",
+   "q": "During individual drilling, a student mispronounces 'umbrella'. What does the course say to do?",
+   "answer": "Praise the attempt, emphasise the correct pronunciation and have them repeat it",
+   "wrong": [
+    "Move straight to the next student",
+    "Tell the class it was wrong",
+    "Spell the word on the board instead"
+   ],
+   "why": "Every attempt gets praise, then a correct model and another try."
+  },
+  {
+   "id": "dr5",
+   "note": "speak-pron-games",
+   "q": "Which word pair would work best in a **similar pairs** activity?",
+   "answer": "bed / bad",
+   "wrong": [
+    "cat / dog",
+    "happy / sad",
+    "bed / bedroom"
+   ],
+   "why": "Bed and bad differ by one vowel sound, like ship and sheep. The others are completely different words or add a whole syllable."
+  },
+  {
+   "id": "dr6",
+   "note": "speak-pron-games",
+   "q": "While students play similar pairs, what should the teacher be doing?",
+   "answer": "Moving around the class, listening carefully for difficulties",
+   "wrong": [
+    "Marking homework at the desk",
+    "Reading out the words for every pair",
+    "Leaving the room so students relax"
+   ],
+   "why": "Pairs correct each other, but you still need to listen to catch problems."
+  },
+  {
+   "id": "dr7",
+   "note": "speak-pron-games",
+   "q": "In the telephone game, when does the class get **extra** praise?",
+   "answer": "When the message is still accurate at the end of the circle",
+   "wrong": [
+    "When the message changes the most",
+    "When the fastest student finishes",
+    "When nobody speaks"
+   ],
+   "why": "An accurate message means everyone pronounced (and heard) it clearly."
+  },
+  {
+   "id": "dr8",
+   "note": "speak-pron-games",
+   "q": "What's the main drawback of drilling, according to the course?",
+   "answer": "It can quickly become boring",
+   "wrong": [
+    "It doesn't help pronunciation",
+    "It only works with adults",
+    "It needs expensive materials"
+   ],
+   "why": "That's why you mix in games like similar pairs and telephone."
   }
  ]
 }

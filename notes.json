@@ -1688,6 +1688,38 @@
    "confidence": "new",
    "source": "Teaching speaking to beginners: Setting the scene",
    "added": "2026-12-17"
+  },
+  {
+   "module": "Teaching Speaking",
+   "confidence": "new",
+   "source": "Teaching speaking to beginners: Pronunciation",
+   "added": "2026-12-17",
+   "id": "speak-drilling",
+   "term": "Drilling pronunciation",
+   "emoji": "🔁",
+   "order": 106,
+   "easy": "Drilling means you say a word and the class repeats it: first all together, then one by one, with praise and gentle correction.",
+   "hook": "SHOW → SAY → ALL → ONE 🔁. Show the picture, Say the word, ALL repeat (safe), then ONE by one (fine-tune). Praise at every step.",
+   "definition": "Pronunciation is the first building block of speaking. Students need lots of practice with sounds and words, repeating and improving until they're accurate. One of the main ways to introduce pronunciation is drilling: you say a word, phrase or sound, and the class repeats it back. Modelling it yourself shows the correct pronunciation, and the picture helps bind the word to their memory. Having them repeat it lets you judge and correct their pronunciation. Drilling the whole class first creates a safe environment with no fear of embarrassment. Individual drilling then fine-tunes each student's pronunciation.",
+   "example": "Step | What you do\n1 | Show a picture of an umbrella and say 'Umbrella'\n2 | Elicit: the class echoes it back together\n3 | Praise the class and say the word again, emphasising the correct pronunciation\n4 | Pick individual students to try it\n5 | Praise all attempts. If there's a mistake, emphasise the correct pronunciation and have the student repeat it",
+   "tip": "Drilling the whole class first is the safety net. Individuals come after.",
+   "watch": "Teachers call whole-class repetition 'choral drilling' and one-by-one repetition 'individual drilling'."
+  },
+  {
+   "module": "Teaching Speaking",
+   "confidence": "new",
+   "source": "Teaching speaking to beginners: Pronunciation",
+   "added": "2026-12-17",
+   "id": "speak-pron-games",
+   "term": "Pronunciation games: similar pairs and telephone",
+   "emoji": "📞",
+   "order": 107,
+   "easy": "Drilling can get boring, so mix in games: 'similar pairs' (guess which of two close words your partner said) and 'telephone' (whisper a message around a circle).",
+   "hook": "SHIP or SHEEP? 🐑 One tiny sound changes the word. Then pass the whisper 📞: if the message survives the circle, everyone's pronunciation passed.",
+   "definition": "Drilling is great for vocab and pronunciation, but it can quickly become boring, so mix in other activities. Once students grasp basic pronunciation, you can move on to more advanced speaking skills that help them sound more natural.",
+   "example": "Game | How it works\nSimilar pairs | In pairs, students take turns reading one word from a card of similar-sounding words. The partner guesses which one was said. Ship or sheep? Big or dig? Sad or sat?\nTelephone | Students sit in a circle. Give one student a message to whisper to the next, and so on around the circle. The last student says it out loud. Extra praise if it's still accurate.",
+   "tip": "During similar pairs, move around the class and listen carefully to spot any difficulties.",
+   "watch": "Teachers usually call 'similar pairs' minimal pairs: two words that differ by just one sound (ship/sheep = the vowel, big/dig = the first sound, sad/sat = the last sound)."
   }
  ],
  "startStats": {
