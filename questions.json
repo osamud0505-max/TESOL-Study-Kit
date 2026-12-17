@@ -6371,6 +6371,90 @@
     "Never needing a dictionary"
    ],
    "why": "Understanding stress patterns helps students guess how unfamiliar written words should sound."
+  },
+  {
+   "id": "ss1",
+   "note": "sstress-content",
+   "q": "In normal speech, which words in **She bought a new phone yesterday** are usually stressed?",
+   "answer": "bought, new, phone, yesterday",
+   "wrong": [
+    "She, a",
+    "She, bought, a",
+    "a, new, yesterday"
+   ],
+   "why": "Verb, adjective, noun and adverb are content words. 'She' and 'a' are structure words."
+  },
+  {
+   "id": "ss2",
+   "note": "sstress-content",
+   "q": "Which of these is a **structure word**, usually unstressed?",
+   "answer": "the",
+   "wrong": [
+    "quickly",
+    "garden",
+    "can't"
+   ],
+   "why": "Articles are structure words. 'Quickly' (adverb), 'garden' (noun) and 'can't' (negative auxiliary) are content words."
+  },
+  {
+   "id": "ss3",
+   "note": "sstress-content",
+   "q": "Which small word is usually **stressed**, because it's a content word?",
+   "answer": "don't",
+   "wrong": [
+    "a",
+    "to",
+    "of"
+   ],
+   "why": "Negative auxiliaries like don't and can't carry key meaning, so they're stressed."
+  },
+  {
+   "id": "ss4",
+   "note": "sstress-content",
+   "q": "How does sentence stress help students' **listening**, according to the course?",
+   "answer": "They can pick up meaning from the key words without understanding every word",
+   "wrong": [
+    "They can hear every structure word clearly",
+    "They no longer need vocabulary",
+    "They can understand any accent instantly"
+   ],
+   "why": "Stressed content words carry the meaning, so they're the ones to listen for."
+  },
+  {
+   "id": "ss5",
+   "note": "sstress-meaning",
+   "q": "Someone says: **We're meeting on FRIDAY.** What does the strong stress most likely show?",
+   "answer": "The day matters: it's Friday, not another day",
+   "wrong": [
+    "The speaker is asking a question",
+    "The speaker is unsure who's meeting",
+    "Nothing: every word is stressed equally"
+   ],
+   "why": "Meaning-changing stress highlights the key or contrasting information."
+  },
+  {
+   "id": "ss6",
+   "note": "sstress-meaning",
+   "q": "**I didn't say she STOLE the money.** What is the speaker suggesting?",
+   "answer": "She did something else with it, like borrowing it",
+   "wrong": [
+    "Someone else said it",
+    "She stole something other than money",
+    "I said it, just not out loud"
+   ],
+   "why": "Stressing 'stole' contrasts that action with another one."
+  },
+  {
+   "id": "ss7",
+   "note": "sstress-meaning",
+   "q": "How does meaning-changing stress compare with normal content-word stress?",
+   "answer": "It's much stronger and has more influence over the sentence",
+   "wrong": [
+    "It's weaker and easy to miss",
+    "It's exactly the same",
+    "It only affects structure words"
+   ],
+   "why": "The course says this stress is much stronger than the everyday stress on content words."
   }
  ]
 }

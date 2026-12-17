@@ -1832,6 +1832,38 @@
    "confidence": "new",
    "source": "Word stress: Teaching tips",
    "added": "2026-12-17"
+  },
+  {
+   "module": "Teaching Speaking",
+   "confidence": "new",
+   "source": "Sentence stress: Introduction",
+   "added": "2026-12-17",
+   "id": "sstress-content",
+   "term": "Sentence stress: content vs structure words",
+   "emoji": "📢",
+   "order": 115,
+   "easy": "In a sentence, we stress the meaning words (nouns, verbs, adjectives, adverbs, negatives like 'can't') and say the little grammar words quietly.",
+   "hook": "Telegram test 📢: keep only the words you'd pay for in a telegram ('WANT BUY CAR'). Those are the content words, and they get the stress.",
+   "definition": "Native speakers stress certain parts of sentences, not just words. Word stress is for pronunciation; sentence stress shows which parts of a sentence are most important. It helps students in two ways: they can emphasise meaning when speaking, and they can listen better by picking up meaning from key words without understanding every word. Words split into content words and structure words. Content words carry most of the meaning and are usually stressed: nouns, verbs, adjectives, adverbs and negative auxiliaries. Structure words give the sentence its grammar and are usually unstressed. They're small words that could be left out without harming the listener's understanding much. This stress happens without thinking.",
+   "example": "Sentence | Stressed (content) | Unstressed (structure)\nI want to buy a car. | want, buy, car | I, to, a\n\nUsually content (stressed) | Usually structure (unstressed)\nnouns, main verbs, adjectives, adverbs, negative auxiliaries (can't, don't, isn't) | pronouns, articles (a, the), prepositions (to, in), auxiliaries (is, can, do), conjunctions (and, but)",
+   "tip": "Point out that listeners can follow the meaning from the stressed words alone. That's a big confidence boost for listening.",
+   "watch": "Structure words can be stressed when the speaker wants to highlight them ('It's on the table, not UNDER it'). That's the meaning-changing stress on the next card."
+  },
+  {
+   "module": "Teaching Speaking",
+   "confidence": "new",
+   "source": "Sentence stress: Introduction",
+   "added": "2026-12-17",
+   "id": "sstress-meaning",
+   "term": "Sentence stress that changes meaning",
+   "emoji": "🎯",
+   "order": 116,
+   "easy": "Putting extra-strong stress on one word changes what the sentence really means, usually by contrasting it with something else.",
+   "hook": "Spotlight 🎯: the word in the spotlight is the one you're correcting or contrasting. 'I want to fly to ITALY' = not Spain.",
+   "definition": "Sentence stress can also change a sentence's meaning. Depending on their intention, speakers automatically stress the most important word. Learning to listen for this helps students understand what's really being said and how to respond. This kind of stress is much stronger than the normal stress on content words, and has much more influence over the sentence.",
+   "example": "Stressed word (my reconstruction: the paste lost the course's bold) | Meaning\nI want to fly to Italy. (stress on I) | I'm the one who wants to, not someone else\nI WANT to fly to Italy. | I really want to, even if I can't\nI want to FLY to Italy. | By plane, not by train or car\nI want to fly to ITALY. | Italy, not somewhere else",
+   "tip": "Practise by saying one sentence several times, stressing a different word each time, and have students explain the meaning.",
+   "watch": "The four stressed words are my reconstruction, because the course's highlighting didn't copy across."
   }
  ],
  "startStats": {
