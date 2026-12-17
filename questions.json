@@ -7451,6 +7451,102 @@
     "Only one activity per lesson"
    ],
    "why": "You don't know the gaps until the first test, so you must adapt."
+  },
+  {
+   "id": "tb1",
+   "note": "method-tbl",
+   "q": "In TBL, what decides which language the teacher teaches?",
+   "answer": "The problems and mistakes that come up during the task",
+   "wrong": [
+    "A fixed list chosen before class",
+    "The textbook's next chapter",
+    "Whatever the teacher presented first"
+   ],
+   "why": "TBL lets the task reveal what students need."
+  },
+  {
+   "id": "tb2",
+   "note": "method-tbl",
+   "q": "What happens in the **Report** stage of a TBL lesson?",
+   "answer": "Students plan and present what was easy, hard or confusing about the task",
+   "wrong": [
+    "The teacher gives a grammar lecture",
+    "Students take a written exam",
+    "Students do the task a second time silently"
+   ],
+   "why": "Reporting helps students analyse their learning and shows the teacher the problem areas."
+  },
+  {
+   "id": "tb3",
+   "note": "method-tbl",
+   "q": "Your students role-play buying clothes in a shop using any English they know. This is the main stage of which method?",
+   "answer": "TBL",
+   "wrong": [
+    "PPP",
+    "TTT",
+    "Drilling"
+   ],
+   "why": "A real-life task with a clear goal, done first, is TBL."
+  },
+  {
+   "id": "tb4",
+   "note": "method-tbl",
+   "q": "What level does the **course** say students should be before using TBL?",
+   "answer": "Intermediate or above",
+   "wrong": [
+    "Complete beginners only",
+    "Children under 6",
+    "Native speakers only"
+   ],
+   "why": "The course says TBL is very context-heavy. (Some experts, like Willis, think beginners can manage simple tasks too.)"
+  },
+  {
+   "id": "tb5",
+   "note": "method-tbl",
+   "q": "What does TBL require from the teacher, according to the course?",
+   "answer": "Planning practice activities on the fly during the lesson",
+   "wrong": [
+    "Writing every activity weeks in advance",
+    "Never correcting students",
+    "Presenting all grammar before the task"
+   ],
+   "why": "The practice stage depends on what went wrong in the task."
+  },
+  {
+   "id": "wf1",
+   "note": "wfc-intro",
+   "q": "You finish an activity with 5 minutes to spare. What kind of activity do you need?",
+   "answer": "A filler",
+   "wrong": [
+    "A warmer",
+    "A cooler",
+    "A test"
+   ],
+   "why": "Fillers are quick, low-prep games for leftover time."
+  },
+  {
+   "id": "wf2",
+   "note": "wfc-intro",
+   "q": "Which is a purpose of a **warmer**?",
+   "answer": "Breaking the ice and getting students using English without fear",
+   "wrong": [
+    "Reviewing the lesson at the very end",
+    "Testing students for a grade",
+    "Filling leftover time in the middle"
+   ],
+   "why": "Warmers come at the start, relax students, review and introduce the theme."
+  },
+  {
+   "id": "wf3",
+   "note": "wfc-intro",
+   "q": "What should a good **cooler** leave students feeling?",
+   "answer": "Happy and upbeat, feeling they learned and had fun",
+   "wrong": [
+    "Tired and confused",
+    "Worried about a test",
+    "Like the lesson just stopped"
+   ],
+   "why": "Coolers reaffirm learning and lighten the mood at the end."
   }
  ]
 }

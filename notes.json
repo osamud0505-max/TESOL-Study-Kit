@@ -2165,9 +2165,9 @@
    "easy": "Three common frameworks for planning a lesson: PPP (Presentation, Practice, Production), TTT (Test, Teach, Test) and TBL (Task-Based Learning).",
    "hook": "PPP = I show, we practise, you use it. TTT = try, teach, try again. TBL = the task comes first 🧭.",
    "definition": "Presenting new information and having students remember it within an hour is a challenge, so several lesson planning methodologies have been developed. The course examines three. The example facial-features plan uses PPP: it first introduces new language, then gives students ways to practise it. The next pages show each method with an example plan on the same topic, so you can compare how one lesson can be taught different ways.",
-   "example": "Method | Stands for\nPPP | Presentation, Practice, Production\nTTT | Test, Teach, Test\nTBL | Task-Based Learning",
+   "example": "Method | Stands for | Starts with | Best for\nPPP | Presentation, Practice, Production | Teacher presents new language | Any level (can bore advanced classes)\nTTT | Test, Teach, Test | A test of what students know | Classes that may know some of it; needs a flexible teacher\nTBL | Task-Based Learning | A real-life task | Intermediate and above (course view)",
    "tip": "Study each approach and think about how you'd apply it to other topics.",
-   "watch": "Details of TTT and TBL come on the next pages."
+   "watch": ""
   },
   {
    "module": "Preparing for Lessons",
@@ -2200,6 +2200,38 @@
    "example": "Stage | Time | Activity (present simple routines)\nWarm-up | 10 min | Pairs name objects in a picture of a room (review TV, food, homework…)\nTest | 10 min | Order 6 pictures and prepare a story about daily activities; groups present to each other\nTeach | 15 min | Point out gaps; teach the structures needed; a game to practise new or forgotten language\nTest | 20 min | Role play: organise a partner's daily schedule to see if they can attend an appointment; watch whether language has improved",
    "tip": "Same topic as the PPP example, so you can compare the two methods side by side.",
    "watch": "TTT suits classes that may already know some of the language: you don't waste time presenting what they know."
+  },
+  {
+   "module": "Preparing for Lessons",
+   "confidence": "new",
+   "added": "2026-12-17",
+   "id": "method-tbl",
+   "term": "TBL: Task-Based Learning",
+   "emoji": "🛒",
+   "order": 138,
+   "source": "TBL – Task-based Learning",
+   "easy": "In TBL, students do a real-life task first (like shopping in a role play) using any English they know. Their problems then decide what you teach.",
+   "hook": "TASK FIRST, teach after 🛒: Pre-task (wake up the vocab) → Task (do it) → Report (what was hard?) → Practice (fix the hard bits).",
+   "definition": "In TBL, students get a task with a clear goal, like a role play buying something in a shop. How the activity unfolds shapes what's taught: as students experiment with the language they know, their limits and mistakes show up, and you then teach new language that helps them complete the task more easily and accurately. Stages: Pre-task activity (quick reminder of vocab), Task (groups work towards the goal using any useful English), Report (students plan and present a report on issues and problems), Practice (the teacher designs an activity on the language the class struggled with). Students must be flexible with language, and the teacher must plan activities on the fly. It's very context-heavy and often based on real-life tasks, so the course says students should be intermediate or above.",
+   "example": "Stage | Time | Activity (present simple routines)\nWarm-up / pre-task | 10 min | Pairs name objects in a picture of a room\nTask | 15 min | Groups order six pictures into a story of characters' routines and prepare to tell it to another group\nReport | 10 min | Groups report what they understood, what was easy or hard, and present it. Students analyse their own learning; the teacher spots problem areas\nPractice | 20 min | A game or activity targeting the difficulties from the task",
+   "tip": "Compare: PPP teaches first, TTT tests first, TBL does a real task first.",
+   "watch": "The standard TBL model (Jane Willis, 1996) has three phases: Pre-task → Task cycle (task, planning, report) → Language focus (analysis + practice). The course skips the 'analysis' step, where students look closely at useful language, often from a recording or text of the task.\nThe course says intermediate and above. Willis argues TBL can work with beginners too, using simple tasks, so treat the level rule as the course's view, not a fixed rule."
+  },
+  {
+   "module": "Preparing for Lessons",
+   "confidence": "new",
+   "added": "2026-12-17",
+   "id": "wfc-intro",
+   "term": "Warmers, fillers and coolers",
+   "emoji": "🌡️",
+   "order": 139,
+   "source": "Warmers, fillers, and coolers: Introduction",
+   "easy": "Short activities for the start (warmers), spare minutes (fillers) and end (coolers) of a lesson.",
+   "hook": "Lesson thermometer 🌡️: WARM up at the start ☀️, FILL the gaps ⌛, COOL down at the end 🧊.",
+   "definition": "Warmers, fillers and coolers are short activities added to lesson plans to help move between stages productively. Warmers: quick activities or games at the start to get students moving and using English. They break the ice, help students relax and talk without fear of mistakes, remind them of previous material, and can introduce the lesson's vocabulary or themes. Fillers: when you're new or have a new class, you may get timing wrong and have five minutes left after an activity. Fillers are quick, easy language games that get students talking and having fun, with little preparation. Coolers: quick activities at the end that reaffirm the lesson's learning and lighten the mood, so students leave happy and upbeat.",
+   "example": "Type | When | Purpose\nWarmer ☀️ | Start | Break the ice, relax, review, introduce the theme\nFiller ⌛ | Spare time | Quick, low-prep language game to fill leftover minutes\nCooler 🧊 | End | Reaffirm learning, lighten the mood, leave on a high",
+   "tip": "Keep a few low-prep fillers ready in every lesson plan, especially with a new class.",
+   "watch": ""
   }
  ],
  "startStats": {
