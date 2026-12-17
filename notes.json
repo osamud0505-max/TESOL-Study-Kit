@@ -1976,6 +1976,22 @@
    "confidence": "new",
    "source": "Phonetics: International Phonetic Alphabet (IPA)",
    "added": "2026-12-17"
+  },
+  {
+   "id": "phonetics-uses",
+   "term": "Phonetics: uses and problems",
+   "module": "Teaching Speaking",
+   "emoji": "⚖️",
+   "order": 124,
+   "easy": "Phonetics can help with sounds students don't have in their language and with English's odd spellings. But it has problems: exceptions, 'false reading' and less benefit for ESL learners.",
+   "hook": "2 PROS, 3 CONS ⚖️. Pros: NEW sounds, ODD spellings. Cons: EXCEPTIONS, FALSE reading (decode but don't understand), NO spoken bank to link to.",
+   "definition": "Why teach phonetics? English sounds can be very different from other languages. Students may keep struggling with sounds that don't exist in their native language, so they can't hear or copy them on their own. English spelling also doesn't always match pronunciation, and pronunciation varies across the English-speaking world. Phonetics can help students decode written words on their own, and may improve spelling as they learn which letters go with which sounds. Problems: 1) Exceptions. English rules have countless exceptions, so students can't tell from a new word whether it follows the rule, which leads to mistakes and frustration. 2) No context. Students may decode new words without understanding their meaning or use. This is 'false reading'. 3) Less useful for ESL. Native speakers use these systems to link words they already say to their written form, but ESL students learn speaking and writing at the same time, so they have fewer spoken words to link to.\n✏️ Correct version: much of this page is really about phonics (spelling-to-sound rules), not phonetics/IPA. The IPA has one symbol per sound with no exceptions; the exceptions are in English spelling. Decoding written words, 'false reading' and linking spoken words to their written form are usually discussed as phonics issues. For your course quiz, answer as the course says.",
+   "example": "Pros | Cons\nHelps with sounds missing from students' first language | Exceptions to every rule: students can't tell if a new word follows it\nEnglish spelling doesn't match pronunciation, and accents vary | False reading: decoding words without understanding them\nStudents decode words alone, and spelling may improve | Less helpful for ESL learners, who don't yet know the spoken words",
+   "tip": "Use phonetics for targeted problems, like a sound a student keeps getting wrong, not as a whole extra system.",
+   "watch": "'False reading' is also called 'barking at print': reading aloud fluently with no understanding.",
+   "confidence": "new",
+   "source": "Phonetics: Uses and problems",
+   "added": "2026-12-17"
   }
  ],
  "startStats": {

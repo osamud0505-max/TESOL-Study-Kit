@@ -6767,6 +6767,66 @@
     "A reading scheme for children"
    ],
    "why": "Each symbol stands for one sound, whatever the spelling."
+  },
+  {
+   "id": "pu1",
+   "note": "phonetics-uses",
+   "q": "A student keeps saying 'rice' when they mean 'lice'. What's the most likely reason, according to the course?",
+   "answer": "Their first language doesn't have that sound distinction, so it's hard to hear and copy",
+   "wrong": [
+    "They aren't paying attention",
+    "They have too much vocabulary",
+    "They learned British English"
+   ],
+   "why": "Sounds missing from a student's first language are hard to hear and replicate alone."
+  },
+  {
+   "id": "pu2",
+   "note": "phonetics-uses",
+   "q": "A student reads a new word aloud perfectly but has no idea what it means. What does the course call this?",
+   "answer": "False reading",
+   "wrong": [
+    "Scanning",
+    "Back-chaining",
+    "Drilling"
+   ],
+   "why": "Decoding without understanding meaning or use is 'false reading'."
+  },
+  {
+   "id": "pu3",
+   "note": "phonetics-uses",
+   "q": "Why does the course say phonetics can be **less** helpful for ESL learners than for native speakers?",
+   "answer": "ESL learners learn speaking and writing at the same time, so they have fewer spoken words to link to",
+   "wrong": [
+    "ESL learners can't see symbols",
+    "Native speakers never use phonetics",
+    "ESL learners already know every sound"
+   ],
+   "why": "Native speakers use these systems to connect words they already say to the written form."
+  },
+  {
+   "id": "pu4",
+   "note": "phonetics-uses",
+   "q": "Which is a benefit of phonetics given by the course?",
+   "answer": "Students can decode written words on their own, and spelling may improve",
+   "wrong": [
+    "Students never need to listen to a teacher",
+    "It removes all exceptions from English",
+    "It teaches grammar rules"
+   ],
+   "why": "Linking letters and sounds supports independent decoding and spelling."
+  },
+  {
+   "id": "pu5",
+   "note": "phonetics-uses",
+   "q": "Why do exceptions cause problems, according to the course?",
+   "answer": "Students can't tell from a new word whether it follows the rule",
+   "wrong": [
+    "Exceptions only exist in American English",
+    "Exceptions make words shorter",
+    "Exceptions are easy to spot"
+   ],
+   "why": "This leads to pronunciation mistakes and frustration."
   }
  ]
 }
