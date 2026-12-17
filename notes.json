@@ -2008,6 +2008,22 @@
    "confidence": "new",
    "source": "Phonetics: Final thoughts",
    "added": "2026-12-17"
+  },
+  {
+   "id": "listen-classroom-english",
+   "term": "Classroom English",
+   "module": "Teaching Listening",
+   "emoji": "👂",
+   "order": 126,
+   "easy": "Classroom English is the set of simple instructions beginners need first (Stand up, please / Get a pen). Say them clearly and simply, with gestures, but always in natural, correct English.",
+   "hook": "CLEAR, SHORT, SHOW, NATURAL 👂. Clear voice, Short sentences, Show with gestures or pictures, and keep it Natural (no slow-motion robot talk or 'you… pen… get!').",
+   "definition": "With new learners, one of the first things to teach is how to listen to you and follow your instructions, so they can engage with you and your activities. This is called 'Classroom English': the words and phrases students need to engage with your lessons. Beginners' listening is likely to be poor, so speak clearly in short, simple sentences. Back up what you say with visual cues, like pictures or gestures, to connect words with actions or items. Over time students get used to your accent, words and phrases, so monitor your own speech so they don't pick up bad habits. Speaking unnaturally slowly or in 'broken English' makes you easier to understand now, but hinders them in the long run, and you'll have to work twice as hard to undo it.",
+   "example": "Phrase | Visual cue\nPlease / Thank you | Smile, open hand\nStand up, please | Raise your hands upwards\nSit down, please | Lower your hands\nGet a… (pen, book, pencil) | Mime picking something up, or show the item",
+   "tip": "Use the same phrases every lesson so students learn to recognise them.",
+   "watch": "Simple isn't the same as broken. 'Get a pen, please' is short and correct. 'You get pen' is broken English. Speak a little more clearly and with pauses, but not unnaturally slowly.",
+   "confidence": "new",
+   "source": "Teaching listening to beginners: Classroom English",
+   "added": "2026-12-17"
   }
  ],
  "startStats": {

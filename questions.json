@@ -6887,6 +6887,66 @@
     "Teach phonetics and phonics as the same thing"
    ],
    "why": "Most authorities recommend other pronunciation techniques before phonetics."
+  },
+  {
+   "id": "ce1",
+   "note": "listen-classroom-english",
+   "q": "Which of these is a typical **Classroom English** phrase?",
+   "answer": "Open your books, please.",
+   "wrong": [
+    "I'd like a return ticket to Leeds.",
+    "Once upon a time, there was a king.",
+    "The meeting has been postponed."
+   ],
+   "why": "Classroom English is the instructions students need to take part in your lessons."
+  },
+  {
+   "id": "ce2",
+   "note": "listen-classroom-english",
+   "q": "You say **Stand up, please** to brand-new beginners. What does the course suggest adding?",
+   "answer": "A gesture, like raising your hands upwards",
+   "wrong": [
+    "A written grammar rule",
+    "A translation into their first language",
+    "Nothing: just repeat it louder"
+   ],
+   "why": "Visual cues connect the words to the action."
+  },
+  {
+   "id": "ce3",
+   "note": "listen-classroom-english",
+   "q": "A teacher says **You… pen… get… now!** to make it easier for beginners. What's the problem?",
+   "answer": "Students may pick up broken English, which is hard to undo later",
+   "wrong": [
+    "It's too formal",
+    "It uses too many gestures",
+    "There's no problem: it's the course's recommended style"
+   ],
+   "why": "Broken English helps now but hinders students in the long run."
+  },
+  {
+   "id": "ce4",
+   "note": "listen-classroom-english",
+   "q": "How does the course say you should speak to beginners?",
+   "answer": "Clearly, in short, simple sentences, without slowing down unnaturally",
+   "wrong": [
+    "As fast as a native speaker in a hurry",
+    "Very slowly, one word at a time",
+    "Only in their first language"
+   ],
+   "why": "Short and clear helps beginners. Unnaturally slow speech is a bad habit."
+  },
+  {
+   "id": "ce5",
+   "note": "listen-classroom-english",
+   "q": "Why does the course say you should monitor your own speech?",
+   "answer": "Students get used to your accent and phrases and can copy your habits",
+   "wrong": [
+    "So you can grade yourself",
+    "Because students never listen to the teacher",
+    "To make lessons shorter"
+   ],
+   "why": "Your way of speaking becomes their model."
   }
  ]
 }
