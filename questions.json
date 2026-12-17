@@ -6827,6 +6827,66 @@
     "Exceptions are easy to spot"
    ],
    "why": "This leads to pronunciation mistakes and frustration."
+  },
+  {
+   "id": "pv1",
+   "note": "phonics-vs-phonetics",
+   "q": "A worksheet shows **ship = /ʃɪp/**. Is that phonics or phonetics?",
+   "answer": "Phonetics",
+   "wrong": [
+    "Phonics",
+    "Neither",
+    "Both at once"
+   ],
+   "why": "Special IPA symbols for exact sounds = phonetics."
+  },
+  {
+   "id": "pv2",
+   "note": "phonics-vs-phonetics",
+   "q": "A worksheet shows **ship = sh-i-p**. Is that phonics or phonetics?",
+   "answer": "Phonics",
+   "wrong": [
+    "Phonetics",
+    "IPA",
+    "Sentence stress"
+   ],
+   "why": "Breaking a word into familiar letter-sound chunks = phonics."
+  },
+  {
+   "id": "pv3",
+   "note": "phonics-vs-phonetics",
+   "q": "Which is the **phonetic** spelling of 'chain' given by the course?",
+   "answer": "/ʧeɪn/",
+   "wrong": [
+    "ch-ai-n",
+    "chane",
+    "/kaɪn/"
+   ],
+   "why": "Phonetics uses IPA symbols. 'ch-ai-n' is the phonics version."
+  },
+  {
+   "id": "pv4",
+   "note": "phonics-vs-phonetics",
+   "q": "For which students does the course say teaching the IPA might be worth the extra work?",
+   "answer": "Very advanced students, or those who like a scientific approach",
+   "wrong": [
+    "All complete beginners",
+    "Young children learning the alphabet",
+    "Every class, from day one"
+   ],
+   "why": "These are the 'rare situations'. Otherwise, start with phonics and other techniques."
+  },
+  {
+   "id": "pv5",
+   "note": "phonics-vs-phonetics",
+   "q": "What does the course recommend for most classes?",
+   "answer": "Build speaking and reading with phonics and other techniques before phonetics",
+   "wrong": [
+    "Start every course with the full IPA chart",
+    "Avoid phonics completely",
+    "Teach phonetics and phonics as the same thing"
+   ],
+   "why": "Most authorities recommend other pronunciation techniques before phonetics."
   }
  ]
 }

@@ -1992,6 +1992,22 @@
    "confidence": "new",
    "source": "Phonetics: Uses and problems",
    "added": "2026-12-17"
+  },
+  {
+   "id": "phonics-vs-phonetics",
+   "term": "Phonics vs phonetics",
+   "module": "Teaching Speaking",
+   "emoji": "🆚",
+   "order": 125,
+   "easy": "Phonics breaks words into letter-sound chunks for beginners (s-oa-p). Phonetics writes the exact sounds in special IPA symbols (/səʊp/). Start with phonics; use IPA only in rare cases.",
+   "hook": "Phonics uses LETTERS you know: s-oa-p 🧼. Phonetics uses SYMBOLS you have to learn: /səʊp/ 🔣. Beginners get letters; only science-lovers and very advanced students get symbols.",
+   "definition": "Phonics and phonetics sound similar, so people often mix them up, but they're quite different and used with very different students. Phonics is a way to show beginners how to pronounce the basic sounds in English words. Phonetics is a scientific way to accurately write down the precise sounds of English words. Phonetics systems can confuse students and even stunt their learning if not used correctly, and most authorities recommend other techniques for pronunciation first. But teaching the IPA can give students more independence, which may be worth the extra work for very advanced students or those who respond well to a scientific approach. Otherwise, build speaking and reading skills with phonics and the other techniques from the course first.",
+   "example": "Feature | Phonics | Phonetics\nWhat it is | Letter-sound chunks for beginners | Scientific symbols for exact sounds\nUses | Normal letters | IPA symbols\nSoap | s-oa-p | /səʊp/\nChain | ch-ai-n | /tʃeɪn/ (course: ʧeɪn)\nBest for | Beginners, most classes | Very advanced or 'scientific' learners\nWhen | First | Only in rare cases, later",
+   "tip": "Default plan: phonics + drilling + stress work first. Bring in the IPA only if a student would really benefit.",
+   "watch": "The course writes 'ʧ' as one joined symbol. Modern IPA usually writes it as two letters, tʃ; both mean the 'ch' sound.\nThe course says phonetics records 'acoustic properties'. Strictly, the IPA records which sound is made (how and where in the mouth), not acoustic measurements.",
+   "confidence": "new",
+   "source": "Phonetics: Final thoughts",
+   "added": "2026-12-17"
   }
  ],
  "startStats": {
