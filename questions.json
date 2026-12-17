@@ -6311,6 +6311,66 @@
     "festival"
    ],
    "why": "It's im-POR-tant, with the 2nd syllable stressed. The others follow the rule: OP-ti-mal, AN-i-mal, FES-ti-val."
+  },
+  {
+   "id": "wt1",
+   "note": "stress-teaching",
+   "q": "You read out 'banana, coffee, hotel, elephant' and students write each word in a '1st / 2nd / 3rd syllable stressed' column. Which stage is this?",
+   "answer": "Raising awareness",
+   "wrong": [
+    "Practising speaking",
+    "Fine-tuning awareness",
+    "Drilling intonation"
+   ],
+   "why": "Sorting words by the stress they hear trains recognition, which is the first stage."
+  },
+  {
+   "id": "wt2",
+   "note": "stress-teaching",
+   "q": "A student says **PRO-duce** and classmates must decide if it's the noun or the verb. Which stage is this?",
+   "answer": "Fine-tuning awareness",
+   "wrong": [
+    "Raising awareness",
+    "Practising speaking",
+    "Teaching the alphabet"
+   ],
+   "why": "Using stress to tell noun from verb is the advanced third stage. (PRO-duce = noun, fruit and veg. pro-DUCE = verb.)"
+  },
+  {
+   "id": "wt3",
+   "note": "stress-teaching",
+   "q": "When does the course say you should introduce word stress?",
+   "answer": "Once students have a decent amount of vocabulary",
+   "wrong": [
+    "On the first day, before any vocabulary",
+    "Only after they've passed an exam",
+    "Never: they'll pick it up alone"
+   ],
+   "why": "Students need enough words to work with first."
+  },
+  {
+   "id": "wt4",
+   "note": "stress-teaching",
+   "q": "What's the correct order of the three stages?",
+   "answer": "Raise awareness → practise speaking → fine-tune awareness",
+   "wrong": [
+    "Practise speaking → raise awareness → fine-tune awareness",
+    "Fine-tune awareness → practise speaking → raise awareness",
+    "Raise awareness → fine-tune awareness → practise speaking"
+   ],
+   "why": "Students recognise stress first, then produce it, then use it for advanced challenges."
+  },
+  {
+   "id": "wt5",
+   "note": "stress-teaching",
+   "q": "Besides talking with native speakers, what other benefit of mastering word stress does the course mention?",
+   "answer": "Pronouncing new words they meet in reading more accurately",
+   "wrong": [
+    "Spelling every word perfectly",
+    "Writing faster",
+    "Never needing a dictionary"
+   ],
+   "why": "Understanding stress patterns helps students guess how unfamiliar written words should sound."
   }
  ]
 }

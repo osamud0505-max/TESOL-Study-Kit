@@ -1816,6 +1816,22 @@
    "example": "Rule | Stress | Examples\n3 syllables ending in -er or -ly | 1st syllable | EA-si-er, OR-der-ly\n3 syllables ending in a consonant or -y | 1st syllable | HIS-to-ry, OP-ti-mal\n-ic, -tion, -sion | syllable before the suffix | ar-TIS-tic, ret-ri-BU-tion, ex-TEN-sion\n-ee, -ese, -eer, -ique, -ette | on the suffix | trus-TEE, Jap-a-NESE, ca-REER, an-TIQUE, cas-SETTE",
    "tip": "Use these rules to check your own pronunciation before teaching new words.",
    "watch": "Exceptions to remember: dis-COV-er and re-MEM-ber end in -er but stress the 2nd syllable, and COF-fee and com-MIT-tee end in -ee without stressing it."
+  },
+  {
+   "id": "stress-teaching",
+   "term": "Teaching word stress",
+   "module": "Teaching Speaking",
+   "emoji": "🪜",
+   "order": 114,
+   "easy": "Teach word stress in three steps: help students hear it, then say it, then use it to tell nouns from verbs.",
+   "hook": "HEAR → SAY → PLAY 🪜. Hear it (sort words into stress columns), Say it (practise aloud), Play with it (guess noun or verb from the stress).",
+   "definition": "Once students have a decent amount of vocabulary, introduce word stress. The usual process has three stages. Raise awareness: make students aware that word stress exists and able to recognise it. Practise speaking: once they understand where stress goes, have them say words themselves, focusing on stressing the correct syllable. Fine-tune their awareness: give more advanced challenges. With principles and plenty of practice, students develop the skill in their own speech, communicate better with native speakers, and pronounce new words from reading more accurately.",
+   "example": "Stage | Activity\n1. Raise awareness | Read a list of words aloud. Students sort them into columns by which syllable is stressed (1st, 2nd, 3rd…).\n2. Practise speaking | Students say words themselves, focusing on the correct stressed syllable\n3. Fine-tune awareness | A student reads words that can be nouns or verbs (REC-ord / re-CORD). Classmates guess which meaning was intended.",
+   "tip": "Wait until students have a decent vocabulary before introducing word stress.",
+   "watch": "Next up in the course: sentence stress.",
+   "confidence": "new",
+   "source": "Word stress: Teaching tips",
+   "added": "2026-12-17"
   }
  ],
  "startStats": {
