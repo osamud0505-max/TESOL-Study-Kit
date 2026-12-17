@@ -6191,6 +6191,126 @@
     "They only understand written English"
    ],
    "why": "Intonation carries mood and context, so missing it affects both speaking and listening."
+  },
+  {
+   "id": "ws1",
+   "note": "stress-intro",
+   "q": "What makes a stressed syllable different from the others?",
+   "answer": "It's longer, louder and higher-pitched",
+   "wrong": [
+    "It's shorter, quieter and lower",
+    "It's always the first letter",
+    "It's written in capitals"
+   ],
+   "why": "Those three features mark the stressed syllable."
+  },
+  {
+   "id": "ws2",
+   "note": "stress-intro",
+   "q": "Why does the course say word stress matters so much?",
+   "answer": "Wrong stress can make speech distorted or incomprehensible, and can change a word's meaning or type",
+   "wrong": [
+    "It only affects spelling",
+    "It only matters in songs",
+    "Native speakers never notice it"
+   ],
+   "why": "Even with good grammar and vocab, wrong stress can make students hard to understand."
+  },
+  {
+   "id": "ws3",
+   "note": "stress-two-syllable",
+   "q": "Where is the stress in the noun **pencil**?",
+   "answer": "PEN-cil",
+   "wrong": [
+    "pen-CIL",
+    "Both syllables equally",
+    "Neither syllable"
+   ],
+   "why": "Two-syllable nouns usually stress the first syllable."
+  },
+  {
+   "id": "ws4",
+   "note": "stress-two-syllable",
+   "q": "Where is the stress in the verb **begin**?",
+   "answer": "be-GIN",
+   "wrong": [
+    "BE-gin",
+    "Both syllables equally",
+    "It changes every time"
+   ],
+   "why": "Two-syllable verbs usually stress the last syllable."
+  },
+  {
+   "id": "ws5",
+   "note": "stress-two-syllable",
+   "q": "In which sentence is **record** a verb, so it's stressed re-CORD?",
+   "answer": "Please record the meeting.",
+   "wrong": [
+    "She broke the world record.",
+    "I found an old record in the attic.",
+    "Check your medical record."
+   ],
+   "why": "As a verb the stress moves to the end. In the others it's a noun: REC-ord."
+  },
+  {
+   "id": "ws6",
+   "note": "stress-two-syllable",
+   "q": "**Coffee is Brazil's biggest export.** How is 'export' stressed here?",
+   "answer": "EX-port",
+   "wrong": [
+    "ex-PORT",
+    "Both syllables equally",
+    "ex-PORT-ed"
+   ],
+   "why": "Here 'export' is a noun, so the stress goes on the first syllable, like IM-port."
+  },
+  {
+   "id": "ws7",
+   "note": "stress-three-syllable",
+   "q": "Where is the main stress in **photographic**?",
+   "answer": "pho-to-GRAPH-ic",
+   "wrong": [
+    "PHO-to-graph-ic",
+    "pho-TO-graph-ic",
+    "pho-to-graph-IC"
+   ],
+   "why": "Words ending in -ic stress the syllable just before it, like ar-TIS-tic."
+  },
+  {
+   "id": "ws8",
+   "note": "stress-three-syllable",
+   "q": "Where is the main stress in **information**?",
+   "answer": "in-for-MA-tion",
+   "wrong": [
+    "IN-for-ma-tion",
+    "in-FOR-ma-tion",
+    "in-for-ma-TION"
+   ],
+   "why": "-tion words stress the syllable before -tion, like ret-ri-BU-tion."
+  },
+  {
+   "id": "ws9",
+   "note": "stress-three-syllable",
+   "q": "Where is the stress in **engineer**?",
+   "answer": "en-gi-NEER",
+   "wrong": [
+    "EN-gi-neer",
+    "en-GI-neer",
+    "All three equally"
+   ],
+   "why": "Words ending in -eer stress the suffix itself, like ca-REER."
+  },
+  {
+   "id": "ws10",
+   "note": "stress-three-syllable",
+   "q": "Which word **breaks** the rule 'three-syllable words ending in a consonant stress the first syllable'?",
+   "answer": "important",
+   "wrong": [
+    "optimal",
+    "animal",
+    "festival"
+   ],
+   "why": "It's im-POR-tant, with the 2nd syllable stressed. The others follow the rule: OP-ti-mal, AN-i-mal, FES-ti-val."
   }
  ]
 }
