@@ -2168,6 +2168,38 @@
    "example": "Method | Stands for\nPPP | Presentation, Practice, Production\nTTT | Test, Teach, Test\nTBL | Task-Based Learning",
    "tip": "Study each approach and think about how you'd apply it to other topics.",
    "watch": "Details of TTT and TBL come on the next pages."
+  },
+  {
+   "module": "Preparing for Lessons",
+   "confidence": "new",
+   "source": "PPP – Presentation, Practice, and Production / TTT – Test-Teach-Test",
+   "added": "2026-12-17",
+   "id": "method-ppp",
+   "term": "PPP: Presentation, Practice, Production",
+   "emoji": "🪜",
+   "order": 136,
+   "easy": "PPP: you present new language, students practise it in a controlled way, then use it freely. Each stage gives more freedom.",
+   "hook": "I DO, WE DO, YOU DO 🪜. Present (short) → Practice (controlled, few mistakes) → Production (free, longest, up to 40%).",
+   "definition": "PPP is one of the most popular ESL teaching methods. It's fairly simple, and most teachers use it repeatedly to introduce new grammar and vocabulary. Presentation: the teacher introduces new language, explaining its meaning and how to use it. Practice: a very controlled activity or game with minimal room for mistakes, like gap-fills or question-and-answer. Production: a much more open, flexible activity, like a role play or diary entry, so students use the language more naturally and experiment with it. The idea is to build understanding one stage at a time, with greater freedom at each stage. Presentation should be the shortest section and Production the longest (up to 40% of the time). PPP works with any level, but it can be too straightforward to use repeatedly with older or advanced classes, who may get bored of the format.",
+   "example": "Stage | Time | Activity (present simple routines)\nWarm-up | 10 min | Pairs name all the objects in a picture of a room; most wins\nPresentation | 10 min | Daily schedule on the board with target verbs and times; teacher explains their day with actions; ask students what they do; check pronunciation and understanding\nPractice | 15 min | Choral and individual drilling; chart-fill mingle: each student has one activity, they ask around to fill the blanks; first correct chart wins\nProduction | 20 min | Students create their own daily schedule, then report and compare in groups",
+   "tip": "Target language in the example: I play / I watch / I go / I eat / I do / I come.",
+   "watch": "Don't rely only on PPP: mix in TTT and TBL so advanced classes don't get bored."
+  },
+  {
+   "module": "Preparing for Lessons",
+   "confidence": "new",
+   "source": "PPP – Presentation, Practice, and Production / TTT – Test-Teach-Test",
+   "added": "2026-12-17",
+   "id": "method-ttt",
+   "term": "TTT: Test, Teach, Test",
+   "emoji": "🔬",
+   "order": 137,
+   "easy": "TTT: first test what students can already do, then teach the gaps you spotted, then test again to see the improvement.",
+   "hook": "Doctor's visit 🔬: CHECK-UP (test) → TREATMENT (teach the gaps) → FOLLOW-UP (test again).",
+   "definition": "Unlike PPP, which presents new language first, TTT first assesses students' understanding of a topic and then patches knowledge gaps. It needs flexibility, so you can adapt activities to students' needs. Test: an activity that tests understanding of a topic (vocab, tenses, or a skill like speaking). Teach: from watching the test, identify mistakes or limited understanding, then use activities to fix problems or teach the language they need. Test: another, similar activity to judge improvement and spot areas that need more attention next lesson. The teacher must be confident and have a range of activities to adapt to different situations.",
+   "example": "Stage | Time | Activity (present simple routines)\nWarm-up | 10 min | Pairs name objects in a picture of a room (review TV, food, homework…)\nTest | 10 min | Order 6 pictures and prepare a story about daily activities; groups present to each other\nTeach | 15 min | Point out gaps; teach the structures needed; a game to practise new or forgotten language\nTest | 20 min | Role play: organise a partner's daily schedule to see if they can attend an appointment; watch whether language has improved",
+   "tip": "Same topic as the PPP example, so you can compare the two methods side by side.",
+   "watch": "TTT suits classes that may already know some of the language: you don't waste time presenting what they know."
   }
  ],
  "startStats": {

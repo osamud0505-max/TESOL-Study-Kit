@@ -7343,6 +7343,114 @@
     "Task, Teach, Task"
    ],
    "why": "TTT starts by testing what students already know."
+  },
+  {
+   "id": "mp1",
+   "note": "method-ppp",
+   "q": "In a PPP lesson, which stage should take the **most** time?",
+   "answer": "Production (up to 40%)",
+   "wrong": [
+    "Presentation",
+    "Practice",
+    "The warm-up"
+   ],
+   "why": "Presentation is the shortest. Production is the longest."
+  },
+  {
+   "id": "mp2",
+   "note": "method-ppp",
+   "q": "Students complete **She ___ (play) tennis every Sunday.** Which PPP stage is this?",
+   "answer": "Practice",
+   "wrong": [
+    "Presentation",
+    "Production",
+    "Test"
+   ],
+   "why": "A gap-fill is a very controlled activity with little room for mistakes."
+  },
+  {
+   "id": "mp3",
+   "note": "method-ppp",
+   "q": "Students write a diary entry about their week using the new verbs however they like. Which PPP stage is this?",
+   "answer": "Production",
+   "wrong": [
+    "Presentation",
+    "Practice",
+    "Warm-up"
+   ],
+   "why": "Open, flexible use of the language is production."
+  },
+  {
+   "id": "mp4",
+   "note": "method-ppp",
+   "q": "What's the main idea behind PPP's order of stages?",
+   "answer": "Students get more freedom with the language at each stage",
+   "wrong": [
+    "Every stage is equally controlled",
+    "Students test themselves first",
+    "The teacher talks most in the last stage"
+   ],
+   "why": "It builds from teacher-led to controlled to free use."
+  },
+  {
+   "id": "mp5",
+   "note": "method-ppp",
+   "q": "Why shouldn't you use **only** PPP with an advanced adult class?",
+   "answer": "It can be too straightforward and they may get bored of the format",
+   "wrong": [
+    "It doesn't work at any level",
+    "It's banned for adults",
+    "It has no practice stage"
+   ],
+   "why": "Mix methods to keep advanced classes engaged."
+  },
+  {
+   "id": "mt1",
+   "note": "method-ttt",
+   "q": "How does a TTT lesson **begin**?",
+   "answer": "With an activity that tests what students already know",
+   "wrong": [
+    "With the teacher presenting new grammar",
+    "With a free role play",
+    "With homework review only"
+   ],
+   "why": "TTT assesses first, then teaches the gaps."
+  },
+  {
+   "id": "mt2",
+   "note": "method-ttt",
+   "q": "In the **Teach** stage of TTT, what does the teacher focus on?",
+   "answer": "The mistakes and gaps spotted in the first test",
+   "wrong": [
+    "A brand-new unrelated topic",
+    "Whatever is next in the textbook",
+    "Only pronunciation"
+   ],
+   "why": "Teaching is targeted at what the first test revealed."
+  },
+  {
+   "id": "mt3",
+   "note": "method-ttt",
+   "q": "What does the **final** test in TTT show you?",
+   "answer": "How much students improved, and what needs more work next lesson",
+   "wrong": [
+    "Nothing new: it's a copy of the first",
+    "Students' final grade for the course",
+    "Which students to move up a level"
+   ],
+   "why": "Comparing with the first test shows progress and remaining gaps."
+  },
+  {
+   "id": "mt4",
+   "note": "method-ttt",
+   "q": "What does TTT require from the teacher, according to the course?",
+   "answer": "Confidence, flexibility and a range of activities to adapt",
+   "wrong": [
+    "A fixed script that never changes",
+    "No preparation at all",
+    "Only one activity per lesson"
+   ],
+   "why": "You don't know the gaps until the first test, so you must adapt."
   }
  ]
 }
