@@ -8027,6 +8027,78 @@
     "Only teach through lectures"
    ],
    "why": "Variety is the key takeaway."
+  },
+  {
+   "id": "rl1",
+   "note": "spice-realia",
+   "q": "Which of these is an example of **realia**?",
+   "answer": "A real train ticket for a lesson on travel",
+   "wrong": [
+    "A flashcard drawing of a train",
+    "A YouTube video about trains",
+    "A grammar chart"
+   ],
+   "why": "Realia are real objects, not pictures or videos of them."
+  },
+  {
+   "id": "rl2",
+   "note": "spice-realia",
+   "q": "Which three checks does the course give before bringing an object to class?",
+   "answer": "Safe, won't make a mess, not culturally sensitive",
+   "wrong": [
+    "Expensive, rare, heavy",
+    "New, shiny, imported",
+    "Edible, colourful, large"
+   ],
+   "why": "Any object works if it ties to target language and passes these checks."
+  },
+  {
+   "id": "rl3",
+   "note": "spice-realia",
+   "q": "Why does the course suggest bringing items from your home country's culture?",
+   "answer": "They're great for starting discussions",
+   "wrong": [
+    "They're always cheaper",
+    "Students must buy them",
+    "They replace the textbook"
+   ],
+   "why": "For example, a home-town football shirt can open a lesson on sports."
+  },
+  {
+   "id": "rl4",
+   "note": "spice-realia-games",
+   "q": "In the **Mystery Bag** game, how do students work out what the object is?",
+   "answer": "From your description using colour, texture and other adjectives",
+   "wrong": [
+    "By looking inside the bag",
+    "By reading its label",
+    "By smelling it"
+   ],
+   "why": "Your descriptions are the clues, and students take turns guessing."
+  },
+  {
+   "id": "rl5",
+   "note": "spice-realia-games",
+   "q": "Which realia game works best as a **review** of objects already introduced?",
+   "answer": "Up for Grabs",
+   "wrong": [
+    "Mystery Bag",
+    "Feel It Out",
+    "Show and tell"
+   ],
+   "why": "Pairs race to grab the described object, then name it and use it."
+  },
+  {
+   "id": "rl6",
+   "note": "spice-realia-games",
+   "q": "In **Up for Grabs**, what must the winner do after grabbing the object?",
+   "answer": "Name it and do an action with it",
+   "wrong": [
+    "Hide it from the other team",
+    "Draw it on the board",
+    "Spell it backwards"
+   ],
+   "why": "That adds speaking and movement to the review."
   }
  ]
 }

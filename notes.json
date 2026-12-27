@@ -2376,6 +2376,38 @@
    "confidence": "new",
    "source": "Class context: Summary",
    "added": "2026-12-27"
+  },
+  {
+   "module": "Preparing for Lessons",
+   "confidence": "new",
+   "added": "2026-12-27",
+   "source": "Spicing things up: Bringing in realia",
+   "id": "spice-realia",
+   "term": "Realia",
+   "emoji": "🧸",
+   "order": 149,
+   "easy": "Realia are real objects you bring into class (fruit, clothes, tickets). Touching and seeing the real thing makes words stick.",
+   "hook": "REAL + IA = real things 🧸. Like show-and-tell: you still remember the objects years later. Checklist S-M-C: Safe, no Mess, not Culturally sensitive.",
+   "definition": "Realia are real objects you bring into the classroom. They add a tangible element that gives students a heightened experience of the target language, helping bind it to memory, especially for kinesthetic learners according to the course. Think of school 'show and tell': you may still remember some items, but not many other lessons. The choices are almost endless as long as an object ties to target language. Make sure it's safe, won't make a mess, and isn't culturally sensitive. Items from your home country's culture are great discussion starters, e.g. a football shirt from your home town for a lesson on hobbies or sports.",
+   "example": "Topic | Realia ideas (my examples: the course's list was pictures)\nFood | Fruit, packaged snacks, menus\nClothes | Hats, scarves, gloves, a shirt\nTravel | Tickets, maps, a passport cover, foreign coins\nHome | Kitchen utensils, a toothbrush, a clock\nCulture | A football shirt from your home town, postcards",
+   "tip": "Pick objects that connect clearly to the lesson's target language.",
+   "watch": "Realia help every learner, not only 'kinesthetic' ones. See the learning styles card for why labelling students by style isn't supported."
+  },
+  {
+   "module": "Preparing for Lessons",
+   "confidence": "new",
+   "added": "2026-12-27",
+   "source": "Spicing things up: Bringing in realia",
+   "id": "spice-realia-games",
+   "term": "Realia games",
+   "emoji": "👜",
+   "order": 150,
+   "easy": "Three games with real objects: the Mystery Bag (guess from your description), Feel It Out (blindfolded touching) and Up for Grabs (race to grab the described object).",
+   "hook": "BAG, BLINDFOLD, BOLT 👜: guess what's in the BAG, feel it in a BLINDFOLD, BOLT to grab it.",
+   "definition": "Used well, realia capture students' interest and reinforce learning. There are countless variations: as long as the object ties to target language and the activity involves a skill like speaking, writing or listening, it can be fun and educational.",
+   "example": "Game | How it works\nMystery Bag 👜 | Bring a black bag of items. Peek in and act an emotion (scared, happy, sad). Describe what you see with colour, texture and other adjectives. Students take turns guessing; the right guesser gets the object handed or thrown to them.\nFeel It Out 🤏 | A blindfolded student at the front feels objects and guesses what they are. The class can give clues if they struggle.\nUp for Grabs 🙋 | Review game. Teams send two players to face off. A teammate describes an object; on 'go!' the pair race to grab it. The winner names it and does an action with it. Great with clothing, toys or classroom objects.",
+   "tip": "Use Up for Grabs to review objects you've already introduced.",
+   "watch": ""
   }
  ],
  "startStats": {
