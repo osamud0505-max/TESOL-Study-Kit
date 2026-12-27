@@ -9323,6 +9323,42 @@
     "The textbook"
    ],
    "why": "Half from planning, half from in-class encouragement."
+  },
+  {
+   "id": "ti1",
+   "note": "test-intro",
+   "q": "According to the course, why should a teacher measure class progress?",
+   "answer": "To see which techniques work and when to try a new approach",
+   "wrong": [
+    "To rank students publicly",
+    "To fill the timetable",
+    "To decide who gets praise"
+   ],
+   "why": "Testing guides your teaching."
+  },
+  {
+   "id": "ti2",
+   "note": "test-intro",
+   "q": "What do tests give **students**, according to the course?",
+   "answer": "Targeted feedback on strengths and what to improve",
+   "wrong": [
+    "A reason to compete",
+    "Free time",
+    "A final grade only"
+   ],
+   "why": "Feedback shows what they're doing well and what needs work."
+  },
+  {
+   "id": "ti3",
+   "note": "test-intro",
+   "q": "Which two approaches to testing does the course say it will cover?",
+   "answer": "Formal and dynamic",
+   "wrong": [
+    "Oral and written only",
+    "Public and private",
+    "Weekly and yearly"
+   ],
+   "why": "Quizzes and exams are formal; there are other ways too."
   }
  ]
 }

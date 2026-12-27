@@ -2840,6 +2840,22 @@
    "definition": "You can't motivate all students all the time, but consider motivation both before you step into the lesson and during it. Motivated students do more work and enjoy themselves more, and you save a lot of energy. Half comes from planning lessons to target students' intrinsic and extrinsic motivations; the other half from how you encourage them during class. The next module covers testing whether students are understanding what you teach.",
    "example": "When | What to do\nBefore the lesson | Plan for their intrinsic interests and extrinsic goals\nDuring the lesson | Encourage them with well-used praise",
    "tip": "Check both halves when a class feels flat: the plan and the encouragement."
+  },
+  {
+   "id": "test-intro",
+   "term": "Testing students: introduction",
+   "module": "Classroom Management",
+   "emoji": "📝",
+   "order": 178,
+   "confidence": "new",
+   "added": "2026-12-27",
+   "source": "Testing students: Introduction",
+   "watch": "",
+   "easy": "Testing shows you which techniques work and gives students targeted feedback. Tests can be formal (quizzes, exams) or dynamic (other, everyday ways of checking).",
+   "hook": "Tests help TWO people 📝: YOU (is my teaching working?) and THEM (what am I good at, what needs work?).",
+   "definition": "One of your responsibilities is to measure your class's progress, so you know which techniques are working and when to try a new approach. Tests also give students targeted feedback on what they're doing well and what to improve. Testing usually brings formal assessments to mind, like quizzes and exams, which are useful, but there are other ways to test students. The next lessons cover both formal and dynamic approaches.",
+   "example": "Who benefits | How\nTeacher 👩‍🏫 | Sees which techniques work and when to change approach\nStudents 🎒 | Get targeted feedback on strengths and weak spots",
+   "tip": "Testing isn't only exams; checking understanding during class counts too."
   }
  ],
  "startStats": {
