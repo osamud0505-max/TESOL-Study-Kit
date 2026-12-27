@@ -8807,6 +8807,246 @@
     "A space only for tests"
    ],
    "why": "A colourful, welcoming room helps students try."
+  },
+  {
+   "id": "ru1",
+   "note": "rules-intro",
+   "q": "A new teacher avoids discipline so students will like them. What does the course call this?",
+   "answer": "A trap that can lead to chaos",
+   "wrong": [
+    "The best way to build rapport",
+    "A required first step",
+    "A passive technique"
+   ],
+   "why": "Without clear rules and consequences, the class can become chaotic and stop being fun."
+  },
+  {
+   "id": "ru2",
+   "note": "rules-intro",
+   "q": "What does the course say a good discipline system should mainly be built on?",
+   "answer": "Encouraging good behaviour while minimising bad behaviour",
+   "wrong": [
+    "Punishing every mistake",
+    "Letting students set all rules",
+    "Ignoring bad behaviour completely"
+   ],
+   "why": "Students then know what's expected of them."
+  },
+  {
+   "id": "ru3",
+   "note": "rules-intro",
+   "q": "What is the key **first step** in building a discipline system?",
+   "answer": "Knowing what you want to discourage and encourage",
+   "wrong": [
+    "Buying rewards",
+    "Asking parents to write the rules",
+    "Choosing punishments"
+   ],
+   "why": "Awareness of target behaviours comes first."
+  },
+  {
+   "id": "ru4",
+   "note": "rules-intro",
+   "q": "Why should you have your own discipline strategies ready?",
+   "answer": "Many schools have inconsistent rule systems or none",
+   "wrong": [
+    "Schools forbid teachers' rules",
+    "Students prefer no rules",
+    "Rules are only needed with adults"
+   ],
+   "why": "Some schools have systems, but many don't."
+  },
+  {
+   "id": "yl1",
+   "note": "rules-young",
+   "q": "A six-year-old runs across the room. What does the course suggest first?",
+   "answer": "Make an unhappy face and point to the rule",
+   "wrong": [
+    "Scold them loudly",
+    "Send them to the principal",
+    "Give extra homework"
+   ],
+   "why": "Gentle reminders work best; harsh scolding can make them afraid to come."
+  },
+  {
+   "id": "yl2",
+   "note": "rules-young",
+   "q": "A child shouts out a **correct** answer without raising their hand. Using the course's passive technique, you…",
+   "answer": "Overlook it and praise a student who raised their hand",
+   "wrong": [
+    "Praise them for being right",
+    "Give them a time-out",
+    "Tell them off in front of everyone"
+   ],
+   "why": "Students learn they must follow the rule to be acknowledged."
+  },
+  {
+   "id": "yl3",
+   "note": "rules-young",
+   "q": "When does the course suggest a time-out for young learners?",
+   "answer": "For larger infractions",
+   "wrong": [
+    "For every small mistake",
+    "Never at any age",
+    "Only for teenagers"
+   ],
+   "why": "Small slips get a gentle reminder; time-outs are for bigger problems."
+  },
+  {
+   "id": "yl4",
+   "note": "rules-young",
+   "q": "What keeps a passive technique working over time?",
+   "answer": "Reminding students of the rules from time to time",
+   "wrong": [
+    "Never mentioning the rules",
+    "Changing the rules every week",
+    "Using it only once"
+   ],
+   "why": "Passive techniques should be reinforced with reminders."
+  },
+  {
+   "id": "ta1",
+   "note": "rules-teens-adults",
+   "q": "Which approach does the course recommend for setting rules with **teenagers**?",
+   "answer": "Drawing up the rules together with them",
+   "wrong": [
+    "Using time-outs",
+    "No rules at all",
+    "Letting parents decide the rules"
+   ],
+   "why": "It involves them and gets their agreement."
+  },
+  {
+   "id": "ta2",
+   "note": "rules-teens-adults",
+   "q": "Which consequence does the course say to **avoid** with teenagers?",
+   "answer": "Time-outs",
+   "wrong": [
+    "Meeting the teacher after class",
+    "Tidying the room after class",
+    "Extra homework"
+   ],
+   "why": "Instead, give responsibility and show trust."
+  },
+  {
+   "id": "ta3",
+   "note": "rules-teens-adults",
+   "q": "Why are behaviour problems uncommon with adults, according to the course?",
+   "answer": "They often pay and want to get the most out of class",
+   "wrong": [
+    "They know all the rules already",
+    "They never get frustrated",
+    "They don't care about progress"
+   ],
+   "why": "Rules usually aren't discussed unless problems arise."
+  },
+  {
+   "id": "ta4",
+   "note": "rules-teens-adults",
+   "q": "In a two-way code with adults, which is a promise from the **teacher**?",
+   "answer": "Marking work promptly",
+   "wrong": [
+    "Always arriving early",
+    "Doing all homework",
+    "Speaking only English at home"
+   ],
+   "why": "Others: suitable language for their needs and regular tests."
+  },
+  {
+   "id": "ta5",
+   "note": "rules-teens-adults",
+   "q": "An adult student suddenly starts blaming your teaching. What does the course suggest first?",
+   "answer": "Look for the source of their frustration",
+   "wrong": [
+    "Move them to another class",
+    "Ignore them",
+    "Argue your case in front of the class"
+   ],
+   "why": "Ask when it started and what they've struggled with, then offer support."
+  },
+  {
+   "id": "pr1",
+   "note": "rules-problem",
+   "q": "A student keeps disrupting group work. You seat them with a hard-working classmate and award group points. Which tip is this?",
+   "answer": "Peer management",
+   "wrong": [
+    "Passive ignoring",
+    "Public chastising",
+    "Time-out"
+   ],
+   "why": "Peer pressure often modifies behaviour without the teacher stepping in."
+  },
+  {
+   "id": "pr2",
+   "note": "rules-problem",
+   "q": "Why does the course suggest correcting a student **in private**?",
+   "answer": "In some cultures public scolding is a great insult",
+   "wrong": [
+    "It's faster",
+    "Other students won't learn the rule",
+    "It's required by law"
+   ],
+   "why": "A quiet word about talking after class often works."
+  },
+  {
+   "id": "pr3",
+   "note": "rules-problem",
+   "q": "A student who often misbehaves finally hands in neat homework. What does the course suggest?",
+   "answer": "Praise them for it",
+   "wrong": [
+    "Say nothing, to avoid favouritism",
+    "Check if they cheated",
+    "Mention their past behaviour"
+   ],
+   "why": "Rewarding the behaviour you want reinforces it."
+  },
+  {
+   "id": "pr4",
+   "note": "rules-problem",
+   "q": "When does the course suggest involving the school administrator?",
+   "answer": "When problems keep persisting",
+   "wrong": [
+    "On the first day",
+    "For any small mistake",
+    "Never"
+   ],
+   "why": "There may be a cultural issue, misconception or underlying cause."
+  },
+  {
+   "id": "pr5",
+   "note": "rules-problem",
+   "q": "How does the course say you should treat students, even difficult ones?",
+   "answer": "As customers, staying professional",
+   "wrong": [
+    "As friends who can be shouted at",
+    "As subordinates",
+    "As equals with no rules"
+   ],
+   "why": "Never lose your temper or shout."
+  },
+  {
+   "id": "fn1",
+   "note": "rules-final",
+   "q": "What does the course say you should do if you have a classroom assistant?",
+   "answer": "Discuss your rules with them",
+   "wrong": [
+    "Leave discipline to them entirely",
+    "Ask them to leave the room",
+    "Ignore them during lessons"
+   ],
+   "why": "Working in the same direction makes rules consistent."
+  },
+  {
+   "id": "fn2",
+   "note": "rules-final",
+   "q": "Who are classroom assistants usually, according to the course?",
+   "answer": "Locals who speak the native language and often have experience with children",
+   "wrong": [
+    "Other foreign English teachers",
+    "Older students",
+    "Parents"
+   ],
+   "why": "They help control students and focus their attention on you."
   }
  ]
 }
