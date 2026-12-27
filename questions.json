@@ -8471,6 +8471,54 @@
     "Teaching grammar"
    ],
    "why": "The course moves from planning lessons to managing the classroom."
+  },
+  {
+   "id": "cm1",
+   "note": "cm-intro",
+   "q": "A teacher wants to know whether students have really learned last month's vocabulary. Which classroom management module covers this?",
+   "answer": "Testing Students",
+   "wrong": [
+    "Learning Environment",
+    "Rules and Problems",
+    "Motivating Students"
+   ],
+   "why": "Testing checks whether students are truly learning."
+  },
+  {
+   "id": "cm2",
+   "note": "cm-intro",
+   "q": "Which module covers creating a **positive atmosphere** in the room?",
+   "answer": "Learning Environment",
+   "wrong": [
+    "Testing Students",
+    "Rules and Problems",
+    "Motivating Students"
+   ],
+   "why": "The learning environment module is about a positive setting for learning."
+  },
+  {
+   "id": "cm3",
+   "note": "cm-intro",
+   "q": "Students keep talking over each other and the class feels chaotic. Which module helps most?",
+   "answer": "Rules and Problems",
+   "wrong": [
+    "Motivating Students",
+    "Testing Students",
+    "Learning Environment"
+   ],
+   "why": "It's about setting rules and keeping order."
+  },
+  {
+   "id": "cm4",
+   "note": "cm-intro",
+   "q": "Which is **not** one of the benefits the course gives for learning these four areas?",
+   "answer": "Shorter lesson planning time",
+   "wrong": [
+    "Best possible outcomes for classes",
+    "Measuring students' progress",
+    "Structure to fall back on if problems arise"
+   ],
+   "why": "The course lists outcomes, measuring progress and structure."
   }
  ]
 }

@@ -2536,6 +2536,22 @@
    "definition": "Using a range of activities makes lessons interesting for you and your students. If you're having fun, your students probably are too. Your toolkit: realia (physical objects that add a tangible element), flashcards, TPR (movements that help students bond with new words and phrases), educational games, videos and audio sources, and online activities (fun, but not feasible in some regions). The next section moves from planning lessons to managing your classroom.",
    "example": "Tool | Remember\nRealia 🧸 | Real objects; safe, no mess, not culturally sensitive\nFlashcards 🃏 | Any time, always with a purpose\nTPR 🙆 | Actions linked to words; whole class joins in\nGames 🏆 | Relevant, teach or test, mix skills\nVideos and audio 🎬 | Short and purposeful, never passive\nOnline 💻 | Only if access, age and responsibility allow",
    "tip": "Rotate tools across the week so lessons don't feel the same."
+  },
+  {
+   "id": "cm-intro",
+   "term": "Classroom management: introduction",
+   "module": "Classroom Management",
+   "emoji": "🧭",
+   "order": 159,
+   "confidence": "new",
+   "added": "2026-12-27",
+   "source": "Classroom management: Introduction",
+   "easy": "This section covers four areas that keep lessons running smoothly: the learning environment, rules and problems, motivating students, and testing students.",
+   "hook": "'Every Rule Makes Tests' 🧭 = Environment, Rules & problems, Motivation, Testing.",
+   "definition": "So far the course has covered lesson content, the skills students need, building them into lesson plans, and keeping students motivated. This section looks at managing your classroom so lessons run smoothly, through four modules. Learning these lets you set classes up for the best outcomes, measure progress, and have structure to fall back on if problems arise.",
+   "example": "Module | What it covers\nLearning Environment 🏫 | Managing the classroom to create a positive learning environment\nRules and Problems 📏 | Setting rules and keeping the class orderly\nMotivating Students 🔥 | Keeping students interested in your lessons\nTesting Students 📝 | Checking whether students are truly learning",
+   "tip": "The four areas give you structure to fall back on when problems come up.",
+   "watch": ""
   }
  ],
  "startStats": {
