@@ -2360,6 +2360,22 @@
    "confidence": "new",
    "source": "Class context: Visual, auditory, verbal & kinesthetic learning",
    "added": "2026-12-27"
+  },
+  {
+   "id": "context-summary",
+   "term": "Class context: summary",
+   "module": "Preparing for Lessons",
+   "emoji": "✅",
+   "order": 148,
+   "easy": "Age, culture and purpose usually stay the same for a class, so planning for them gets easy. Learning styles take more observation, and the answer is to rotate a variety of activities.",
+   "hook": "STABLE three 🧱 (age, culture, purpose: learn once, reuse) + VARIETY 🔄 (cycle activity types every lesson).",
+   "definition": "Considering all these factors may seem overwhelming at first, but it soon becomes second nature. Age range, culture and purpose usually stay fairly constant in most schools, so you'll quickly learn to build better plans for those students. Adapting for learning styles is harder: observe individual students to see which stimuli they respond to, and cycle through a variety of activities to target different styles. Developing these advanced skills adds to your value as a teacher and helps outside the classroom too.",
+   "example": "Factor | How it changes | What to do\nAge, culture, purpose | Fairly constant per class | Learn them once and keep improving your plans\nLearning styles | Varies by student | Observe students and cycle through varied activities",
+   "tip": "Rotating activity types is the safe, evidence-friendly takeaway.",
+   "watch": "✏️ Same point as the learning styles card: observing what engages students is useful, but research doesn't show that teaching each student in a 'matched' style improves learning. Variety for everyone is the part that holds up.",
+   "confidence": "new",
+   "source": "Class context: Summary",
+   "added": "2026-12-27"
   }
  ],
  "startStats": {

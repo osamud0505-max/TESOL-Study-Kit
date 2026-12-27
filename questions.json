@@ -7991,6 +7991,42 @@
     "Use only the style the teacher prefers"
    ],
    "why": "Variety helps everyone. Matching students to a single style isn't supported by evidence."
+  },
+  {
+   "id": "cs_1",
+   "note": "context-summary",
+   "q": "According to the summary, which class-context factors usually stay **fairly constant** in a school?",
+   "answer": "Age, culture and purpose",
+   "wrong": [
+    "Learning styles only",
+    "The weather and the timetable",
+    "Nothing ever stays the same"
+   ],
+   "why": "Once you know them, planning for them gets easier over time."
+  },
+  {
+   "id": "cs_2",
+   "note": "context-summary",
+   "q": "Which factor does the course say is **hardest** to adapt lessons for?",
+   "answer": "Learning styles",
+   "wrong": [
+    "Age",
+    "Culture",
+    "Purpose"
+   ],
+   "why": "It needs observing individual students and varying activities."
+  },
+  {
+   "id": "cs_3",
+   "note": "context-summary",
+   "q": "What practical step does the summary give for learning styles?",
+   "answer": "Cycle through a variety of activities in your classes",
+   "wrong": [
+    "Use one activity type every lesson",
+    "Let students choose to skip activities",
+    "Only teach through lectures"
+   ],
+   "why": "Variety is the key takeaway."
   }
  ]
 }
