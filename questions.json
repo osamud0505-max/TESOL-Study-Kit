@@ -9359,6 +9359,246 @@
     "Weekly and yearly"
    ],
    "why": "Quizzes and exams are formal; there are other ways too."
+  },
+  {
+   "id": "tf1",
+   "note": "test-formal",
+   "q": "What should you consider **first** when creating a formal assessment?",
+   "answer": "Its purpose and the topics to test",
+   "wrong": [
+    "How many pages it will be",
+    "Which font to use",
+    "How hard it can be made"
+   ],
+   "why": "Purpose (progress, general understanding, thought processes) decides the question types."
+  },
+  {
+   "id": "tf2",
+   "note": "test-formal",
+   "q": "How can you make a fill-in-the-blank task **harder**?",
+   "answer": "Give no options, so students supply their own words",
+   "wrong": [
+    "Add more options to choose from",
+    "Give the first letter of each answer",
+    "Let students work in pairs"
+   ],
+   "why": "With no word bank, students must produce the answer."
+  },
+  {
+   "id": "tf3",
+   "note": "test-formal",
+   "q": "Which question type is especially useful for testing **prepositions and articles**?",
+   "answer": "Fill-in-the-blank",
+   "wrong": [
+    "Matching pictures",
+    "Writing an essay",
+    "Role-play"
+   ],
+   "why": "The course links fill-in-the-blank to tenses, prepositions and articles."
+  },
+  {
+   "id": "tf4",
+   "note": "test-formal",
+   "q": "Which question type does the course call more **visually stimulating**?",
+   "answer": "Matching exercises",
+   "wrong": [
+    "Complete-sentence questions",
+    "Multiple choice",
+    "Writing assignments"
+   ],
+   "why": "Columns of words, phrases or pictures to match."
+  },
+  {
+   "id": "tf5",
+   "note": "test-formal",
+   "q": "What drawback does the course give for complete-sentence questions?",
+   "answer": "They take students longer to answer",
+   "wrong": [
+    "They can't reveal grammar issues",
+    "They're only for beginners",
+    "They need no marking"
+   ],
+   "why": "They're great for uncovering grammar issues but slower."
+  },
+  {
+   "id": "tf6",
+   "note": "test-formal",
+   "q": "Before setting an essay task, what two things does the course say to plan?",
+   "answer": "Your marking time and a consistent grading scale",
+   "wrong": [
+    "A prize and a deadline extension",
+    "The seating plan and a warmer",
+    "The video and the song"
+   ],
+   "why": "Writing takes time to mark, and grades must be consistent."
+  },
+  {
+   "id": "tf7",
+   "note": "test-formal",
+   "q": "How does the course say the difficulty of multiple-choice questions can be varied?",
+   "answer": "By carefully choosing the options",
+   "wrong": [
+    "By making the question longer",
+    "By adding a time limit only",
+    "By using pictures only"
+   ],
+   "why": "Close distractors make harder questions."
+  },
+  {
+   "id": "pc1",
+   "note": "test-formal-proscons",
+   "q": "Which is an **advantage** of formal assessments given in the course?",
+   "answer": "Practising nerves and time management in exam conditions",
+   "wrong": [
+    "Responding quickly to recent changes",
+    "Reducing students' stress",
+    "Preventing cramming"
+   ],
+   "why": "The other three options are actually the drawbacks."
+  },
+  {
+   "id": "pc2",
+   "note": "test-formal-proscons",
+   "q": "Students memorise everything the night before a test and forget it a week later. Which drawback is this?",
+   "answer": "Short-lived cram studying",
+   "wrong": [
+    "Difficulty responding to change",
+    "A clear grade to aim for",
+    "Reviewing topics in depth"
+   ],
+   "why": "Formal tests can promote cramming."
+  },
+  {
+   "id": "cq1",
+   "note": "test-ccq",
+   "q": "What language should a CCQ use?",
+   "answer": "Simpler language than the new language being taught",
+   "wrong": [
+    "The same new language",
+    "Harder language to stretch students",
+    "The students' native language"
+   ],
+   "why": "Students should be able to answer it easily if they understand."
+  },
+  {
+   "id": "cq2",
+   "note": "test-ccq",
+   "q": "Target sentence: 'She used to live in Paris.' Which is the **best** CCQ?",
+   "answer": "Does she live in Paris now?",
+   "wrong": [
+    "Did she like Paris?",
+    "Is Paris in France?",
+    "Will she move to Paris?"
+   ],
+   "why": "'Used to' means a past state that's no longer true, so the answer is clearly 'No'."
+  },
+  {
+   "id": "cq3",
+   "note": "test-ccq",
+   "q": "Target: 'It has rained all day.' Which CCQ **can't** be answered from the sentence alone?",
+   "answer": "Did it rain yesterday?",
+   "wrong": [
+    "Did it rain this morning?",
+    "Has it rained for a long time?",
+    "Is this sentence about today?"
+   ],
+   "why": "The sentence says nothing about yesterday. (The course uses it, but a good CCQ needs a clear answer.)"
+  },
+  {
+   "id": "cq4",
+   "note": "test-ccq",
+   "q": "When should CCQs be used, according to the course?",
+   "answer": "In every lesson, before moving to the next stage",
+   "wrong": [
+    "Only in final exams",
+    "Once a term",
+    "Only with advanced students"
+   ],
+   "why": "They're a normal way to check new material and instructions."
+  },
+  {
+   "id": "cq5",
+   "note": "test-ccq",
+   "q": "What does the course suggest doing to build CCQs?",
+   "answer": "List the ideas implied by the sentence, then ask about them",
+   "wrong": [
+    "Translate the sentence",
+    "Ask students to repeat the sentence",
+    "Ask 'Do you understand?'"
+   ],
+   "why": "Questions about implied ideas show real understanding, not memorising."
+  },
+  {
+   "id": "dy1",
+   "note": "test-dynamic",
+   "q": "You write 'yesterday' among the words students must use in a role-play. What does this let you check?",
+   "answer": "How well they handle the past tense",
+   "wrong": [
+    "Their spelling only",
+    "Their handwriting",
+    "Their listening speed"
+   ],
+   "why": "Using 'yesterday' needs past-tense verbs."
+  },
+  {
+   "id": "dy2",
+   "note": "test-dynamic",
+   "q": "Why does the course suggest pairwork instead of a role-play for some students?",
+   "answer": "It reduces the pressure of speaking in front of the class",
+   "wrong": [
+    "It's quicker to mark",
+    "It needs no teacher",
+    "Pairs never make mistakes"
+   ],
+   "why": "Shy students may tone down their English in front of others."
+  },
+  {
+   "id": "dy3",
+   "note": "test-dynamic",
+   "q": "In the pairwork flashcard game, what's the rule for describing a card?",
+   "answer": "Describe it without saying the word",
+   "wrong": [
+    "Spell the word aloud",
+    "Draw it on the board",
+    "Translate it"
+   ],
+   "why": "Partners guess from the description."
+  },
+  {
+   "id": "dy4",
+   "note": "test-dynamic",
+   "q": "While pairs play, what should the teacher do with problem words?",
+   "answer": "Write them on the board and review at the end",
+   "wrong": [
+    "Ignore them",
+    "Stop the game to correct each pair",
+    "Give the pair a lower grade"
+   ],
+   "why": "Monitor, collect and review."
+  },
+  {
+   "id": "fl1",
+   "note": "test-final",
+   "q": "What does checking understanding day by day help you avoid?",
+   "answer": "Finding huge learning gaps at exam time",
+   "wrong": [
+    "Ever giving exams",
+    "Using CCQs",
+    "Lesson planning"
+   ],
+   "why": "You can respond to problems on the fly."
+  },
+  {
+   "id": "fl2",
+   "note": "test-final",
+   "q": "Why does the course still recommend occasional mock exams?",
+   "answer": "They push extra revision and practise exam conditions",
+   "wrong": [
+    "They replace all other checks",
+    "They're the only accurate test",
+    "Students enjoy them most"
+   ],
+   "why": "Used sparingly, they help with real exam pressure."
   }
  ]
 }
