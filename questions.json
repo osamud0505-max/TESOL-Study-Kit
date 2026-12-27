@@ -8675,6 +8675,138 @@
     "Put the strongest students at the back"
    ],
    "why": "This checks the back row is listening and engaged."
+  },
+  {
+   "id": "sm1",
+   "note": "env-seating-more",
+   "q": "Why might kindergarteners sit on a floor mat instead of chairs?",
+   "answer": "It feels like storytime, and they can move freely",
+   "wrong": [
+    "It's required by law",
+    "It stops them talking",
+    "It makes the room look tidier"
+   ],
+   "why": "No desks in the way also helps with physical activities."
+  },
+  {
+   "id": "sm2",
+   "note": "env-seating-more",
+   "q": "What does the course remind you to do after trying a new seating layout?",
+   "answer": "Put the seats back in their original positions",
+   "wrong": [
+    "Leave it for the next teacher",
+    "Photograph it for parents",
+    "Ask students to vote on it"
+   ],
+   "why": "Plan it beforehand and return seats afterwards."
+  },
+  {
+   "id": "sm3",
+   "note": "env-seating-more",
+   "q": "Which is **not** a factor the course gives for choosing a seating arrangement?",
+   "answer": "The colour of the chairs",
+   "wrong": [
+    "Classroom space",
+    "Number of students",
+    "The activities planned"
+   ],
+   "why": "Space, numbers, type of students and activities."
+  },
+  {
+   "id": "lb1",
+   "note": "env-labels-boards",
+   "q": "How do labels on classroom objects help beginners?",
+   "answer": "They pick up classroom vocabulary while using the objects",
+   "wrong": [
+    "They replace all vocabulary lessons",
+    "They stop students touching things",
+    "They teach grammar rules"
+   ],
+   "why": "Students learn the words naturally and can find supplies for exercises."
+  },
+  {
+   "id": "lb2",
+   "note": "env-labels-boards",
+   "q": "What does the course say is key to a bulletin board working?",
+   "answer": "Updating it regularly",
+   "wrong": [
+    "Only showing test results",
+    "Keeping it the same all year",
+    "Using it only for rules"
+   ],
+   "why": "Regular updates keep students and parents in the habit of checking it."
+  },
+  {
+   "id": "lb3",
+   "note": "env-labels-boards",
+   "q": "Students put up a photo and a few sentences about themselves. What else does the course say to add?",
+   "answer": "Your own photo and short bio",
+   "wrong": [
+    "Their test scores",
+    "Their parents' contact numbers",
+    "A seating plan"
+   ],
+   "why": "This helps belonging and getting to know each other."
+  },
+  {
+   "id": "lb4",
+   "note": "env-labels-boards",
+   "q": "Which audience does the course say bulletin boards communicate with?",
+   "answer": "Students and parents",
+   "wrong": [
+    "Only the head teacher",
+    "Only other teachers",
+    "Only visitors"
+   ],
+   "why": "They're for both students and parents."
+  },
+  {
+   "id": "dc1",
+   "note": "env-decorations",
+   "q": "Your wall has a poster no one has used in months. What does the course suggest?",
+   "answer": "Replace it with something more useful",
+   "wrong": [
+    "Leave it up as decoration",
+    "Add more posters around it",
+    "Cover it with student work"
+   ],
+   "why": "Only put up material you'll use, and refresh it as students progress."
+  },
+  {
+   "id": "dc2",
+   "note": "env-decorations",
+   "q": "Why does the course suggest including the **host country's** culture in the room?",
+   "answer": "It puts students at ease and launches discussions",
+   "wrong": [
+    "It replaces English materials",
+    "It's required by every school",
+    "It avoids any need for English"
+   ],
+   "why": "Pop stars, foods and famous places make good discussion props."
+  },
+  {
+   "id": "dc3",
+   "note": "env-decorations",
+   "q": "Which bookshelf fits the course's advice?",
+   "answer": "English comics and magazines at the students' level",
+   "wrong": [
+    "Advanced novels well above their level",
+    "Only books in the local language",
+    "Empty shelves for tidiness"
+   ],
+   "why": "Material should be in English and at their level."
+  },
+  {
+   "id": "dc4",
+   "note": "env-decorations",
+   "q": "According to the final thoughts, what should the classroom feel like?",
+   "answer": "A safe place where students are comfortable making mistakes",
+   "wrong": [
+    "A strict place with no mistakes allowed",
+    "A silent room like a library",
+    "A space only for tests"
+   ],
+   "why": "A colourful, welcoming room helps students try."
   }
  ]
 }
