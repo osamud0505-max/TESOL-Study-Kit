@@ -8519,6 +8519,162 @@
     "Structure to fall back on if problems arise"
    ],
    "why": "The course lists outcomes, measuring progress and structure."
+  },
+  {
+   "id": "ev1",
+   "note": "env-intro",
+   "q": "Which is **not** one of the benefits of the right environment that the course lists?",
+   "answer": "Making lessons shorter",
+   "wrong": [
+    "Preparing students to focus on English",
+    "Reminding them of previous language",
+    "Making them comfortable enough to participate"
+   ],
+   "why": "The three benefits are focus, reminders and comfort."
+  },
+  {
+   "id": "ev2",
+   "note": "env-variables",
+   "q": "Your classroom is warm and the blinds are down. What does the course say is the likely effect?",
+   "answer": "Drowsy students who struggle to concentrate",
+   "wrong": [
+    "Calm, focused students",
+    "Students who participate more",
+    "No effect on learning"
+   ],
+   "why": "Stuffy, warm or dim rooms make students lethargic, so you work twice as hard."
+  },
+  {
+   "id": "ev3",
+   "note": "env-variables",
+   "q": "The lights in your room are too weak for the space. What does the course suggest?",
+   "answer": "Bring in a desk lamp or other lighting",
+   "wrong": [
+    "Teach without visuals",
+    "Move the class outside",
+    "Ask students to bring torches"
+   ],
+   "why": "Make sure the room is well lit."
+  },
+  {
+   "id": "ev4",
+   "note": "env-variables",
+   "q": "The whiteboard remote is labelled in a language you can't read. What does the course suggest?",
+   "answer": "Photograph it and ask a colleague to translate",
+   "wrong": [
+    "Avoid using the whiteboard",
+    "Guess the buttons during class",
+    "Ask students to work it"
+   ],
+   "why": "Keep the translated copy with lesson plans that use it."
+  },
+  {
+   "id": "ev5",
+   "note": "env-variables",
+   "q": "When should the tables and chairs be arranged?",
+   "answer": "Before the students enter the room",
+   "wrong": [
+    "Once students arrive, together",
+    "Halfway through the lesson",
+    "Only on the first day of term"
+   ],
+   "why": "The layout should already be ready for the lesson."
+  },
+  {
+   "id": "ev6",
+   "note": "env-variables",
+   "q": "You're unsure whether the class is too cold. What's the simplest step the course gives?",
+   "answer": "Ask the students",
+   "wrong": [
+    "Wait until someone complains",
+    "Turn the heating to maximum",
+    "End the lesson early"
+   ],
+   "why": "Check with students from time to time."
+  },
+  {
+   "id": "se1",
+   "note": "env-seating",
+   "q": "You're giving a lecture to 40 students with a video. Which layout does the course link to this?",
+   "answer": "Rows",
+   "wrong": [
+    "Horseshoe",
+    "Small groups",
+    "Students on the floor"
+   ],
+   "why": "Rows suit large classes and lectures, and everyone can see visuals."
+  },
+  {
+   "id": "se2",
+   "note": "env-seating",
+   "q": "Which layout makes a **whole-class discussion** easiest, because students face each other?",
+   "answer": "Horseshoe / U-shape",
+   "wrong": [
+    "Rows",
+    "Small groups",
+    "Individual desks facing the wall"
+   ],
+   "why": "In a U, students can see each other and the teacher."
+  },
+  {
+   "id": "se3",
+   "note": "env-seating",
+   "q": "Which disadvantage does the course give for the horseshoe?",
+   "answer": "Shy students may feel overwhelmed",
+   "wrong": [
+    "Back-row students can play games",
+    "Strong students dominate small groups",
+    "Students can't see the board"
+   ],
+   "why": "Everyone can see everyone, which can be a lot for introverts."
+  },
+  {
+   "id": "se4",
+   "note": "env-seating",
+   "q": "In a horseshoe, the same two neighbours always pair up. What does the course suggest?",
+   "answer": "Ask students to change places from time to time",
+   "wrong": [
+    "Switch to rows permanently",
+    "Ban pair work",
+    "Let them keep their pairs"
+   ],
+   "why": "Mixing positions gives practice with different peers."
+  },
+  {
+   "id": "se5",
+   "note": "env-seating",
+   "q": "Which is a disadvantage of **small discussion groups**?",
+   "answer": "A stronger student may dominate the group",
+   "wrong": [
+    "Students can't do group tasks",
+    "It only works for lectures",
+    "The teacher can't move around"
+   ],
+   "why": "Strong students can limit others' participation."
+  },
+  {
+   "id": "se6",
+   "note": "env-seating",
+   "q": "Why might a shy student speak more in small groups?",
+   "answer": "Talking to a few people is less intimidating than to the whole class",
+   "wrong": [
+    "The teacher can't hear them",
+    "Groups don't need to speak English",
+    "Groups are always made of friends"
+   ],
+   "why": "Small groups can help introverted students feel comfortable."
+  },
+  {
+   "id": "se7",
+   "note": "env-seating",
+   "q": "Using rows in a big room, what does the course advise?",
+   "answer": "Walk around and talk with students at the back",
+   "wrong": [
+    "Stay at the front at all times",
+    "Only call on the front rows",
+    "Put the strongest students at the back"
+   ],
+   "why": "This checks the back row is listening and engaged."
   }
  ]
 }
