@@ -9143,6 +9143,186 @@
     "They were sent by parents"
    ],
    "why": "Positive feelings about the language signal intrinsic motivation."
+  },
+  {
+   "id": "tl1",
+   "note": "motiv-tailoring",
+   "q": "A new adult student has just moved to London and struggles with daily life. Which activity best uses their **extrinsic** motivation?",
+   "answer": "Role-playing buying a bus ticket",
+   "wrong": [
+    "Learning song lyrics",
+    "Watching a cartoon",
+    "Playing hangman"
+   ],
+   "why": "Their goal is getting around, so practise those real tasks."
+  },
+  {
+   "id": "tl2",
+   "note": "motiv-tailoring",
+   "q": "Your class must revise exam grammar and finds it dull. What does the course suggest **first**?",
+   "answer": "Admit it's not fun and explain why it's important",
+   "wrong": [
+    "Skip it",
+    "Promise a game straight away",
+    "Give extra homework"
+   ],
+   "why": "A reward game is a back-up if explaining fails."
+  },
+  {
+   "id": "tl3",
+   "note": "motiv-tailoring",
+   "q": "Why does the course warn against using an end-of-lesson game reward too often?",
+   "answer": "It should be a last resort, not a habit",
+   "wrong": [
+    "Games are banned in exams",
+    "Students dislike games",
+    "It makes lessons too short"
+   ],
+   "why": "Be wary of resorting to it too often."
+  },
+  {
+   "id": "tl4",
+   "note": "motiv-tailoring",
+   "q": "What does tailoring lessons to motivation depend on, according to the course?",
+   "answer": "How much you engage with and learn about your students",
+   "wrong": [
+    "The textbook you use",
+    "The size of the classroom",
+    "How strict the school is"
+   ],
+   "why": "You need to know who they are and what they enjoy."
+  },
+  {
+   "id": "pz1",
+   "note": "praise-intro",
+   "q": "In the course's BSP rule, what does the **S** stand for?",
+   "answer": "Student specific",
+   "wrong": [
+    "Simple",
+    "Sincere",
+    "Short"
+   ],
+   "why": "Behaviour specific, Student specific, Positive."
+  },
+  {
+   "id": "pz2",
+   "note": "praise-intro",
+   "q": "Which praise follows BSP best?",
+   "answer": "'Lena, great use of the past tense in that answer!'",
+   "wrong": [
+    "'Good job, everyone!'",
+    "'Nice.'",
+    "'Not bad, I suppose.'"
+   ],
+   "why": "It names the student, the behaviour, and stays positive."
+  },
+  {
+   "id": "pz3",
+   "note": "praise-intro",
+   "q": "According to the course, what does praise give students?",
+   "answer": "Extrinsic motivation",
+   "wrong": [
+    "Intrinsic motivation only",
+    "No motivation",
+    "Grammar knowledge"
+   ],
+   "why": "Praise is an external reward for behaving well or working hard."
+  },
+  {
+   "id": "pw1",
+   "note": "praise-when-what",
+   "q": "When is praise most effective, according to the course?",
+   "answer": "Immediately after the behaviour",
+   "wrong": [
+    "At the end of term",
+    "Once a week",
+    "Only on report cards"
+   ],
+   "why": "Immediate praise gives feedback and reinforces the behaviour."
+  },
+  {
+   "id": "pw2",
+   "note": "praise-when-what",
+   "q": "A shy student from a culture where standing out is uncomfortable gets a correct answer. What should you consider?",
+   "answer": "Public praise may embarrass them",
+   "wrong": [
+    "Praising them loudly in front of everyone",
+    "Never praising them",
+    "Praising someone else instead"
+   ],
+   "why": "Excessive public praise can embarrass some students and cultures."
+  },
+  {
+   "id": "pw3",
+   "note": "praise-when-what",
+   "q": "A weak student works hard on a task but still gets it wrong. According to the course, you should…",
+   "answer": "Praise their effort",
+   "wrong": [
+    "Say nothing until they're right",
+    "Praise the top student instead",
+    "Tell them to try harder"
+   ],
+   "why": "Lower performers shouldn't be left out of praise."
+  },
+  {
+   "id": "pw4",
+   "note": "praise-when-what",
+   "q": "What happens if you praise every little comment automatically?",
+   "answer": "Your praise loses value and students become indifferent",
+   "wrong": [
+    "Students become more motivated",
+    "Behaviour always improves",
+    "Nothing changes"
+   ],
+   "why": "Praise should be honest and in response to a particular behaviour."
+  },
+  {
+   "id": "hp1",
+   "note": "praise-how",
+   "q": "Your beginners don't know the word 'excellent' yet. What does the course suggest?",
+   "answer": "Teach praise phrases as classroom English and add gestures",
+   "wrong": [
+    "Praise only in their native language",
+    "Avoid praising beginners",
+    "Use longer, more complex praise"
+   ],
+   "why": "Context and a thumbs up help them understand."
+  },
+  {
+   "id": "hp2",
+   "note": "praise-how",
+   "q": "What is a **praise scale**?",
+   "answer": "Saving stronger praise words for bigger achievements",
+   "wrong": [
+    "Grading praise out of 10",
+    "Praising everyone equally",
+    "A chart of student behaviour"
+   ],
+   "why": "E.g. 'Yes, good' for correct answers, 'Excellent' for larger achievements."
+  },
+  {
+   "id": "hp3",
+   "note": "praise-how",
+   "q": "Do students need to understand every word of your praise?",
+   "answer": "No, context and gestures can show they did well",
+   "wrong": [
+    "Yes, every word",
+    "Only the first word",
+    "Praise doesn't need to be understood"
+   ],
+   "why": "They should grasp that they did well at something in particular."
+  },
+  {
+   "id": "ms1",
+   "note": "motiv-summary",
+   "q": "According to the summary, where does the **other half** of motivation come from, besides lesson planning?",
+   "answer": "How you encourage students during class",
+   "wrong": [
+    "The school's rules",
+    "Students' parents",
+    "The textbook"
+   ],
+   "why": "Half from planning, half from in-class encouragement."
   }
  ]
 }
