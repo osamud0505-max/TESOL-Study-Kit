@@ -7823,6 +7823,102 @@
     "Only teach in your home country"
    ],
    "why": "There are no universal rules, so research each country or region."
+  },
+  {
+   "id": "cp1",
+   "note": "context-purpose",
+   "q": "You teach at a cram school whose exam has a speaking test and an essay. What does the course recommend?",
+   "answer": "Practise speaking and essay writing, including timed exercises",
+   "wrong": [
+    "Focus only on grammar drills",
+    "Play songs to relax students",
+    "Skip writing because it's boring"
+   ],
+   "why": "Match the content to the exam, and practise under exam conditions."
+  },
+  {
+   "id": "cp2",
+   "note": "context-purpose",
+   "q": "You're given a class of professionals. What should you check first, according to the course?",
+   "answer": "How the school advertised or explained the class to them",
+   "wrong": [
+    "Their favourite colours",
+    "Whether they like cartoons",
+    "How many siblings they have"
+   ],
+   "why": "This tells you the class's collective purpose."
+  },
+  {
+   "id": "cp3",
+   "note": "context-purpose",
+   "q": "A teenager in your class dreams of living in Canada one day. Which part of class purpose is this?",
+   "answer": "An individual goal",
+   "wrong": [
+    "The collective purpose",
+    "Learning style",
+    "Cultural difference"
+   ],
+   "why": "Students have their own reasons on top of the class's shared one."
+  },
+  {
+   "id": "cp4",
+   "note": "context-purpose",
+   "q": "Professionals need English for calls with clients in India and Australia. Which activity fits best?",
+   "answer": "Role plays plus listening practice with Indian and Australian accents",
+   "wrong": [
+    "Singing nursery rhymes",
+    "Alphabet bingo",
+    "Copying vocab lists"
+   ],
+   "why": "The course suggests role plays and the accents they'll actually meet."
+  },
+  {
+   "id": "ls1",
+   "note": "context-learning-styles",
+   "q": "Which list gives the four learning styles named in the course?",
+   "answer": "Auditory, visual, verbal, kinesthetic",
+   "wrong": [
+    "Fast, slow, medium, mixed",
+    "Reading, writing, speaking, listening",
+    "Logical, musical, spatial, social"
+   ],
+   "why": "These are the course's four. (VARK calls them Visual, Aural, Read/Write, Kinesthetic.)"
+  },
+  {
+   "id": "ls2",
+   "note": "context-learning-styles",
+   "q": "A student learns new words best by acting them out and moving around. Which style does the course call this?",
+   "answer": "Kinesthetic",
+   "wrong": [
+    "Auditory",
+    "Visual",
+    "Verbal"
+   ],
+   "why": "Kinesthetic = learning by moving and doing."
+  },
+  {
+   "id": "ls3",
+   "note": "context-learning-styles",
+   "q": "What does the course say you should do about learning styles in your lesson plans?",
+   "answer": "Include activities from several styles",
+   "wrong": [
+    "Pick one style for the whole class",
+    "Test each student's style and teach only that way",
+    "Ignore them completely"
+   ],
+   "why": "Mixing styles reaches more students."
+  },
+  {
+   "id": "ls4",
+   "note": "context-learning-styles",
+   "q": "What does research (e.g. Pashler et al., 2008) say about **matching** teaching to each student's preferred style?",
+   "answer": "There isn't good evidence that matching improves learning, though variety is still useful",
+   "wrong": [
+    "It's proven to double test scores",
+    "It's required by law",
+    "It only works for kinesthetic learners"
+   ],
+   "why": "Preferences exist, but the 'match your style' benefit hasn't been shown. The course takes the opposite view, so answer its way on the course exam."
   }
  ]
 }

@@ -2312,6 +2312,38 @@
    "example": "Difference | Example from the course | What to do\nMale–female interaction | In some conservative regions of the Middle East, norms govern how girls and boys interact. A 'dress each other up' clothing game might work in Thailand but be frowned on elsewhere. | Check what's acceptable before planning mixed activities\nHierarchy | Some cultures, particularly in the Far East, see teachers as authority figures owed deference; Scandinavia tends to be more egalitarian | Adjust your teaching approach and classroom management\nLoss of face | In places like Japan, China and Taiwan, students may avoid answering in case they're wrong, and may take criticism harder than intended | Build a supportive environment and show mistakes are OK\nCommunication style | Some cultures value frank, direct feedback; others prefer it delivered sensitively | Match how you give feedback to the culture",
    "tip": "Do your homework on the country and region before you start, and ask local colleagues.",
    "watch": "These are general tendencies, not rules about individuals. Plenty of students won't fit the pattern, so watch your actual class."
+  },
+  {
+   "module": "Preparing for Lessons",
+   "confidence": "new",
+   "added": "2026-12-27",
+   "id": "context-purpose",
+   "term": "Class context: purpose",
+   "emoji": "🎯",
+   "order": 145,
+   "source": "Class context: Purpose",
+   "easy": "Find out why the class is learning: a shared goal (an exam, talking with clients) and each student's own goal. Then plan activities that serve both.",
+   "hook": "Two targets 🎯: the CLASS goal (exam? clients?) and each STUDENT's goal (move abroad? new job?). Hit both and they engage.",
+   "definition": "The purpose of a class isn't always simply 'to learn English'. Collective purpose: the class may share a reason for attending. At a cram school preparing for specific exams, your content should help students do well on those exams. If the exam has a speaking part and an essay part, practise those skills, perhaps with timed exercises for exam conditions. For a class of professionals, check with the school how the class was advertised or explained. If it's conversational skills for foreign clients, use plenty of role plays and listening activities with accents they'll likely meet. Individual goals: students also have their own reasons, often adults who enrolled themselves, but younger students too (e.g. wanting to live overseas). Spend time learning about your students, then tailor activities to their goals. Considering both makes students far more engaged and helps them progress the way they want.",
+   "example": "Class | Purpose | Plan\nCram school | Pass a specific exam (speaking + essay) | Practise those exact skills, with timed exercises\nProfessionals | Conversation with foreign clients | Role plays, listening with the accents they'll meet\nIndividual student | e.g. live overseas one day | Learn about them and tailor activities",
+   "tip": "With business classes, ask the school how the course was advertised to the students.",
+   "watch": ""
+  },
+  {
+   "module": "Preparing for Lessons",
+   "confidence": "new",
+   "added": "2026-12-27",
+   "id": "context-learning-styles",
+   "term": "Class context: learning styles",
+   "emoji": "🧠",
+   "order": 146,
+   "source": "Class context: Learning styles",
+   "easy": "The course says people have a preferred learning style (auditory, visual, verbal or kinesthetic), so you should mix activity types. Research doesn't support 'matching' styles, but mixing activities is still good teaching.",
+   "hook": "A-V-V-K, 'All Very Vivid Kids' 🧠: Auditory (hear it), Visual (see it), Verbal (words: read, write, say), Kinesthetic (move or do it). MIX them, don't MATCH them.",
+   "definition": "Besides age, culture and purpose, consider the different ways people prefer to learn. Research over recent decades has examined how people learn, and one approach sorts learners by the type of activity they respond to best. A widely held belief is that each person prefers to learn, process and remember information in their own way. These are learning styles. It's theorised most people have one preferred style but can learn through others to a lesser degree. The four most common are auditory, visual, verbal and kinesthetic. The course says these refer to how the brain takes in, stores and retrieves information. It's debated whether they're genetic or biological, but the course says it seems certain a learner's style affects how they perform and which activities they enjoy. So include activities from several styles to maximise your impact.\n✏️ Correct version: research does not support the claim that teaching to a student's preferred style makes them learn better. A major review (Pashler, McDaniel, Rohrer & Bjork, 2008, Psychological Science in the Public Interest) found no adequate evidence for this 'matching' idea. People do have preferences, and using a variety of activity types is still good practice, because variety keeps lessons engaging and some content suits a certain mode (e.g. pronunciation needs listening). For your course exam, answer the way the course says.",
+   "example": "Style | Learns best by | ESL activity\nAuditory | Hearing | Songs, listening clips, drilling\nVisual | Seeing | Flashcards, pictures, videos, diagrams\nVerbal | Words (reading, writing, speaking) | Discussions, word games, journaling\nKinesthetic | Moving and doing | Simon Says, role plays, mingles",
+   "tip": "Plan a mix of activity types in each lesson. That's the part of this idea everyone agrees on.",
+   "watch": "The best-known model, VARK, uses Visual, Aural, Read/Write and Kinesthetic. The course's 'verbal' roughly matches Read/Write."
   }
  ],
  "startStats": {
