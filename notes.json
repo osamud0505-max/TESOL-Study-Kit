@@ -2280,6 +2280,38 @@
    "confidence": "new",
    "source": "Class context: Introduction",
    "added": "2026-12-27"
+  },
+  {
+   "module": "Preparing for Lessons",
+   "confidence": "new",
+   "added": "2026-12-27",
+   "id": "context-age",
+   "term": "Class context: age range",
+   "emoji": "👨‍👩‍👧",
+   "order": 143,
+   "source": "Class context: Age range",
+   "easy": "Young learners (5–12) need short, simple, active tasks. Teens can analyse and like expressing opinions. Adults prefer real-life tasks over songs and running games.",
+   "hook": "KIDS MOVE 🧒 (songs, cartoons, games), TEENS SHARE 🧑 (opinions, likes, TBL), ADULTS DO REAL LIFE 🧔 (role plays, emails, internet).",
+   "definition": "Your class's age range decides how you run the lesson and which materials and activities you use. Young learners (5–12) often have much shorter attention spans and get restless easily, so plan lots of simple, short activities. They enjoy animation clips, songs and games with lots of movement. Teenagers usually have longer attention spans and can handle more complicated tasks regardless of language level, so use less repetition and more analysis. Rather than heavy drilling, let them learn through experience; TBL can work well. Teens have a strong sense of identity, so include chances to express likes, dislikes and viewpoints. Adults can be challenging for new teachers. Like teens, they have greater analytical and problem-solving skills, giving you more activity options. But they may feel embarrassed by activities used with children and teens, so avoid songs or running games and focus on exercises that mirror real life.",
+   "example": "Age group | Traits | Activities\nYoung learners (5–12) | Short attention span, restless | Short simple tasks, cartoons, songs, movement games\nTeenagers | Longer attention, can analyse, strong identity | Less drilling, learning by experience (TBL), sharing opinions and likes\nAdults | Analytical, problem-solving, may feel embarrassed | Real-life tasks: dialogues, role plays, emails, using the internet",
+   "tip": "Avoid songs and running-around games with adults; they're more likely to feel silly than engaged.",
+   "watch": ""
+  },
+  {
+   "module": "Preparing for Lessons",
+   "confidence": "new",
+   "added": "2026-12-27",
+   "id": "context-culture",
+   "term": "Class context: cultural differences",
+   "emoji": "🌏",
+   "order": 144,
+   "source": "Class context: Cultural differences",
+   "easy": "Cultures differ in how boys and girls interact, how students treat teachers, how much embarrassment matters, and how direct feedback should be. Learn local norms and ask colleagues.",
+   "hook": "4 cultural checks 🌏: GENDER (mixing boys and girls), RANK (how formal with teachers), FACE (fear of public mistakes), STYLE (direct vs gentle feedback).",
+   "definition": "Teaching around the world, you'll meet cultures very different from your own, with differences to respect in class and in lesson plans. There aren't rules that apply everywhere, so learn the cultural norms of the country (or even region) you're in, and don't be afraid to ask your school or other teachers for advice.",
+   "example": "Difference | Example from the course | What to do\nMale–female interaction | In some conservative regions of the Middle East, norms govern how girls and boys interact. A 'dress each other up' clothing game might work in Thailand but be frowned on elsewhere. | Check what's acceptable before planning mixed activities\nHierarchy | Some cultures, particularly in the Far East, see teachers as authority figures owed deference; Scandinavia tends to be more egalitarian | Adjust your teaching approach and classroom management\nLoss of face | In places like Japan, China and Taiwan, students may avoid answering in case they're wrong, and may take criticism harder than intended | Build a supportive environment and show mistakes are OK\nCommunication style | Some cultures value frank, direct feedback; others prefer it delivered sensitively | Match how you give feedback to the culture",
+   "tip": "Do your homework on the country and region before you start, and ask local colleagues.",
+   "watch": "These are general tendencies, not rules about individuals. Plenty of students won't fit the pattern, so watch your actual class."
   }
  ],
  "startStats": {

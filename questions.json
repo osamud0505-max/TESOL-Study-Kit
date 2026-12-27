@@ -7715,6 +7715,114 @@
     "Culture"
    ],
    "why": "Activities that suit young children may not suit adults, and vice versa."
+  },
+  {
+   "id": "ca1",
+   "note": "context-age",
+   "q": "What age range does the course call **young learners**?",
+   "answer": "5–12 years old",
+   "wrong": [
+    "2–4 years old",
+    "13–17 years old",
+    "Any learner under 25"
+   ],
+   "why": "Young learners are 5–12. They tend to have short attention spans."
+  },
+  {
+   "id": "ca2",
+   "note": "context-age",
+   "q": "You're planning for a class of 7-year-olds. What does the course suggest?",
+   "answer": "Lots of short, simple activities with songs, cartoons and movement",
+   "wrong": [
+    "One long 50-minute writing task",
+    "Formal business email practice",
+    "Debates on current issues"
+   ],
+   "why": "Young learners get restless quickly, so keep things short and active."
+  },
+  {
+   "id": "ca3",
+   "note": "context-age",
+   "q": "Why does the course suggest giving teenagers chances to share their likes, dislikes and views?",
+   "answer": "Teens often have a strong sense of identity",
+   "wrong": [
+    "Teens can't do any analysis",
+    "Teens dislike talking",
+    "It replaces grammar teaching"
+   ],
+   "why": "Expressing their identity keeps teens engaged."
+  },
+  {
+   "id": "ca4",
+   "note": "context-age",
+   "q": "Which activity is the **best** fit for an adult class, according to the course?",
+   "answer": "A role play of booking a hotel room",
+   "wrong": [
+    "A running-around tag game",
+    "Singing a nursery rhyme",
+    "Watching a cartoon for young children"
+   ],
+   "why": "Adults may feel embarrassed by childish games and prefer real-life tasks."
+  },
+  {
+   "id": "ca5",
+   "note": "context-age",
+   "q": "For teenagers, the course suggests moving away from heavy drilling towards what?",
+   "answer": "Learning through experience, like Task-Based Learning",
+   "wrong": [
+    "Even more repetition",
+    "Only silent reading",
+    "Cartoons and songs only"
+   ],
+   "why": "Teens can handle analysis and more complex tasks."
+  },
+  {
+   "id": "cc1",
+   "note": "context-culture",
+   "q": "A student in your class is fairly sure of an answer but won't say it, in case it's wrong in front of everyone. Which cultural concept does the course link this to?",
+   "answer": "Loss of face",
+   "wrong": [
+    "Egalitarian classrooms",
+    "Direct communication",
+    "Male–female interaction norms"
+   ],
+   "why": "Fear of embarrassment in front of peers can stop students answering."
+  },
+  {
+   "id": "cc2",
+   "note": "context-culture",
+   "q": "How does the course suggest helping students who are worried about losing face?",
+   "answer": "Build a supportive environment and show that mistakes are OK",
+   "wrong": [
+    "Call on them first every time",
+    "Correct them sternly in front of the class",
+    "Never ask them questions"
+   ],
+   "why": "Feeling safe makes students more willing to try."
+  },
+  {
+   "id": "cc3",
+   "note": "context-culture",
+   "q": "According to the course, where are classrooms more often **egalitarian**, with teachers and students on a more equal footing?",
+   "answer": "Scandinavia",
+   "wrong": [
+    "The Far East",
+    "Every country equally",
+    "Nowhere"
+   ],
+   "why": "The course contrasts Scandinavian egalitarian styles with more hierarchical Far East classrooms."
+  },
+  {
+   "id": "cc4",
+   "note": "context-culture",
+   "q": "What's the course's overall advice about cultural differences?",
+   "answer": "Learn the local norms and ask your school or colleagues for advice",
+   "wrong": [
+    "Apply one fixed rule everywhere",
+    "Ignore culture and teach the same way",
+    "Only teach in your home country"
+   ],
+   "why": "There are no universal rules, so research each country or region."
   }
  ]
 }
