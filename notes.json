@@ -2344,6 +2344,22 @@
    "example": "Style | Learns best by | ESL activity\nAuditory | Hearing | Songs, listening clips, drilling\nVisual | Seeing | Flashcards, pictures, videos, diagrams\nVerbal | Words (reading, writing, speaking) | Discussions, word games, journaling\nKinesthetic | Moving and doing | Simon Says, role plays, mingles",
    "tip": "Plan a mix of activity types in each lesson. That's the part of this idea everyone agrees on.",
    "watch": "The best-known model, VARK, uses Visual, Aural, Read/Write and Kinesthetic. The course's 'verbal' roughly matches Read/Write."
+  },
+  {
+   "id": "context-vavk",
+   "term": "Activities for visual, auditory, verbal and kinesthetic learning",
+   "module": "Preparing for Lessons",
+   "emoji": "🎨",
+   "order": 147,
+   "easy": "Activity ideas for each of the four styles: pictures and colours (visual), listening and music (auditory), reading, discussion and questions (verbal), and movement and real objects (kinesthetic).",
+   "hook": "SEE 👁 (charts, colours, video) · HEAR 👂 (audio, music, spoken instructions) · SAY/READ 💬 (read aloud, discuss, ask) · DO 👏 (realia, role-play shops, TPR, jobs).",
+   "definition": "Visual learners respond best to imagery: graphs, diagrams and charts. Auditory learners learn well by listening, understand lectures and spoken explanations quickly, and may enjoy music. Verbal learners (sometimes called the reading/writing style) respond to the written and spoken word, like expressing themselves, reading and writing, and tend to do well in writing-heavy classes and tests. Kinesthetic learning is the style most often neglected: these learners do well by physically interacting with what they're learning or moving during exercises, the opposite of sitting quietly. With experience, the course says, you'll get better at identifying which students fall into which category and which activities work.",
+   "example": "Style | Activity ideas from the course\nVisual 👁 | Neat charts for hard grammar; videos and animations; draw or describe a picture to show understanding; a visually interesting classroom; coloured pens to highlight key points\nAuditory 👂 | Role plays; audio recordings of accents or grammar points; discussions on interesting topics; spoken instructions; music for vocab or stress\nVerbal 💬 | Reading aloud; group discussions with one student presenting; encourage questions; group collaboration\nKinesthetic 👏 | Realia for new vocab; simulations (e.g. a classroom shop); Total Physical Response (TPR); classroom jobs like handing out paper; lots of varied activities",
+   "tip": "Use activities from all four columns with the whole class. Variety keeps everyone engaged.",
+   "watch": "✏️ As on the learning styles card: sorting students into categories and teaching each their 'own' style isn't backed by research (Pashler et al., 2008). The activities themselves are useful for everyone, so mix them rather than label students. TPR is covered later in the course.",
+   "confidence": "new",
+   "source": "Class context: Visual, auditory, verbal & kinesthetic learning",
+   "added": "2026-12-27"
   }
  ],
  "startStats": {

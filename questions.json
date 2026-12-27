@@ -7919,6 +7919,78 @@
     "It only works for kinesthetic learners"
    ],
    "why": "Preferences exist, but the 'match your style' benefit hasn't been shown. The course takes the opposite view, so answer its way on the course exam."
+  },
+  {
+   "id": "vk1",
+   "note": "context-vavk",
+   "q": "You set up a pretend café in class where students order food and pay. Which style does the course link this to?",
+   "answer": "Kinesthetic",
+   "wrong": [
+    "Visual",
+    "Auditory",
+    "Verbal"
+   ],
+   "why": "Simulations with movement and real interaction are kinesthetic activities."
+  },
+  {
+   "id": "vk2",
+   "note": "context-vavk",
+   "q": "You highlight the verb endings in a grammar chart with different coloured pens. Which style does the course link this to?",
+   "answer": "Visual",
+   "wrong": [
+    "Auditory",
+    "Kinesthetic",
+    "Verbal"
+   ],
+   "why": "Colours and charts are visual tips."
+  },
+  {
+   "id": "vk3",
+   "note": "context-vavk",
+   "q": "Which style does the course say is **most often neglected** in the classroom?",
+   "answer": "Kinesthetic",
+   "wrong": [
+    "Visual",
+    "Auditory",
+    "Verbal"
+   ],
+   "why": "Classrooms usually expect students to sit still, the opposite of what kinesthetic learning needs."
+  },
+  {
+   "id": "vk4",
+   "note": "context-vavk",
+   "q": "Which activity does the course list for **auditory** learning?",
+   "answer": "Using music to practise vocab or word stress",
+   "wrong": [
+    "Handing out papers",
+    "Drawing a picture",
+    "Using realia"
+   ],
+   "why": "Auditory activities centre on listening, such as music, recordings and spoken instructions."
+  },
+  {
+   "id": "vk5",
+   "note": "context-vavk",
+   "q": "Why does the course suggest giving restless students jobs like handing out paper?",
+   "answer": "Moving around helps them feel better and concentrate more",
+   "wrong": [
+    "To punish them",
+    "To keep them out of discussions",
+    "So the teacher can rest"
+   ],
+   "why": "It's a kinesthetic strategy."
+  },
+  {
+   "id": "vk6",
+   "note": "context-vavk",
+   "q": "What's the most research-supported way to use these activity lists?",
+   "answer": "Mix activities from all four styles for the whole class",
+   "wrong": [
+    "Label each student with one style and only teach that way",
+    "Use only visual activities",
+    "Use only the style the teacher prefers"
+   ],
+   "why": "Variety helps everyone. Matching students to a single style isn't supported by evidence."
   }
  ]
 }
