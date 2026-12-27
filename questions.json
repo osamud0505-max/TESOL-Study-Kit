@@ -7667,6 +7667,54 @@
     "Giving a few moments of fun at the end"
    ],
    "why": "They support the lesson, not replace it."
+  },
+  {
+   "id": "cx1",
+   "note": "context-intro",
+   "q": "Which of these is **not** one of the four class-context factors in the course?",
+   "answer": "Teacher's favourite topic",
+   "wrong": [
+    "Age",
+    "Culture",
+    "Learning type"
+   ],
+   "why": "The four factors are age, culture, purpose and learning type."
+  },
+  {
+   "id": "cx2",
+   "note": "context-intro",
+   "q": "A group of nurses is learning English to work in a UK hospital. Which class-context factor does this mostly describe?",
+   "answer": "Purpose",
+   "wrong": [
+    "Age",
+    "Learning type",
+    "Culture"
+   ],
+   "why": "Purpose = why they're learning English."
+  },
+  {
+   "id": "cx3",
+   "note": "context-intro",
+   "q": "Why does the course say you should consider class context when planning?",
+   "answer": "To plan more effective, engaging lessons and avoid classroom issues",
+   "wrong": [
+    "To make every lesson identical",
+    "To spend less time preparing",
+    "Because schools require a form"
+   ],
+   "why": "Matching the lesson to the class motivates students and prevents problems."
+  },
+  {
+   "id": "cx4",
+   "note": "context-intro",
+   "q": "You plan the same activity for a class of 7-year-olds and a class of retired adults. Which factor did you ignore?",
+   "answer": "Age",
+   "wrong": [
+    "Purpose",
+    "Learning type",
+    "Culture"
+   ],
+   "why": "Activities that suit young children may not suit adults, and vice versa."
   }
  ]
 }

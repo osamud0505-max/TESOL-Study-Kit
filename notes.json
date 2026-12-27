@@ -2264,6 +2264,22 @@
    "confidence": "new",
    "source": "Warmers, fillers, and coolers: With advanced classes",
    "added": "2026-12-17"
+  },
+  {
+   "id": "context-intro",
+   "term": "Class context: introduction",
+   "module": "Preparing for Lessons",
+   "emoji": "🧩",
+   "order": 142,
+   "easy": "Adapt every lesson plan to your class. Four factors shape your activities and materials: age, culture, purpose and learning type.",
+   "hook": "A-C-P-L, 'Always Check People's Lives' 🧩: Age, Culture, Purpose, Learning type.",
+   "definition": "This module covers adapting lesson plans to the specific context of each class. Several factors affect the activities you include, the materials you use and more. Consider all of them to create a lesson plan that really engages and motivates your students. Understanding how these factors affect your class helps you plan more effective lessons and avoid issues in the classroom.",
+   "example": "Factor | Ask yourself\nAge | Children, teens or adults?\nCulture | What's normal or sensitive for this group?\nPurpose | Why are they learning English (work, study, travel)?\nLearning type | How do they learn best?",
+   "tip": "Next lesson in the course: adjusting lessons for different age groups.",
+   "watch": "",
+   "confidence": "new",
+   "source": "Class context: Introduction",
+   "added": "2026-12-27"
   }
  ],
  "startStats": {
