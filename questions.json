@@ -8099,6 +8099,222 @@
     "Spell it backwards"
    ],
    "why": "That adds speaking and movement to the review."
+  },
+  {
+   "id": "fc1",
+   "note": "spice-flashcards",
+   "q": "Your class is overexcited after break. Which kind of flashcard activity does the course suggest?",
+   "answer": "A concentration or memory game",
+   "wrong": [
+    "A running game around the room",
+    "A fast quick-fire warmer",
+    "No activity at all"
+   ],
+   "why": "Memory games bring the energy down; movement games raise it."
+  },
+  {
+   "id": "fc2",
+   "note": "spice-flashcards",
+   "q": "Your school has no flashcards and no budget. What does the course suggest?",
+   "answer": "Make your own with clip art or printed templates",
+   "wrong": [
+    "Skip vocabulary lessons",
+    "Write every word on the board instead",
+    "Ask students to buy them"
+   ],
+   "why": "Homemade cards work fine."
+  },
+  {
+   "id": "fc3",
+   "note": "spice-flashcards",
+   "q": "Why would you choose **A4-sized** cards over small ones?",
+   "answer": "They can be seen from across the classroom",
+   "wrong": [
+    "They're easier to pass around in groups",
+    "They're cheaper",
+    "They hold more words"
+   ],
+   "why": "Small cards suit group work; big ones suit the whole class."
+  },
+  {
+   "id": "fc4",
+   "note": "spice-flashcard-games",
+   "q": "In **Faster, faster!**, when should you speed up?",
+   "answer": "Once the vocabulary is more familiar",
+   "wrong": [
+    "On the first day of a new unit",
+    "Only with the weakest students",
+    "Never, it must stay slow"
+   ],
+   "why": "Go slowly at first, then lightning fast."
+  },
+  {
+   "id": "fc5",
+   "note": "spice-flashcard-games",
+   "q": "You've taped cards under desks and read out: 'I drink ___ every morning.' What do students do?",
+   "answer": "Find the matching word card and stand by it",
+   "wrong": [
+    "Write the answer in their notebooks",
+    "Shout out the answer from their seats",
+    "Draw the missing word"
+   ],
+   "why": "That's On the Floor or On the Wall."
+  },
+  {
+   "id": "fc6",
+   "note": "spice-flashcard-games",
+   "q": "When does **Faster, faster!** take place?",
+   "answer": "As students come through the door, before formal class time",
+   "wrong": [
+    "During the final test",
+    "Only at the end of term",
+    "During lunch"
+   ],
+   "why": "It gives each student a moment of individual attention."
+  },
+  {
+   "id": "tp1",
+   "note": "spice-tpr",
+   "q": "In TPR as the course describes it, what do students do after the teacher demonstrates an action?",
+   "answer": "Perform the action each time they hear the target word",
+   "wrong": [
+    "Write the word five times",
+    "Translate the word",
+    "Draw the action"
+   ],
+   "why": "Hearing the word triggers the action, linking language to movement."
+  },
+  {
+   "id": "tp2",
+   "note": "spice-tpr",
+   "q": "Which gesture is most likely to help students remember **'swim'**?",
+   "answer": "Making swimming strokes with your arms",
+   "wrong": [
+    "Tapping your knee",
+    "Touching your nose",
+    "Clapping twice"
+   ],
+   "why": "Research (Macedonia et al., 2011) found gestures that match the meaning help memory more than meaningless ones."
+  },
+  {
+   "id": "tp3",
+   "note": "spice-tpr",
+   "q": "Which group does the course say TPR works **especially well** with?",
+   "answer": "Young learners",
+   "wrong": [
+    "Business executives only",
+    "Exam candidates only",
+    "Online classes only"
+   ],
+   "why": "It can feel unusual but has a great impact with children."
+  },
+  {
+   "id": "tp4",
+   "note": "spice-tpr",
+   "q": "In James Asher's original TPR, how does the teacher usually lead the activity?",
+   "answer": "By giving commands that students carry out",
+   "wrong": [
+    "By reading texts aloud",
+    "By correcting written homework",
+    "By setting group debates"
+   ],
+   "why": "Students listen and respond physically before they're asked to speak."
+  },
+  {
+   "id": "tp5",
+   "note": "spice-tpr-activities",
+   "q": "You say 'Reach your arms to the sky!' slowly to end a lesson calmly. Which activity is this?",
+   "answer": "Be Zen",
+   "wrong": [
+    "Sing a Song and Dance Along",
+    "Review Relay",
+    "Mystery Bag"
+   ],
+   "why": "Be Zen uses yoga-style commands; a slow tempo makes it a cool-down."
+  },
+  {
+   "id": "tp6",
+   "note": "spice-tpr-activities",
+   "q": "Which song choice fits the course's advice for a class of 16-year-olds?",
+   "answer": "A current pop song they said they like",
+   "wrong": [
+    "The Wheels on the Bus",
+    "Twinkle, Twinkle, Little Star",
+    "Head, Shoulders, Knees and Toes"
+   ],
+   "why": "Nursery songs suit young learners; ask older learners what they listen to."
+  },
+  {
+   "id": "tp7",
+   "note": "spice-tpr-activities",
+   "q": "How does the course say you should stop TPR feeling embarrassing?",
+   "answer": "Involve the whole class and enjoy it yourself",
+   "wrong": [
+    "Only pick confident students",
+    "Do it with the lights off",
+    "Let shy students sit out"
+   ],
+   "why": "Everyone joining in makes it feel normal."
+  },
+  {
+   "id": "gm1",
+   "note": "spice-games",
+   "q": "In **Review Relay**, what happens if a player writes a wrong word?",
+   "answer": "They can correct it on their next turn",
+   "wrong": [
+    "Their team is out",
+    "The teacher erases the board",
+    "The other team gets the marker"
+   ],
+   "why": "Mistakes are fixed on the player's next turn."
+  },
+  {
+   "id": "gm2",
+   "note": "spice-games",
+   "q": "Which is a rule of **Review Relay**?",
+   "answer": "Players must stay silent",
+   "wrong": [
+    "Teammates shout hints",
+    "Words may be repeated",
+    "The teacher writes the words"
+   ],
+   "why": "Silence and no repeats keep it fair."
+  },
+  {
+   "id": "gm3",
+   "note": "spice-games",
+   "q": "Designing a Jeopardy review, how should you set the **low-point** questions?",
+   "answer": "Truly easy",
+   "wrong": [
+    "As hard as the high-point ones",
+    "Random difficulty",
+    "Taken from next term's work"
+   ],
+   "why": "Low points easy, high points challenging."
+  },
+  {
+   "id": "gm4",
+   "note": "spice-games",
+   "q": "Which game is a good way to check readiness before a big test?",
+   "answer": "Quiz Show",
+   "wrong": [
+    "Review Relay",
+    "Be Zen",
+    "Feel It Out"
+   ],
+   "why": "A game show review gauges readiness and shows progress."
+  },
+  {
+   "id": "gm5",
+   "note": "spice-games",
+   "q": "According to the course, which is **not** needed for a game to work well long-term?",
+   "answer": "A prize for the winning team",
+   "wrong": [
+    "Relevance to the lesson",
+    "Teaching or testing knowledge",
+    "A mix of skills"
+   ],
+   "why": "The course lists relevance, knowledge and mixed skills, not prizes."
   }
  ]
 }
