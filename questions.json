@@ -8315,6 +8315,162 @@
     "A mix of skills"
    ],
    "why": "The course lists relevance, knowledge and mixed skills, not prizes."
+  },
+  {
+   "id": "fv1",
+   "note": "spice-films",
+   "q": "You pause a Charlie Chaplin scene just before the dialogue card. What do students do next?",
+   "answer": "Guess and write what was said",
+   "wrong": [
+    "Read the subtitles aloud",
+    "Translate the dialogue card",
+    "Draw the next scene"
+   ],
+   "why": "That's Hit the Mute Button; then you discuss guesses and play on to check."
+  },
+  {
+   "id": "fv2",
+   "note": "spice-films",
+   "q": "Why does the course recommend **silent** films?",
+   "answer": "They make passive viewing nearly impossible",
+   "wrong": [
+    "They are always shorter",
+    "Students prefer black and white",
+    "They need no planning"
+   ],
+   "why": "Without dialogue, students must think and take part."
+  },
+  {
+   "id": "fv3",
+   "note": "spice-films",
+   "q": "Why are animated shorts especially useful in class?",
+   "answer": "They're often only 10–20 minutes, leaving time for exercises",
+   "wrong": [
+    "They have no language in them",
+    "They're only for young children",
+    "They replace the textbook"
+   ],
+   "why": "They also suit all ages."
+  },
+  {
+   "id": "fv4",
+   "note": "spice-films",
+   "q": "Students watch several trailers and each writes what they think the film's plot will be. Which activity is this?",
+   "answer": "Trailer Campaigning",
+   "wrong": [
+    "Animated Shorts",
+    "Hit the Mute Button",
+    "News Search"
+   ],
+   "why": "Plot predictions come from trailers; the popular film may be shown later to compare."
+  },
+  {
+   "id": "fv5",
+   "note": "spice-films",
+   "q": "How often does the course say films should be used?",
+   "answer": "Not regularly, only with a clear purpose",
+   "wrong": [
+    "Every lesson",
+    "Once a week as a reward",
+    "Whenever students ask"
+   ],
+   "why": "Purposeful use can capture interest or rekindle motivation."
+  },
+  {
+   "id": "fv6",
+   "note": "spice-films",
+   "q": "After an animated short, which follow-up does the course suggest?",
+   "answer": "Groups write an alternate ending",
+   "wrong": [
+    "A grammar test on the film",
+    "Watch it again in silence",
+    "Students vote on the next film"
+   ],
+   "why": "Or skits about the characters in a different setting."
+  },
+  {
+   "id": "on1",
+   "note": "spice-online",
+   "q": "Students follow links to an online museum and complete a sheet listing objects to find. Which activity is this?",
+   "answer": "A virtual scavenger hunt",
+   "wrong": [
+    "A news search",
+    "Trailer Campaigning",
+    "Review Relay"
+   ],
+   "why": "Virtual tours plus a find-the-items sheet."
+  },
+  {
+   "id": "on2",
+   "note": "spice-online",
+   "q": "Before planning online activities, which question does the course **not** ask you to consider?",
+   "answer": "Do students own the latest laptops?",
+   "wrong": [
+    "Can students access the internet at home?",
+    "Can they access it at school?",
+    "Are they old and responsible enough?"
+   ],
+   "why": "Access and maturity matter, not the newest devices."
+  },
+  {
+   "id": "on3",
+   "note": "spice-online",
+   "q": "For a news search activity, what does the course say to give students?",
+   "answer": "A list of safe news sites",
+   "wrong": [
+    "Their own passwords",
+    "A printed newspaper only",
+    "Unlimited open browsing"
+   ],
+   "why": "Safe sites keep the task appropriate."
+  },
+  {
+   "id": "on4",
+   "note": "spice-online",
+   "q": "A student finds an interesting exhibit and explains to classmates how to reach it on the site. What is this a variation of?",
+   "answer": "Virtual tours",
+   "wrong": [
+    "News Search",
+    "Animated Shorts",
+    "Feel It Out"
+   ],
+   "why": "Explaining navigation is a virtual tour variation."
+  },
+  {
+   "id": "sc_1",
+   "note": "spice-conclusion",
+   "q": "Which tool does the course warn **might not be feasible** in some regions?",
+   "answer": "Online activities",
+   "wrong": [
+    "Realia",
+    "Flashcards",
+    "TPR"
+   ],
+   "why": "Internet access isn't available everywhere."
+  },
+  {
+   "id": "sc_2",
+   "note": "spice-conclusion",
+   "q": "Which tool from this section adds a **tangible** element to lessons?",
+   "answer": "Realia",
+   "wrong": [
+    "Online activities",
+    "Videos",
+    "Quiz shows"
+   ],
+   "why": "Real objects are things students can touch."
+  },
+  {
+   "id": "sc_3",
+   "note": "spice-conclusion",
+   "q": "What topic does the course move on to after this section?",
+   "answer": "Classroom management",
+   "wrong": [
+    "Assessment design",
+    "Phonology",
+    "Teaching grammar"
+   ],
+   "why": "The course moves from planning lessons to managing the classroom."
   }
  ]
 }
