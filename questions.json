@@ -9047,6 +9047,102 @@
     "Parents"
    ],
    "why": "They help control students and focus their attention on you."
+  },
+  {
+   "id": "mo1",
+   "note": "motiv-intro",
+   "q": "Which is **not** a benefit of motivated students given in the course?",
+   "answer": "They need no lesson planning",
+   "wrong": [
+    "They learn at a faster pace",
+    "They're more likely to do extra work outside class",
+    "They make the teacher's life easier"
+   ],
+   "why": "Motivation helps a lot, but planning is still needed."
+  },
+  {
+   "id": "mo2",
+   "note": "motiv-intro",
+   "q": "Which topic is **not** part of the motivation module?",
+   "answer": "Seating plans",
+   "wrong": [
+    "Types of motivation",
+    "Praise in the classroom",
+    "When and how to use praise"
+   ],
+   "why": "Seating was in the learning environment module."
+  },
+  {
+   "id": "mo3",
+   "note": "motiv-types",
+   "q": "Kenji studies English because he's fascinated by British culture. What type of motivation is this?",
+   "answer": "Intrinsic",
+   "wrong": [
+    "Extrinsic",
+    "Instrumental pressure",
+    "Neither"
+   ],
+   "why": "Curiosity about languages and cultures comes from inside."
+  },
+  {
+   "id": "mo4",
+   "note": "motiv-types",
+   "q": "Maria studies English because her company requires it for a promotion. According to the course, this is…",
+   "answer": "Extrinsic",
+   "wrong": [
+    "Intrinsic",
+    "Not motivation",
+    "Integrative"
+   ],
+   "why": "A job or promotion is an external need."
+  },
+  {
+   "id": "mo5",
+   "note": "motiv-types",
+   "q": "Why does the course say intrinsic motivation is often considered better?",
+   "answer": "Interest is more likely to last over a long time",
+   "wrong": [
+    "Progress is easier to measure",
+    "Goals are always more specific",
+    "It needs no teacher support"
+   ],
+   "why": "Intrinsic learners want mastery, not just a pass."
+  },
+  {
+   "id": "mo6",
+   "note": "motiv-types",
+   "q": "What advantage does the course give **extrinsic** motivation?",
+   "answer": "Goals are specific, so progress is easier to measure",
+   "wrong": [
+    "It always lasts longer",
+    "Students are always more enthusiastic",
+    "It needs no goals"
+   ],
+   "why": "A goal like passing an exam is clear; 'fluency someday' is vague."
+  },
+  {
+   "id": "mo7",
+   "note": "motiv-types",
+   "q": "What's the simplest way the course gives to find a student's motivation?",
+   "answer": "Ask them",
+   "wrong": [
+    "Give a grammar test",
+    "Watch their homework scores",
+    "Ask other teachers"
+   ],
+   "why": "Ask at the placement test or in the first class."
+  },
+  {
+   "id": "mo8",
+   "note": "motiv-types",
+   "q": "A student says English is 'beautiful and interesting'. What does this suggest?",
+   "answer": "Strong intrinsic motivation",
+   "wrong": [
+    "Strong extrinsic motivation",
+    "No motivation",
+    "They were sent by parents"
+   ],
+   "why": "Positive feelings about the language signal intrinsic motivation."
   }
  ]
 }
